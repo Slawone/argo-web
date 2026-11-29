@@ -25,6 +25,7 @@ export const ZfsCalculator = () => {
   const [config, setConfig] = useState(DEFAULT_CONFIG);
   const [failed, setFailed] = useState([]);
   const [simulating, setSimulating] = useState(false);
+  const [resetVersion, setResetVersion] = useState(0);
 
   const pool = useMemo(() => calculatePool(config), [config]);
   const recommendations = useMemo(
@@ -52,6 +53,7 @@ export const ZfsCalculator = () => {
     setConfig(DEFAULT_CONFIG);
     setFailed([]);
     setSimulating(false);
+    setResetVersion((version) => version + 1);
   };
 
   const failureStatus = useMemo(
@@ -78,6 +80,7 @@ export const ZfsCalculator = () => {
             onConfigChange={updateConfig}
             onTopologyChange={updateTopology}
             onReset={reset}
+            resetVersion={resetVersion}
           />
           <PoolDiagram
             pool={pool}
