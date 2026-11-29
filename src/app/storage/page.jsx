@@ -7,8 +7,8 @@ import {
   PartnerLogos,
   PartnerInfo,
   PartnerSplit,
-  Contact,
 } from "@/sections";
+import { ZfsConfigurator } from "@/sections/iscra/ZfsConfigurator";
 import { Button } from "@/ui";
 import { iscraVariants, ogImage } from "@/config";
 import { cn } from "@/utils";
@@ -93,7 +93,7 @@ export default function Storage() {
   const { logos } = iscraVariants;
 
   return (
-    <main className="page-iscra font-sans bg-white dark:bg-black">
+    <main className="page-iscra flow-root font-sans bg-white dark:bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <StorageSlogan
         left={{
@@ -311,8 +311,7 @@ export default function Storage() {
           }
         />
       </div>
-      <div className="pt-10 xl:pt-20" />
-      <Contact source="СХД АРГО" />
+      <ZfsConfigurator showCalculatorButton />
     </main>
   );
 }

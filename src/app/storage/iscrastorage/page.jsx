@@ -15,6 +15,7 @@ import {
   Faq,
 } from "@/sections";
 import { Breadcrumbs } from "@/components";
+import { ZfsConfigurator } from "@/sections/iscra/ZfsConfigurator";
 import { iscraVariants, partnerVariants, faqVariants, ogImage } from "@/config";
 
 const title = "ISCRA STORAGE (СХД АРГО) российская СХД на Native ZFS | ARGO.TECH";
@@ -164,12 +165,13 @@ export default function IscraStorage() {
           imageLight={reliability.light}
         />
       </div>
-      <PartnerInfo>
+      <PartnerInfo className="py-8 md:py-12.75 xl:py-12.75">
         <span className="xl:text-[30px]">
           <span className="title-color font-medium">Гибкие настройки:</span> Индивидуальная
           настройка под различные виды нагрузок.
         </span>
       </PartnerInfo>
+      <ZfsConfigurator showCalculatorButton className="mt-0 md:mt-0" />
       <PartnerTextGrid
         items={features}
         labelClassName="xl:text-[20px] xl:leading-5.5"

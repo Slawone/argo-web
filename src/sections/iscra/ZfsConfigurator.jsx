@@ -1,9 +1,10 @@
 import { TechnologyLines as DesignLines } from "@/components/TechnologyLines";
 import Link from "next/link";
+import Image from "next/image";
 import { PoolRaidDiagram } from "./PoolRaidDiagram";
 import { cn } from "@/utils";
 
-export const ZfsConfigurator = ({ className }) => (
+export const ZfsConfigurator = ({ className, showCalculatorButton = false }) => (
   <section
     className={cn(
       "page-container my-8 grid border main-border text-color md:my-12.75 md:grid-cols-[618fr_652fr] xl:min-h-94.75",
@@ -22,6 +23,15 @@ export const ZfsConfigurator = ({ className }) => (
           ]}
         />
       </p>
+      {showCalculatorButton && (
+        <Link
+          href="/calculator/"
+          className="mt-8.5 inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 rounded-lg border border-[#1f1f1f] bg-[#ededed] px-4 py-2 text-base font-light text-black dark:border-[#fffff1]"
+        >
+          Конфигуратор RAID Z
+          <Image src="/raid-z/button.svg" width={18.7} height={18.699} alt="" />
+        </Link>
+      )}
     </div>
     <div className="min-w-0">
       <p className="border-b main-border px-4 py-8 text-base font-light md:text-lg xl:px-9.25 xl:py-7.25 xl:text-[20.5px] xl:leading-6">
