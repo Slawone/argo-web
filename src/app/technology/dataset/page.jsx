@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components";
+import { TechnologyLines } from "@/components/TechnologyLines";
 import {
   IscraProtocolHero,
   PartnerLogos,
@@ -29,6 +30,8 @@ export const metadata = {
     images: [ogImage("dataset")],
   },
 };
+const tableLinkClassName =
+  "hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00B6CC]";
 const types = [
   [
     <span key="label">Filesystem</span>,
@@ -39,11 +42,23 @@ const types = [
     <span key="value">Блочное устройство</span>,
   ],
   [
-    <span key="label">Snapshot</span>,
+    <Link
+      key="label"
+      href="/technology/atomicsnapshot/"
+      className={tableLinkClassName}
+    >
+      Snapshot
+    </Link>,
     <span key="value">Снимок файловой системы или тома на момент TXG</span>,
   ],
   [
-    <span key="label">Clone</span>,
+    <Link
+      key="label"
+      href="/technology/writableclone/"
+      className={tableLinkClassName}
+    >
+      Clone
+    </Link>,
     <span key="value">
       Записываемая копия снапшота (наследует тип исходного датасета)
     </span>,
@@ -51,14 +66,26 @@ const types = [
 ];
 const objects = [
   [
-    <span key="label">Пул (pool)</span>,
+    <Link
+      key="label"
+      href="/technology/pool/"
+      className={tableLinkClassName}
+    >
+      Пул (pool)
+    </Link>,
     <span key="value">
       Верхний уровень: объединяет vdev, предоставляет пространство для датасетов
       (Dataset)
     </span>,
   ],
   [
-    <span key="label">VDEV</span>,
+    <Link
+      key="label"
+      href="/technology/vdev/"
+      className={tableLinkClassName}
+    >
+      VDEV
+    </Link>,
     <span key="value">Физический уровень: диски, зеркала, RAID-Z</span>,
   ],
   [
@@ -74,7 +101,13 @@ const objects = [
     </span>,
   ],
   [
-    <span key="label">ARC</span>,
+    <Link
+      key="label"
+      href="/technology/arc/"
+      className={tableLinkClassName}
+    >
+      ARC
+    </Link>,
     <span key="value">
       Кэш: в оперативной памяти, не является датасетом (Dataset)
     </span>,
@@ -279,35 +312,36 @@ export default function DatasetPage() {
       <div className="pt-8 md:pt-12.75">
         <PartnerSplit
           hidePlus
-          gridClassName="md:grid-cols-[747fr_523fr] xl:text-[28px] xl:leading-[33.2px]"
+          gridClassName="md:grid-cols-[747fr_523fr] xl:min-h-76.75 xl:text-[28px] xl:leading-[33.2px]"
+          leftClassName="flex min-w-0 items-center xl:py-12.75"
+          rightClassName="min-w-0 xl:pt-5 xl:pr-5"
           left={
-            <div className="font-normal">
-              <span className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">{`Dataset в ISCRA STORAGE `}</span>{" "}
-              <span className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">
-                {" "}
-                <br />{" "}
-              </span>{" "}
-              <span>
-                Логический объект в пространстве имён ZFS; Единица управления всё
-                администрирование идёт через датасеты; Типизированный объект
-                filesystem, volume, snapshot, clone, bookmark;
-                Иерархическое дерево с наследованием свойств. Транзакционное
-                свойство изменения фиксируются через TXG и uberblock.
-              </span>
+            <div className="min-w-0 font-light">
+              <h2 className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">
+                Dataset в ISCRA STORAGE
+              </h2>
+              <p>
+                <TechnologyLines
+                  lines={[
+                    "Логический объект в пространстве имён ZFS:",
+                    "Единица управления всё администрирование идёт через датасеты;",
+                    "Типизированный объект filesystem, volume, snapshot, clone;",
+                    "Иерархическое дерево с наследованием свойств. Транзакционное",
+                    "свойство изменения фиксируются через TXG и uberblock",
+                  ]}
+                />
+              </p>
             </div>
           }
           right={
-            <div className="font-normal">
-              <span>{`Каждый `}</span>{" "}
-              <span className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">
-                Dataset
-              </span>{" "}
-              <span className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">{` `}</span>{" "}
-              <span>{`в ISCRA STORAGE обладает возможностью использовать 86 параметров, управляющих поведением `}</span>{" "}
-              <span className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">
-                Dataset.
-              </span>
-            </div>
+            <p className="font-normal text-[#1f1f1f] dark:text-[#a1a1a1]">
+              <TechnologyLines
+                lines={[
+                  "Каждый Dataset в ISCRA STORAGE имеет 86",
+                  "параметров, управляющих его поведением.",
+                ]}
+              />
+            </p>
           }
         />
       </div>

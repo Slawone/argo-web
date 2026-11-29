@@ -170,7 +170,7 @@ export default function IscraAtomicSnapshot() {
       <PartnerLogos items={iscraVariants.logos} />
       <PartnerInfo className="xl:pt-17.25" textClassName="max-w-260">
         <span className="xl:text-[30px]">
-          <span className="title-color font-bold">ISCRA STORAGE:</span> Рекурсивные снимки, с
+          <span className="title-color font-bold">ISCRA STORAGE:</span> Рекурсивные снимки с
           единым согласованным моментом времени
         </span>
       </PartnerInfo>

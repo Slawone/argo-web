@@ -63,9 +63,9 @@ export default function GravitonSkh424a24bm() {
         <span className="title-color font-normal">
           Высокопроизводительная система хранения данных: {MODEL}:
         </span>{" "}
-        Контроллеры системы хранения с AMD EPYC 7513, обеспечивают параллелизм
+        Контроллеры системы хранения с AMD EPYC 7513 обеспечивают параллелизм
         и помогают достигать самых высоких показателей{" "}
-        <span className="title-color">Throughput</span>
+        <span className="title-color">Throughput.</span>
       </PartnerCompound>
       <PartnerInfo>
         <span className="font-medium xl:text-[30px]">

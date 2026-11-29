@@ -1,6 +1,7 @@
 "use client";
 
 import { Check, Minus, Plus, RotateCcw } from "lucide-react";
+import { useState } from "react";
 import { cn } from "@/utils";
 import { DISKS_MAX, DISK_SIZES_TB, VDEV_TYPES, plural } from "@/lib/zfs";
 
@@ -16,7 +17,30 @@ const pillClassName = (active) =>
   );
 
 const Stepper = ({ id, value, min, max, onChange, disabled }) => {
-  const set = (next) => onChange(Math.min(Math.max(next, min), max));
+  const [input, setInput] = useState({
+    text: String(value),
+    value,
+    min,
+    max,
+    disabled,
+  });
+  const changed =
+    input.value !== value ||
+    input.min !== min ||
+    input.max !== max ||
+    input.disabled !== disabled;
+  // External changes (sliders, topology or bounds) supersede an unfinished draft.
+  if (changed) setInput({ text: String(value), value, min, max, disabled });
+
+  const set = (next) => {
+    const bounded = Math.min(Math.max(Math.trunc(next), min), max);
+    setInput({ text: String(bounded), value, min, max, disabled });
+    if (bounded !== value) onChange(bounded);
+  };
+  const commit = (text) => {
+    const number = text.trim() === "" ? NaN : Number(text);
+    set(Number.isFinite(number) ? number : value);
+  };
 
   return (
     <div className="flex flex-col gap-2">
@@ -42,8 +66,26 @@ const Stepper = ({ id, value, min, max, onChange, disabled }) => {
           min={min}
           max={max}
           disabled={disabled}
-          value={value}
-          onChange={(e) => set(parseInt(e.target.value, 10) || min)}
+          value={changed ? String(value) : input.text}
+          onChange={(e) => {
+            const text = e.currentTarget.value;
+            const number = e.currentTarget.valueAsNumber;
+            setInput({ text, value, min, max, disabled });
+            if (
+              Number.isInteger(number) &&
+              number >= min &&
+              number <= max &&
+              number !== value
+            )
+              onChange(number);
+          }}
+          onBlur={(e) => commit(e.currentTarget.value)}
+          onKeyDown={(e) => {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              commit(e.currentTarget.value);
+            }
+          }}
           className="w-full min-w-0 text-center bg-transparent title-color font-light text-lg focus:outline-none [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
         />
         <button
@@ -78,6 +120,7 @@ export const ConfigPanel = ({
   onConfigChange,
   onTopologyChange,
   onReset,
+  resetVersion,
 }) => {
   const type = VDEV_TYPES[config.vdevType];
 
@@ -106,6 +149,7 @@ export const ConfigPanel = ({
           Дисков в системе
         </label>
         <Stepper
+          key={`total-${resetVersion}`}
           id="disks-total"
           value={config.disksTotal}
           min={1}
@@ -177,6 +221,7 @@ export const ConfigPanel = ({
           Дисков в VDEV (ширина)
         </label>
         <Stepper
+          key={`width-${config.vdevType}-${resetVersion}`}
           id="disks-per-vdev"
           value={pool.width}
           min={type.minWidth}

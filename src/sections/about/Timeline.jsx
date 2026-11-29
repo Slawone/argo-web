@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { ExternalLink } from "lucide-react";
 import { Separator_3 } from "@/ui/svg";
 
@@ -410,8 +409,10 @@ export const Timeline = () => (
         compact
         materials={
           <div className="flex flex-wrap gap-5">
-            <Link
-              href="/"
+            <a
+              href="https://t.me/argo_technology_ist"
+              target="_blank"
+              rel="noopener noreferrer"
               className="button inline-flex items-center gap-2.5 rounded-lg! border-[#00B6CC] bg-white px-7.5! text-base dark:bg-[#0a0a0a]"
             >
               <Image
@@ -422,7 +423,7 @@ export const Timeline = () => (
                 className="invert dark:invert-0"
               />
               ARGO.TECH
-            </Link>
+            </a>
             <a
               href="https://companies.rbc.ru/id/1165007052583-argotech/"
               target="_blank"
@@ -438,8 +439,10 @@ export const Timeline = () => (
               />
               РБК
             </a>
-            <button
-              type="button"
+            <a
+              href="https://tenchat.ru/1165007052583"
+              target="_blank"
+              rel="noopener noreferrer"
               className="button inline-flex items-center gap-2.5 rounded-lg! border-[#00B6CC] bg-white px-7.5! text-base uppercase dark:bg-[#0a0a0a]"
             >
               <Image
@@ -450,7 +453,7 @@ export const Timeline = () => (
                 className="invert dark:invert-0"
               />
               TenChat
-            </button>
+            </a>
           </div>
         }
       >

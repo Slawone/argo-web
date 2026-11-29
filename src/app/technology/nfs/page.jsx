@@ -294,7 +294,7 @@ export default function IscraNfs() {
       <PartnerInfo className="xl:pt-27" textClassName="max-w-260">
         <span className="xl:text-[30px]">
           <span className="title-color font-medium">Для ISCRA STORAGE:</span> NFS является
-          нативной сетевой файловой системой и в ОС она
+          нативной сетевой файловой системой, и в ОС она
           <br className="hidden xl:inline" /> интегрирована как с ядром, так и с файловой
           системой
         </span>
