@@ -133,7 +133,7 @@ const useItems = [
   {
     title: "Persistent L2ARC",
     label:
-      "С включённым persistent L2ARC кэш восстанавливается после перезагрузки. Это критично для систем, которые часто перезагружаются иначе кэш каждый раз холодный.",
+      "С включённым persistent L2ARC кэш восстанавливается после перезагрузки. Это критично для систем, которые часто перезагружаются, иначе кэш каждый раз холодный.",
   },
 ];
 
@@ -179,7 +179,7 @@ export default function IscraArc() {
         titleClassName="xl:text-[55px] xl:leading-[1.5]"
         subtitleClassName="text-[#a1a1a1] dark:text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
-        ARC (Adaptive Replacement Cache) алгоритм кэширования, для управления
+        ARC (Adaptive Replacement Cache) алгоритм кэширования для управления
         оперативной памятью.
       </IscraProtocolHero>
       <PartnerLogos items={iscraVariants.logos} />
@@ -240,14 +240,14 @@ export default function IscraArc() {
             В ISCRA STORAGE есть один кэш чтения в оперативной памяти (ARC), опциональный
             второй кэш чтения на диске (L2ARC) и два типа устройств на пути записи,
             которые часто ошибочно принимают за кэши, но они ими не являются: отдельный
-            журнал намерений (SLOG)
+            журнал намерений (SLOG).
           </p>
         }
         right={
           <div className="flex h-full flex-col">
             <p className="text-color font-normal text-base md:text-lg xl:text-[20px] xl:leading-8.25">
               ARC ускоряет чтение, SLOG ускоряет синхронную запись. Они не конкурируют
-              и не дополняют друг друга напрямую в Native ZFS ISCRA STORAGE они решают
+              и не дополняют друг друга напрямую в Native ZFS ISCRA STORAGE, они решают
               разные задачи.
             </p>
             <div className="mt-6 xl:mt-23.75">

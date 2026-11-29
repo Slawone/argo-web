@@ -1,30 +1,51 @@
 "use client";
 
 import Script from "next/script";
-import { useEffect } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
-import Image from "next/image";
 import { YM_ID } from "@/config";
 import { CONSENT_EVENT } from "./ConsentProvider";
+
+const METRIKA_HOST = "argo.tech";
+const subscribe = () => () => {};
+const getServerSnapshot = () => false;
+const getClientSnapshot = () => window.location.hostname === METRIKA_HOST;
 
 export const Metrika = () => {
   const pathname = usePathname();
   const searchParams = useSearchParams();
+  // Static exports also run on local and preview hosts. Enable tracking only
+  // after hydration, when the actual browser hostname is available.
+  const enabled = useSyncExternalStore(
+    subscribe,
+    getClientSnapshot,
+    getServerSnapshot,
+  );
 
   useEffect(() => {
+    if (
+      !enabled ||
+      window.location.hostname !== METRIKA_HOST ||
+      localStorage.getItem("cookie_consent") !== "true" ||
+      !window.__ymInited ||
+      typeof window.ym !== "function"
+    )
+      return;
+
     const query = searchParams.toString();
     const url = pathname + (query ? `?${query}` : "");
 
-    if (typeof window !== "undefined" && window.ym) {
-      window.ym(YM_ID, "hit", url);
-    }
-  }, [pathname, searchParams]);
+    window.ym(YM_ID, "hit", url);
+  }, [enabled, pathname, searchParams]);
+
+  if (!enabled) return null;
 
   return (
-    <>
-      <Script id="yandex-metrika" strategy="afterInteractive">
-        {`
+    <Script id="yandex-metrika" strategy="afterInteractive">
+      {`
           function __argoInitYm() {
+            if (window.location.hostname !== ${JSON.stringify(METRIKA_HOST)}) return;
+            if (localStorage.getItem("cookie_consent") !== "true") return;
             if (window.__ymInited) return;
             window.__ymInited = true;
             (function(m,e,t,r,i,k,a){
@@ -52,14 +73,6 @@ export const Metrika = () => {
           }
           window.addEventListener("${CONSENT_EVENT}", __argoInitYm);
         `}
-      </Script>
-
-      <noscript>
-        <div>
-          <Image src={"https://mc.yandex.ru/watch/" + YM_ID} width={0} height={0} style={{ position: "absolute", left: "-9999px" }}
-            alt="" />
-        </div>
-      </noscript>
-    </>
+    </Script>
   );
 };
