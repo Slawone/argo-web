@@ -40,6 +40,7 @@ const ruMap = {
   s3: "S3",
   monitoring: "Мониторинг",
   ai: "ИИ",
+  reestr: 'Документация ISCRA STORAGE',
 };
 
 const unlinkedSegments = new Set(["technology"]);

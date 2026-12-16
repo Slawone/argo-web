@@ -82,7 +82,39 @@ const certificates = [
   },
 ];
 
+const reestr = [
+  {
+    title: "Описание функциональных характеристик",
+    href: "/reestr/Argo_1_6_Functional_Description.pdf",
+  },
+  {
+    title: "Руководство по установке",
+    href: "/reestr/Argo_1_6_Installation_Guide.pdf",
+  },
+  {
+    title: "Руководство по эксплуатации",
+    href: "",
+  },
+  {
+    title: "Описание процессов поддержания жизненного цикла ПО",
+    href: "",
+  },
+  {
+    title: "Условия гарантийного обслуживания и технической поддержки",
+    href: "/reestr/Argo_1_6_Argo_Warranty_and_Technical_Support.pdf",
+  },
+  {
+    title: "Лицензионная политика",
+    href: "/reestr/Argo_1_6_Argo_Licensing_Policy.pdf",
+  },
+  {
+    title: "Сведения о версии 1.6",
+    href: "/reestr/Argo_1_6_Release_Notes.pdf",
+  },
+];
+
 export const documentsVariants = {
   docs,
   certificates,
+  reestr,
 };
