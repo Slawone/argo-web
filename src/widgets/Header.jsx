@@ -17,6 +17,32 @@ const navItems = [
       { label: "S3 STORAGE", href: "/storage/s3storage" },
     ],
   },
+  {
+    label: "Технологии",
+    href: " ",
+    children: [
+      { label: "Калькулятор", href: "/calculator/" },
+      { label: "Фундамент", href: "/technology/nativezfs/" },
+      { label: "Отказоустойчивость", href: "/technology/raid-z/" },
+      { label: "Эффективность", href: "/technology/raid-z1/" },
+      { label: "Надёжность", href: "/technology/raid-z2/" },
+      { label: "Сверхнадёжность", href: "/technology/raid-z3/" },
+      { label: "Целостность", href: "/technology/dittoblocks/" },
+      { label: "Согласованность", href: "/technology/atomicsnapshot/" },
+      { label: "Самодиагностика", href: "/technology/fma/" },
+      { label: "Безопасность", href: "/technology/crow/" },
+      { label: "Клонирование", href: "/technology/writableclone/" },
+      { label: "Совместимость", href: "/storage/iscrastorage/hcl/" },
+      { label: "Атомарность", href: "/technology/uberblock/" },
+      { label: "Гранулярность", href: "/technology/dataset/" },
+      { label: "Модульность", href: "/technology/vdev/" },
+      { label: "Ускорение", href: "/technology/writableclone/" },
+      { label: "Доступность", href: "/technology/nfs/" },
+      { label: "Адаптивность", href: "/technology/mrumfu/" },
+      { label: "Масштабируемость", href: "/technology/pool/" },
+      { label: "Быстродействие", href: "/technology/arc/" },
+    ],
+  },
   { label: "Партнеры", href: "/partners" },
   { label: "О компании", href: "/about" },
   { label: "Блог", href: "/blog" },
@@ -39,12 +65,14 @@ export const Header = () => {
   }, [open]);
 
   useEffect(() => {
-    const handleResize = () => {
-      if (window.innerWidth >= 768) setOpen(false);
+    const desktopViewport = window.matchMedia("(min-width: 840px)");
+    const handleViewportChange = (event) => {
+      if (event.matches) setOpen(false);
     };
 
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
+    desktopViewport.addEventListener("change", handleViewportChange);
+    return () =>
+      desktopViewport.removeEventListener("change", handleViewportChange);
   }, []);
 
   useEffect(() => {
@@ -72,12 +100,15 @@ export const Header = () => {
         </Link>
         <DesktopMenu items={navItems} />
         <div className="flex-center gap-2 ml-auto">
-          <Link href="/contacts" className="button button-secondary hidden items-center md:flex">
+          <Link
+            href="/contacts"
+            className="button button-secondary hidden items-center min-[840px]:flex"
+          >
             Контакты
           </Link>
           <Button
             variant="secondary"
-            className="md:hidden border-none"
+            className="min-[840px]:hidden border-none"
             onClick={() => setOpen(!open)}
           >
             <Menu />

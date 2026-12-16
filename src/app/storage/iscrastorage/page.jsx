@@ -105,6 +105,9 @@ export default function IscraStorage() {
             <Link href="/storage/iscrastorage/certification/" className="button button-primary flex-center">
               Совместимость
             </Link>
+            <Link href="/reestr/" className="button button-primary flex-center">
+              Документация
+            </Link>
           </>
         }
         reestrHref="https://reestr.digital.gov.ru/reestr/307200/?sphrase_id=29283771"
