@@ -9,6 +9,7 @@ import { cn } from "@/utils";
 const linkClassName =
   "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white transition font-sans";
 const activeClassName = "text-black dark:text-white";
+const maxColumns = 4;
 
 const isActive = (pathname, href) =>
   pathname === href || pathname.startsWith(`${href}/`);
@@ -20,6 +21,8 @@ const Dropdown = ({ item }) => {
   const [hovered, setHovered] = useState(false);
   const [closed, setClosed] = useState(false);
   const visible = !closed && (open || hovered);
+  const hasColumns = item.children.length > maxColumns;
+  const rowsPerColumn = Math.ceil(item.children.length / maxColumns);
 
   useEffect(() => {
     if (!open) return;
@@ -96,14 +99,26 @@ const Dropdown = ({ item }) => {
       <div
         className={cn(
           "absolute left-0 top-full pt-4 transition-opacity",
+          hasColumns && "w-max",
           visible
             ? "visible opacity-100"
             : "invisible opacity-0 group-has-focus-visible:visible group-has-focus-visible:opacity-100",
         )}
       >
-        <ul className="min-w-44 rounded-xl border main-border bg-white dark:bg-black p-2 shadow-lg">
-          {item.children.map((child) => (
-            <li key={child.label}>
+        <ul
+          className={cn(
+            "min-w-44 rounded-xl border main-border bg-white dark:bg-black p-2 shadow-lg",
+            hasColumns &&
+              "grid grid-flow-col auto-cols-max overflow-x-auto",
+          )}
+          style={{
+            gridTemplateRows: hasColumns
+              ? `repeat(${rowsPerColumn}, auto)`
+              : undefined,
+          }}
+        >
+          {item.children.map((child, index) => (
+            <li key={`${child.label}-${index}`}>
               <Link
                 href={child.href}
                 onClick={close}
@@ -127,7 +142,7 @@ export const DesktopMenu = ({ items }) => {
   const pathname = usePathname();
 
   return (
-    <nav className="hidden md:flex items-center gap-6 transition-colors">
+    <nav className="hidden min-[840px]:flex items-center gap-6 transition-colors">
       {items.map((item) =>
         item.children ? (
           <Dropdown key={item.label} item={item} />
