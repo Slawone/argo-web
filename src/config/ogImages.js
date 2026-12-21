@@ -159,6 +159,14 @@ export const ogImages = {
     partnerLogo: { src: "public/norsitrans/logo.svg", width: 216, height: 44 },
     image: { src: "public/norsitrans/paladin212-dark.svg", width: 520, height: 375 },
   },
+  "jbod-12": {
+    alt: "Дисковый массив Норси Транс JBOD-12",
+    title: "Дисковый массив JBOD-12",
+    subtitle: "Двухпутевая архитектура (Dual-Path)",
+    accent: "#007AFF",
+    partnerLogo: { src: "public/norsitrans/logo.svg", width: 216, height: 44 },
+    image: { src: "public/norsitrans/jbod12-hero-dark.svg", width: 520, height: 180 },
+  },
   "paladin-14": {
     alt: "Контроллер СХД Норси Транс ПАЛАДИН-14",
     title: "Контроллер СХД ПАЛАДИН-14",

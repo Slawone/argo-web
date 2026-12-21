@@ -1,0 +1,145 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="527" height="97" viewBox="0 0 527 97" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1321317960">
+<g id="Group 1321317872">
+<rect id="Rectangle 158686" x="1.5" y="1.5" width="524" height="94" stroke-width="3" stroke="#007AFF"/>
+<line id="Line 411" x1="147.5" y1="2" x2="147.5" y2="95" stroke-width="3" stroke="#007AFF"/>
+<line id="Line 413" x1="23.5" y1="3" x2="23.5" y2="94" stroke-width="3" stroke="#007AFF"/>
+<line id="Line 412" x1="378.5" y1="2" x2="378.5" y2="95" stroke-width="3" stroke="#007AFF"/>
+<line id="Line 414" x1="506.5" y1="3" x2="506.5" y2="94" stroke-width="3" stroke="#007AFF"/>
+</g>
+<rect id="Rectangle 158687" x="154.5" y="7.5" width="217" height="38" stroke="#007AFF"/>
+<rect id="Rectangle 158688" x="154.5" y="52.5" width="217" height="38" stroke="#007AFF"/>
+<rect id="Rectangle 158689" x="183.5" y="26.5" width="49" height="15" stroke="#007AFF"/>
+<rect id="Rectangle 158698" x="183.5" y="71.5" width="49" height="15" stroke="#007AFF"/>
+<rect id="Rectangle 158699" x="238.5" y="71.5" width="49" height="15" stroke="#007AFF"/>
+<rect id="Rectangle 158690" x="238.5" y="26.5" width="49" height="15" stroke="#007AFF"/>
+<rect id="Rectangle 158691" x="297.5" y="26.5" width="20" height="15" stroke="#007AFF"/>
+<rect id="Rectangle 158700" x="297.5" y="72.5" width="20" height="15" stroke="#007AFF"/>
+<rect id="Rectangle 158692" x="321.5" y="26.5" width="20" height="15" stroke="#007AFF"/>
+<rect id="Rectangle 158701" x="321.5" y="72.5" width="20" height="15" stroke="#007AFF"/>
+<rect id="Rectangle 158693" x="344.5" y="26.5" width="14" height="15" stroke="#007AFF"/>
+<rect id="Rectangle 158702" x="344.5" y="71.5" width="14" height="15" stroke="#007AFF"/>
+<line id="Line 415" x1="208.5" y1="27" x2="208.5" y2="41" stroke="#007AFF"/>
+<line id="Line 417" x1="208.5" y1="72" x2="208.5" y2="86" stroke="#007AFF"/>
+<line id="Line 416" x1="262.5" y1="27" x2="262.5" y2="41" stroke="#007AFF"/>
+<line id="Line 418" x1="262.5" y1="72" x2="262.5" y2="86" stroke="#007AFF"/>
+<mask id="stroke0_0_4" fill="white">
+<path d="M357 7H372V22H361C358.791 22 357 20.2091 357 18V7Z"/>
+</mask>
+<path id="Rectangle 158694" d="M357 7H372V22H361C358.791 22 357 20.2091 357 18V7Z" stroke-width="2" stroke="#007AFF" mask="url(#stroke0_0_4)"/>
+<mask id="stroke1_0_4" fill="white">
+<path d="M357 52H372V67H361C358.791 67 357 65.2091 357 63V52Z"/>
+</mask>
+<path id="Rectangle 158697" d="M357 52H372V67H361C358.791 67 357 65.2091 357 63V52Z" stroke-width="2" stroke="#007AFF" mask="url(#stroke1_0_4)"/>
+<mask id="stroke2_0_4" fill="white">
+<path d="M154 7H169V18C169 20.2091 167.209 22 165 22H154V7Z"/>
+</mask>
+<path id="Rectangle 158696" d="M154 7H169V18C169 20.2091 167.209 22 165 22H154V7Z" stroke-width="2" stroke="#007AFF" mask="url(#stroke2_0_4)"/>
+<mask id="stroke3_0_4" fill="white">
+<path d="M154 52H169V63C169 65.2091 167.209 67 165 67H154V52Z"/>
+</mask>
+<path id="Rectangle 158695" d="M154 52H169V63C169 65.2091 167.209 67 165 67H154V52Z" stroke-width="2" stroke="#007AFF" mask="url(#stroke3_0_4)"/>
+<circle id="Ellipse 2238" cx="161.5" cy="14.5" r="5" stroke="#007AFF"/>
+<circle id="Ellipse 2239" cx="161.5" cy="14.5" r="2" stroke="#007AFF"/>
+<circle id="Ellipse 2242" cx="364.5" cy="14.5" r="5" stroke="#007AFF"/>
+<circle id="Ellipse 2243" cx="364.5" cy="14.5" r="2" stroke="#007AFF"/>
+<circle id="Ellipse 2244" cx="364.5" cy="59.5" r="5" stroke="#007AFF"/>
+<circle id="Ellipse 2245" cx="364.5" cy="59.5" r="2" stroke="#007AFF"/>
+<circle id="Ellipse 2240" cx="161.5" cy="59.5" r="5" stroke="#007AFF"/>
+<circle id="Ellipse 2241" cx="161.5" cy="59.5" r="2" stroke="#007AFF"/>
+<line id="Line 419" x1="195" y1="34.5" x2="203" y2="34.5" stroke="#007AFF"/>
+<line id="Line 420" x1="219" y1="34.5" x2="227" y2="34.5" stroke="#007AFF"/>
+<line id="Line 421" x1="249" y1="34.5" x2="257" y2="34.5" stroke="#007AFF"/>
+<line id="Line 422" x1="273" y1="34.5" x2="281" y2="34.5" stroke="#007AFF"/>
+<line id="Line 423" x1="273" y1="79.5" x2="281" y2="79.5" stroke="#007AFF"/>
+<line id="Line 424" x1="249" y1="79.5" x2="257" y2="79.5" stroke="#007AFF"/>
+<line id="Line 425" x1="219" y1="79.5" x2="227" y2="79.5" stroke="#007AFF"/>
+<line id="Line 426" x1="195" y1="79.5" x2="203" y2="79.5" stroke="#007AFF"/>
+<circle id="Ellipse 2246" cx="188.5" cy="33.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2247" cx="188.5" cy="38.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2254" cx="188.5" cy="78.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2255" cx="188.5" cy="83.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2256" cx="212.5" cy="78.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2257" cx="212.5" cy="83.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2258" cx="242.5" cy="78.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2259" cx="242.5" cy="83.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2260" cx="266.5" cy="78.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2261" cx="266.5" cy="83.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2262" cx="292" cy="77" r="1.75" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2263" cx="292" cy="82" r="1.75" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2264" cx="292" cy="32" r="1.75" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2265" cx="292" cy="37" r="1.75" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2266" cx="354" cy="33" r="1.75" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2267" cx="354" cy="38" r="1.75" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2268" cx="354" cy="78" r="1.75" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2269" cx="354" cy="83" r="1.75" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2248" cx="212.5" cy="33.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2249" cx="212.5" cy="38.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2250" cx="242.5" cy="33.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2251" cx="242.5" cy="38.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2252" cx="266.5" cy="33.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<circle id="Ellipse 2253" cx="266.5" cy="38.5" r="1.25" stroke-width="0.5" stroke="#007AFF"/>
+<rect id="Rectangle 158703" x="53.5" y="17.5" width="5" height="62" rx="2.5" stroke="#007AFF"/>
+<rect id="Rectangle 158704" x="27.5" y="58.5" width="21" height="29" stroke="#007AFF"/>
+<g id="Group 1321317874">
+<rect id="Rectangle 158705" x="40.75" y="30.75" width="7.5" height="13.5" stroke-width="1.5" stroke="#007AFF"/>
+<line id="Line 427" x1="41" y1="36.25" x2="48" y2="36.25" stroke-width="1.5" stroke="#007AFF"/>
+</g>
+<mask id="stroke4_0_4" fill="white">
+<path d="M29 64C29 61.7909 30.7909 60 33 60H46V86H33C30.7909 86 29 84.2091 29 82V64Z"/>
+</mask>
+<path id="Rectangle 158706" d="M46 60H33C30.7909 60 29 61.7909 29 64V82C29 84.2091 30.7909 86 33 86H46V60Z" stroke-width="2" stroke="#007AFF" mask="url(#stroke4_0_4)"/>
+<rect id="Rectangle 158707" x="38.5" y="64.5" width="4" height="2" stroke="#007AFF"/>
+<rect id="Rectangle 158708" x="32.5" y="72.5" width="4" height="2" stroke="#007AFF"/>
+<rect id="Rectangle 158709" x="38.5" y="80.5" width="4" height="2" stroke="#007AFF"/>
+<rect id="Rectangle 158710" x="25.5" y="14.5" width="10" height="12" stroke="#007AFF"/>
+<circle id="Ellipse 2275" cx="31" cy="38" r="3.5" stroke="#007AFF"/>
+<rect id="Rectangle 158711" x="412.5" y="17.5" width="5" height="62" rx="2.5" stroke="#007AFF"/>
+<rect id="Rectangle 158712" x="382.5" y="58.5" width="21" height="29" stroke="#007AFF"/>
+<g id="Group 1321317879">
+<rect id="Rectangle 158705_2" x="395.75" y="30.75" width="7.5" height="13.5" stroke-width="1.5" stroke="#007AFF"/>
+<line id="Line 427_2" x1="396" y1="36.25" x2="403" y2="36.25" stroke-width="1.5" stroke="#007AFF"/>
+</g>
+<mask id="stroke5_0_4" fill="white">
+<path d="M384 64C384 61.7909 385.791 60 388 60H401V86H388C385.791 86 384 84.2091 384 82V64Z"/>
+</mask>
+<path id="Rectangle 158713" d="M401 60H388C385.791 60 384 61.7909 384 64V82C384 84.2091 385.791 86 388 86H401V60Z" stroke-width="2" stroke="#007AFF" mask="url(#stroke5_0_4)"/>
+<rect id="Rectangle 158714" x="393.5" y="64.5" width="4" height="2" stroke="#007AFF"/>
+<rect id="Rectangle 158715" x="387.5" y="72.5" width="4" height="2" stroke="#007AFF"/>
+<rect id="Rectangle 158716" x="393.5" y="80.5" width="4" height="2" stroke="#007AFF"/>
+<rect id="Rectangle 158717" x="380.5" y="14.5" width="10" height="12" stroke="#007AFF"/>
+<circle id="Ellipse 2276" cx="386" cy="38" r="3.5" stroke="#007AFF"/>
+<g id="Group 1321317876">
+<circle id="Ellipse 2276_2" cx="64" cy="10" r="2.5" stroke="#007AFF"/>
+<circle id="Ellipse 2277" cx="141" cy="8" r="2.5" stroke="#007AFF"/>
+<circle id="Ellipse 2278" cx="141" cy="88" r="2.5" stroke="#007AFF"/>
+<circle id="Ellipse 2279" cx="64" cy="88" r="2.5" stroke="#007AFF"/>
+<path id="Polygon 12" d="M141 7.99878L104.016 46.8995C102.895 48.0792 102.918 49.9381 104.07 51.0887L141 87.9922" stroke-linecap="round" stroke="#007AFF"/>
+<path id="Polygon 13" d="M64 88L99.9601 51.0936C101.095 49.9286 101.095 48.0714 99.9601 46.9064L64 10" stroke-linecap="round" stroke="#007AFF"/>
+<g id="Group 1321317873">
+<circle id="Ellipse 2271" cx="102" cy="48" r="39.5" stroke="#007AFF"/>
+<circle id="Ellipse 2272" cx="102" cy="48" r="29.5" stroke="#007AFF"/>
+<circle id="Ellipse 2273" cx="102" cy="48" r="19.5" stroke="#007AFF"/>
+<circle id="Ellipse 2274" cx="102" cy="49" r="9.5" stroke="#007AFF"/>
+</g>
+</g>
+<g id="Group 1321317878">
+<circle id="Ellipse 2276_3" cx="423" cy="10" r="2.5" stroke="#007AFF"/>
+<circle id="Ellipse 2277_2" cx="500" cy="8" r="2.5" stroke="#007AFF"/>
+<circle id="Ellipse 2278_2" cx="500" cy="88" r="2.5" stroke="#007AFF"/>
+<circle id="Ellipse 2279_2" cx="423" cy="88" r="2.5" stroke="#007AFF"/>
+<path id="Polygon 12_2" d="M500 7.99878L463.016 46.8995C461.895 48.0792 461.918 49.9381 463.07 51.0887L500 87.9922" stroke-linecap="round" stroke="#007AFF"/>
+<path id="Polygon 13_2" d="M423 88L458.96 51.0936C460.095 49.9286 460.095 48.0714 458.96 46.9064L423 10" stroke-linecap="round" stroke="#007AFF"/>
+<g id="Group 1321317877">
+<circle id="Ellipse 2271_2" cx="461" cy="48" r="39.5" stroke="#007AFF"/>
+<circle id="Ellipse 2272_2" cx="461" cy="48" r="29.5" stroke="#007AFF"/>
+<circle id="Ellipse 2273_2" cx="461" cy="48" r="19.5" stroke="#007AFF"/>
+<circle id="Ellipse 2274_2" cx="461" cy="49" r="9.5" stroke="#007AFF"/>
+</g>
+</g>
+<circle id="Ellipse 2280" cx="13" cy="17" r="2.6" stroke-width="0.8" stroke="#007AFF"/>
+<circle id="Ellipse 2281" cx="13" cy="45" r="2.6" stroke-width="0.8" stroke="#007AFF"/>
+<circle id="Ellipse 2282" cx="516" cy="17" r="2.6" stroke-width="0.8" stroke="#007AFF"/>
+<circle id="Ellipse 2283" cx="516" cy="45" r="2.6" stroke-width="0.8" stroke="#007AFF"/>
+</g>
+</svg>
