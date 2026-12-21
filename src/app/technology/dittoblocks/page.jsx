@@ -64,7 +64,7 @@ export default function IscraDittoBlocks() {
         gridClassName="xl:text-[26.5px]"
         left={
           <p className={textClassName}>
-            <span className="text-[#FF1500] font-medium">Bit rot</span> (также известный как
+            <span id="bit-rot" className="scroll-mt-36 text-[#FF1500] font-medium">Bit rot</span> (также известный как
             тихое повреждение данных, silent data corruption) это самопроизвольное изменение
             одного или нескольких битов в блоке данных на носителе: Не сопровождается аппаратной
             ошибкой; Не обнаруживается стандартными средствами; Накапливается со временем

@@ -43,7 +43,24 @@ const navItems = [
       { label: "Быстродействие", href: "/technology/arc/" },
     ],
   },
-  { label: "Партнеры", href: "/partners" },
+  { 
+    label: "Партнеры", 
+    href: "/partners", 
+    children: [
+      {
+        label: "Гравитон",
+        href: "/partners/graviton/",
+      },
+      {
+        label: "Норси Транс",
+        href: "/partners/norsitrans/",
+      },
+      {
+        label: "Ютинет",
+        href: "/partners/utinet/",
+      },
+    ] 
+  },
   { label: "О компании", href: "/about" },
   { label: "Блог", href: "/blog" },
   // { label: "Документация", href: "/documentation" },

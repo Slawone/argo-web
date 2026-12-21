@@ -11,6 +11,7 @@ const ruMap = {
   partners: "Партнеры",
   graviton: "Гравитон",
   norsitrans: "Норси Транс",
+  utinet: "Ютинет",
   iscrastorage: "ISCRA STORAGE",
   s3storage: "S3 STORAGE",
   certification: "Сертификаты",
@@ -49,6 +50,8 @@ export const Breadcrumbs = ({ className, lastLabel }) => {
   const pathname = usePathname();
   const segments = pathname.split("/").filter(Boolean);
 
+  const hrefFor = (index) => "/" + segments.slice(0, index + 1).join("/");
+
   const labelFor = (segment, index) =>
     index === segments.length - 1 && lastLabel
       ? lastLabel
@@ -59,7 +62,7 @@ export const Breadcrumbs = ({ className, lastLabel }) => {
     ...segments
       .map((segment, index) => ({
         segment,
-        href: "/" + segments.slice(0, index + 1).join("/"),
+        href: hrefFor(index),
         label: labelFor(segment, index),
       }))
       .filter(({ segment }) => !unlinkedSegments.has(segment)),
@@ -77,7 +80,7 @@ export const Breadcrumbs = ({ className, lastLabel }) => {
         </Link>
 
         {segments.map((segment, index) => {
-          const href = "/" + segments.slice(0, index + 1).join("/");
+          const href = hrefFor(index);
           const isLast = index === segments.length - 1;
           const label = labelFor(segment, index);
 

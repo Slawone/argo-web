@@ -93,11 +93,11 @@ const reestr = [
   },
   {
     title: "Руководство по эксплуатации",
-    href: "",
+    href: "/reestr/Argo_1_6_Operation_Manual.pdf",
   },
   {
     title: "Описание процессов поддержания жизненного цикла ПО",
-    href: "",
+    href: "/reestr/Argo_1_6_Argo_Software_Lifecycle.pdf",
   },
   {
     title: "Условия гарантийного обслуживания и технической поддержки",
