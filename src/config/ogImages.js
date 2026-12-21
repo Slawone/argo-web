@@ -159,6 +159,14 @@ export const ogImages = {
     partnerLogo: { src: "public/norsitrans/logo.svg", width: 216, height: 44 },
     image: { src: "public/norsitrans/paladin212-dark.svg", width: 520, height: 375 },
   },
+  "jbod-120": {
+    alt: "Дисковый массив Норси Транс JBOD-120",
+    title: "Дисковый массив JBOD-120",
+    subtitle: "120 дисков в одном корпусе 4U",
+    accent: "#007AFF",
+    partnerLogo: { src: "public/norsitrans/logo.svg", width: 216, height: 44 },
+    image: { src: "public/norsitrans/jbod120-hero-dark.png", width: 520, height: 317 },
+  },
   "jbod-25": {
     alt: "Дисковый массив Норси Транс JBOD-25",
     title: "Дисковый массив JBOD-25",

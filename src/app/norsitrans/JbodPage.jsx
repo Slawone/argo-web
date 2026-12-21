@@ -31,6 +31,7 @@ function TechnologyLink({ href, children }) {
 export default function JbodPage({
   diskCount,
   formFactor,
+  hero,
   registryUrl,
   features,
   specifications,
@@ -43,6 +44,7 @@ export default function JbodPage({
   webUi,
 }) {
   const isJbod25 = diskCount === 25;
+  const isJbod120 = diskCount === 120;
   const name = `JBOD-${diskCount}`;
   const registryRow = [
     "Реестр Минпромторг",
@@ -52,7 +54,7 @@ export default function JbodPage({
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center gap-2 hover:underline"
-      aria-label={`Да, открыть запись ${name} в реестре Минпромторга`}
+      aria-label={isJbod120 ? "Открыть реестр Минпромторга" : `Да, открыть запись ${name} в реестре Минпромторга`}
     >
       Да <Image src="/norsitrans/registry.svg" width={36} height={36} alt="" />
     </a>,
@@ -61,35 +63,37 @@ export default function JbodPage({
   return (
     <main className="font-sans bg-white dark:bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" lastLabel={name} />
-      <PartnerProductHero
-        title={`Дисковый массив\nНорси Транс ${name}`}
-        titleClassName={`${textColor} normal-case`}
-        subtitle={
-          <>
-            Это двухпутевой массив с горячей заменой SAS-<br className="hidden xl:inline" />модулей ввода-вывода и блоков питания.
-            <br className="hidden xl:inline" /> Поддерживает установку до {diskCount} дисков форм-фактора
-            <br className="hidden xl:inline" /> {formFactor}&quot;, оснащён Ethernet-управлением и встроенной
-            <br className="hidden xl:inline" /> диагностикой.
-          </>
-        }
-        subtitleClassName={`${textColor} font-light`}
-        image={{ src: "/norsitrans/jbod12-hero-dark.svg", width: 657, height: 227 }}
-        imageLight={{
-          src: "/norsitrans/jbod12-hero-light.svg",
-          width: 527,
-          height: 97,
-          className: "md:w-full md:ml-0 md:mt-0",
-        }}
-        imageClassName="md:mt-12 md:mx-auto md:w-full md:max-w-131.75"
-        serverOffset={{ x: 65, y: 65, right: 65 }}
-      />
+      {hero ?? (
+        <PartnerProductHero
+          title={`Дисковый массив\nНорси Транс ${name}`}
+          titleClassName={`${textColor} normal-case`}
+          subtitle={
+            <>
+              Это двухпутевой массив с горячей заменой SAS-<br className="hidden xl:inline" />модулей ввода-вывода и блоков питания.
+              <br className="hidden xl:inline" /> Поддерживает установку до {diskCount} дисков форм-фактора
+              <br className="hidden xl:inline" /> {formFactor}&quot;, оснащён Ethernet-управлением и встроенной
+              <br className="hidden xl:inline" /> диагностикой.
+            </>
+          }
+          subtitleClassName={`${textColor} font-light`}
+          image={{ src: "/norsitrans/jbod12-hero-dark.svg", width: 657, height: 227 }}
+          imageLight={{
+            src: "/norsitrans/jbod12-hero-light.svg",
+            width: 527,
+            height: 97,
+            className: "md:w-full md:ml-0 md:mt-0",
+          }}
+          imageClassName="md:mt-12 md:mx-auto md:w-full md:max-w-131.75"
+          serverOffset={{ x: 65, y: 65, right: 65 }}
+        />
+      )}
       <PartnerLogos items={norsiVariants.brandLogos} />
       <PartnerSplit
         hidePlus
         className="mt-2 md:mt-4 xl:mt-13"
-        gridClassName={`${textColor} md:grid-cols-[793fr_477fr] xl:text-[27px] xl:leading-[33.2px]`}
+        gridClassName={`${textColor} ${isJbod120 ? "md:grid-cols-[750fr_520fr]" : "md:grid-cols-[793fr_477fr]"} xl:text-[27px] xl:leading-[33.2px]`}
         leftClassName="xl:pr-4"
-        rightClassName={isJbod25 ? "xl:pl-6 xl:pr-3" : undefined}
+        rightClassName={isJbod25 || isJbod120 ? "xl:pl-6 xl:pr-3" : undefined}
         cellClassName="xl:px-7.5"
         left={
           <p>
@@ -137,19 +141,24 @@ export default function JbodPage({
       <PartnerSplit
         hidePlus
         className="mt-10 md:mt-16 xl:mt-25"
-        gridClassName={`${textColor} ${isJbod25 ? "md:grid-cols-[747fr_523fr]" : "md:grid-cols-[67fr_60fr]"} xl:text-[27px] xl:leading-[33.2px]`}
+        leftClassName={isJbod120 ? "xl:pr-4" : undefined}
+        gridClassName={`${textColor} ${isJbod25 || isJbod120 ? "md:grid-cols-[747fr_523fr]" : "md:grid-cols-[67fr_60fr]"} xl:text-[27px] xl:leading-[33.2px]`}
         cellClassName="xl:px-7.5"
         left={
           <p>
-            <span className="font-medium">{name}</span> {diagnostics}
+            <span className={isJbod120 ? undefined : "font-medium"}>{name}</span> {diagnostics}
           </p>
         }
         right={
           <div className="flex flex-col gap-8 xl:gap-10">
-            <p className={isJbod25 ? "text-base md:text-lg xl:text-xl xl:leading-[33.2px]" : undefined}>
+            <p className={isJbod25 || isJbod120 ? "text-base md:text-lg xl:text-xl xl:leading-[33.2px]" : undefined}>
               {webUi}
             </p>
-            <TechnologyLink href="/technology/fma/">FMA</TechnologyLink>
+            {isJbod120 ? (
+              <TechnologyLink href="/technology/dittoblocks/#bit-rot">Silent data corruption</TechnologyLink>
+            ) : (
+              <TechnologyLink href="/technology/fma/">FMA</TechnologyLink>
+            )}
           </div>
         }
       />
