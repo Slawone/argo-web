@@ -112,21 +112,21 @@ const paladinJbods = [
     title:
       "Полка расширения: JBOD-12\n12x3'5 SAS/SATA/SSD\n2x модуля ввода-вывода hot-swap\n4x100 Мбит порта управления\n1+1 модуля питания",
     minprom: true,
-    href: "/norsitrans/jbod-12/",
+    href: "/partners/norsitrans/jbod-12/",
     image: jbodImage,
   },
   {
     title:
       "Полка расширения: JBOD-25\n25x2'5 SAS/SATA/SSD\n2x модуля ввода-вывода hot-swap\n4x100 Мбит порта управления\n1+1 модуля питания",
     minprom: true,
-    href: "/norsitrans/jbod-25/",
+    href: "/partners/norsitrans/jbod-25/",
     image: jbodImage,
   },
   {
     title:
       "Полка расширения: JBOD-120\n120x3'5 SAS/SATA/SSD\n2x модуля ввода-вывода hot-swap\n4x100 Мбит порта управления\n2+1 модуля питания",
     minprom: true,
-    href: "/norsitrans/jbod-120/",
+    href: "/partners/norsitrans/jbod-120/",
     image: jbodImage,
   },
 ];

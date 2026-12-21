@@ -4,7 +4,7 @@ import JbodPage from "../JbodPage";
 const title = "Дисковый массив Норси Транс JBOD-12 | ARGO.TECH";
 const description =
   "JBOD-12 — двухпутевой массив с горячей заменой SAS-модулей ввода-вывода и блоков питания. Поддерживает установку до 12 дисков форм-фактора 3.5″.";
-const canonical = "/norsitrans/jbod-12/";
+const canonical = "/partners/norsitrans/jbod-12/";
 
 export const metadata = {
   title,

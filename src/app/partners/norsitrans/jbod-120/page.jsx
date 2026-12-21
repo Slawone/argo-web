@@ -5,7 +5,7 @@ import JbodPage from "../JbodPage";
 const title = "Дисковый массив Норси Транс JBOD-120 | ARGO.TECH";
 const description =
   "JBOD-120 — дисковая полка повышенной плотности 4U для масштабируемых СХД. Поддерживает до 120 HDD/SSD и подключается по SAS 12 Gb/s через порты miniSAS HD (SFF-8644).";
-const canonical = "/norsitrans/jbod-120/";
+const canonical = "/partners/norsitrans/jbod-120/";
 
 export const metadata = {
   title,

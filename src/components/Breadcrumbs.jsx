@@ -50,10 +50,7 @@ export const Breadcrumbs = ({ className, lastLabel }) => {
   const pathname = usePathname();
   const segments = pathname.split("/").filter(Boolean);
 
-  const hrefFor = (index) => {
-    if (index === 0 && segments[0] === "norsitrans") return "/partners/norsitrans/";
-    return "/" + segments.slice(0, index + 1).join("/");
-  };
+  const hrefFor = (index) => "/" + segments.slice(0, index + 1).join("/");
 
   const labelFor = (segment, index) =>
     index === segments.length - 1 && lastLabel
