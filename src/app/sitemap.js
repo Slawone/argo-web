@@ -22,6 +22,7 @@ const staticRoutes = [
   "/partners/norsitrans/paladin-212",
   "/partners/norsitrans/paladin-14",
   "/norsitrans/jbod-12",
+  "/norsitrans/jbod-25",
   "/docs",
   "/reestr",
   "/storage/iscrastorage/certification",
