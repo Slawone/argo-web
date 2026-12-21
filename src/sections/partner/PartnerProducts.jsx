@@ -23,7 +23,7 @@ export const PartnerProducts = ({ products, minprom, buttonClassName, className 
           const alt = product.soon
             ? ""
             : [product.title, product.model].filter(Boolean).join(" ");
-          const imageClassName = "w-full h-auto aspect-896/412 object-contain";
+          const imageClassName = product.image.className ?? "w-full h-auto aspect-896/412 object-contain";
 
           return (
             <motion.li

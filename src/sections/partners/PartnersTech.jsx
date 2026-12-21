@@ -22,8 +22,9 @@ const images = [
   },
   {
     source: "/partnersList/sutinet.svg",
-    alt: "sutinet",
-    link: "https://utinet.ru/?ysclid=mpnp6iafom625954926",
+    alt: "UTINET",
+    link: "/partners/utinet",
+    internal: true,
   },
   {
     source: "/partnersList/loading.svg",

@@ -119,6 +119,14 @@ export const ogImages = {
     partnerLogo: { src: "public/graviton/logo.svg", width: 216, height: 40 },
     image: { src: "public/graviton/graviton-intel.svg", width: 520, height: 239 },
   },
+  utinet: {
+    alt: "ARGO.TECH × UTINET",
+    title: "Российские системы хранения данных",
+    subtitle: "UTINET Prostor с ISCRA STORAGE",
+    accent: "#539ACD",
+    partnerLogo: { src: "public/utinet/logo.svg", width: 262, height: 30 },
+    image: { src: "public/utinet/diamond.svg", width: 420, height: 409 },
+  },
   norsitrans: {
     alt: "ARGO.TECH × Норси Транс",
     title: "Российские системы хранения данных",

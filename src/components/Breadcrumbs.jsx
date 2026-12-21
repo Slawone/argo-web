@@ -11,6 +11,7 @@ const ruMap = {
   partners: "Партнеры",
   graviton: "Гравитон",
   norsitrans: "Норси Транс",
+  utinet: "Ютинет",
   iscrastorage: "ISCRA STORAGE",
   s3storage: "S3 STORAGE",
   certification: "Сертификаты",

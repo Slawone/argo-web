@@ -73,6 +73,22 @@ body {
   @apply text-[#1f1f1f] dark:text-[#a1a1a1];
 }
 
+.page-utinet > section:not(:where(#contact)) {
+  & .text-color:not(.title-color),
+  &.text-color,
+  & h1.title-color {
+    @apply text-[#1f1f1f] dark:text-[#a1a1a1];
+  }
+
+  & .title-color {
+    @apply text-[#1f1f1f] dark:text-[#ededed];
+  }
+}
+
+.accent-utinet {
+  @apply text-[#539ACD];
+}
+
 .accent-norsi {
   @apply text-[#007AFF];
 }
@@ -107,6 +123,10 @@ body {
 
 .button-accent-graviton {
   @apply border-transparent bg-[#D40032] text-white hover:bg-[#b8002b] dark:bg-transparent dark:border-white/[.145] dark:text-white dark:hover:bg-[#1a1a1a];
+}
+
+.button-accent-utinet {
+  @apply border-transparent bg-[#539ACD] text-white dark:text-black;
 }
 
 .button-accent-norsi {

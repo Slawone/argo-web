@@ -32,8 +32,7 @@ export const PartnerSplit = ({
       <div
         className={cn(
           "grid md:grid-cols-[59fr_41fr] text-base md:text-xl lg:text-[28px] lg:leading-normal",
-          className,
-  gridClassName,
+          gridClassName,
         )}
       >
         <motion.div

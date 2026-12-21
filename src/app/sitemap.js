@@ -16,6 +16,7 @@ const staticRoutes = [
   "/partners/graviton/skh424a24bm",
   "/partners/graviton/skh424i24bm-ar",
   "/partners/norsitrans",
+  "/partners/utinet",
   "/partners/norsitrans/tiara-a4",
   "/partners/norsitrans/pantera-128",
   "/partners/norsitrans/paladin-212",

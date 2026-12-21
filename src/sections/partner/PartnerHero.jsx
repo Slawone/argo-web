@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { motionVariants } from "@/config";
 import { cn } from "@/utils";
 
-export const PartnerHero = ({ logo, title, visual, className, children }) => {
+export const PartnerHero = ({ logo, title, visual, className, contentClassName, children }) => {
   const { containerVariants, textVariants, imageVariants } = motionVariants;
 
   return (
@@ -21,6 +21,7 @@ export const PartnerHero = ({ logo, title, visual, className, children }) => {
           className={cn(
             "flex flex-col items-center gap-6 text-center",
             title ? "md:pl-10 xl:pl-10.5 xl:pb-10" : "md:gap-10",
+            contentClassName,
           )}
         >
           {logo && (
@@ -31,7 +32,7 @@ export const PartnerHero = ({ logo, title, visual, className, children }) => {
                 height={logo.height}
                 alt={logo.alt}
                 priority
-                className="dark:hidden w-56 md:w-72 lg:w-92 h-auto"
+                className={cn("dark:hidden w-56 md:w-72 lg:w-92 h-auto", logo.className)}
               />
               <Image
                 src={logo.dark}
@@ -39,7 +40,7 @@ export const PartnerHero = ({ logo, title, visual, className, children }) => {
                 height={logo.height}
                 alt=""
                 priority
-                className="hidden dark:block w-56 md:w-72 lg:w-92 h-auto"
+                className={cn("hidden dark:block w-56 md:w-72 lg:w-92 h-auto", logo.className)}
               />
             </motion.div>
           )}

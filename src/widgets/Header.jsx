@@ -55,6 +55,10 @@ const navItems = [
         label: "Норси Транс",
         href: "/partners/norsitrans/",
       },
+      {
+        label: "Ютинет",
+        href: "/partners/utinet/",
+      },
     ] 
   },
   { label: "О компании", href: "/about" },

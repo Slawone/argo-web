@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
+import { cn } from "@/utils";
 
-export const PartnerLogos = ({ items }) => {
+export const PartnerLogos = ({ items, gridClassName }) => {
   return (
     <section className="page-container px-4 py-8 md:py-12">
-      <ul className="grid grid-cols-2 md:grid-cols-5 gap-x-8 lg:gap-x-12.75 gap-y-6">
+      <ul className={cn("grid grid-cols-2 md:grid-cols-5 gap-x-8 lg:gap-x-12.75 gap-y-6", gridClassName)}>
         {items.map((item, index) => {
           const alt = item.label ?? "";
           const imageClassName = `h-auto ${item.className ?? ""}`;
