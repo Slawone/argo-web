@@ -1,8 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { motionVariants } from "@/config";
 import { useOrderForm } from "@/components";
@@ -10,19 +8,7 @@ import { Button } from "@/ui";
 
 export const StorageHero = () => {
   const { containerVariants, textVariants, imageVariants } = motionVariants;
-  const { resolvedTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
   const { open } = useOrderForm();
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  const srcPath =
-    mounted && resolvedTheme === "dark"
-      ? "/storage-hero-dark.svg"
-      : "/storage-hero-light.svg";
 
   return (
     <motion.section
@@ -55,7 +41,7 @@ export const StorageHero = () => {
         </motion.p>
         <motion.div variants={imageVariants} className="mb-5 mx-auto">
           <Image
-            src={srcPath}
+            src="/storage-hero-dark.svg"
             alt="storage"
             width={668}
             height={228}

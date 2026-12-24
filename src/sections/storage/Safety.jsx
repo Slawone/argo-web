@@ -17,7 +17,7 @@ export const Safety = () => {
     >
       <div className="grid md:grid-cols-[4fr_8fr]">
         {/* Левая колонка */}
-        <div className="font-light section-py px-4 md:border-r md:border-r-black/8 md:dark:border-white/14">
+        <div className="font-light section-py px-4 md:border-r md:border-white/14">
           <motion.h2
             variants={textVariants}
             className="text-base md:text-xl lg:text-[28px] font-light uppercase leading-none title-color sticky top-30"
@@ -27,7 +27,7 @@ export const Safety = () => {
         </div>
         {/* Правая колонка */}
         <div className="">
-          <div className="md:grid md:grid-cols-2 justify-between border-b border-b-black/8 md:dark:border-b-white/14">
+          <div className="md:grid md:grid-cols-2 justify-between border-b border-b-black/8 md:border-b-white/14">
             <div className="section-py px-4">
               <motion.div variants={textVariants} className="title-color text-lg md:text-xl lg:text-2xl md:mb-5 font-light">
                 На уровне приложений
@@ -43,7 +43,7 @@ export const Safety = () => {
               <Shield className="max-w-43.25 max-h-45.5" />
             </div>
           </div>
-          <div className="section-py px-4 border-b border-b-black/8 md:dark:border-b-white/14">
+          <div className="section-py px-4 border-b border-b-black/8 md:border-b-white/14">
             <div className="title-color text-lg md:text-xl lg:text-2xl md:mb-5 font-light">
               На уровне решения
             </div>

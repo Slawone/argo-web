@@ -73,18 +73,11 @@ const CardLink = ({ link, label }) =>
 const Diagram = ({ name, width, height, alt, className }) => (
   <>
     <Image
-      src={`/storage/${name}-light.svg`}
-      width={width}
-      height={height}
-      alt={alt}
-      className={cn("dark:hidden h-auto max-w-full", className)}
-    />
-    <Image
       src={`/storage/${name}-dark.svg`}
       width={width}
       height={height}
       alt={alt}
-      className={cn("hidden dark:block h-auto max-w-full", className)}
+      className={cn("block h-auto max-w-full", className)}
     />
   </>
 );
@@ -93,7 +86,7 @@ export default function Storage() {
   const { logos } = iscraVariants;
 
   return (
-    <main className="page-iscra flow-root font-sans bg-white dark:bg-black">
+    <main className="page-iscra flow-root font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <StorageSlogan
         left={{
@@ -260,7 +253,7 @@ export default function Storage() {
               <Button variant="primary" className="flex-center text-base">
                 Перейти к продукту
                 <Image
-                  className="invert dark:invert-0"
+                  className="invert-0"
                   src="/stars.svg"
                   alt=""
                   width={20}
@@ -298,7 +291,7 @@ export default function Storage() {
                 <Button variant="primary" className="flex-center text-base">
                   Перейти к продукту
                   <Image
-                    className="invert dark:invert-0"
+                    className="invert-0"
                     src="/stars.svg"
                     alt=""
                     width={20}

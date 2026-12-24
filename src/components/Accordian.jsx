@@ -25,7 +25,7 @@ export const Accordian = ({
         <div
           key={index}
           className={cn(
-            "p-4 border-b border-black/8 dark:border-white/14 last:border-b-0 first:border-t md:first:border-t-0",
+            "p-4 border-b border-white/14 last:border-b-0 first:border-t md:first:border-t-0",
             itemClassName,
           )}
         >

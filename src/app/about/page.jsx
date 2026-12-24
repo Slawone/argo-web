@@ -24,7 +24,7 @@ export const metadata = {
 export default function About() {
   return (
     <>
-      <main className="font-sans bg-white dark:bg-black">
+      <main className="font-sans bg-black">
         <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
         <AboutHero />
         <Timeline />

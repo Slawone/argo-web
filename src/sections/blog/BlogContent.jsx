@@ -13,7 +13,7 @@ export const BlogContent = ({ content }) => (
           <img
             src={image.url}
             alt={image.alternativeText || ""}
-            className="w-full rounded-2xl border border-black/8 dark:border-white/14"
+            className="w-full rounded-2xl border border-white/14"
           />
         </figure>
       ),

@@ -33,8 +33,7 @@ export const metadata = {
 };
 
 const logo = {
-  light: "/utinet/logo-light.svg",
-  dark: "/utinet/logo.svg",
+  src: "/utinet/logo.svg",
   width: 437,
   height: 50,
   alt: "UTINET",
@@ -44,20 +43,12 @@ const logo = {
 const visual = (
   <div className="relative w-80 lg:w-112 xl:w-130 aspect-520/505 my-10 xl:mr-2">
     <Image
-      src="/utinet/diamond-light.svg"
-      width={383}
-      height={369}
-      alt=""
-      priority
-      className="dark:hidden absolute left-[13%] top-[12%] w-[73.7%] h-auto"
-    />
-    <Image
       src="/utinet/diamond.svg"
       width={520}
       height={505}
       alt=""
       priority
-      className="hidden dark:block w-full h-auto"
+      className="block w-full h-auto"
     />
   </div>
 );
@@ -84,7 +75,7 @@ export default function Utinet() {
   const { logos, minprom, products, benefits, protection } = utinetVariants;
 
   return (
-    <main className="page-utinet font-sans bg-white dark:bg-black">
+    <main className="page-utinet font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <PartnerHero logo={logo} visual={visual} contentClassName="xl:pb-28 xl:gap-6">
         Компания UTINET надёжный технологический партнёр в области
@@ -126,7 +117,7 @@ export default function Utinet() {
               width={36}
               height={36}
               alt={certificate.title}
-              className="shrink-0 w-7 md:w-9 invert dark:invert-0 md:group-hover:scale-110 transition-transform"
+              className="shrink-0 w-7 md:w-9 invert-0 md:group-hover:scale-110 transition-transform"
             />
           </a>
         }
@@ -161,7 +152,7 @@ export default function Utinet() {
         left={
           <div className="flex flex-col gap-4">
             <p className="main-text xl:leading-6">Гарантия и поддержка</p>
-            <h2 className="text-[#539acd] dark:text-[#ededed] uppercase text-2xl lg:text-3xl font-medium">
+            <h2 className="text-[#ededed] uppercase text-2xl lg:text-3xl font-medium">
               Сопровождение до 10 лет
             </h2>
             <p className="text-base md:text-xl lg:text-2xl leading-7.5">
@@ -176,7 +167,7 @@ export default function Utinet() {
         right={
           <>
             <div className="border-b main-border px-4 py-8 xl:pt-7.25 xl:pb-9.5 xl:px-9.25">
-              <h3 className="text-[#1f1f1f] dark:text-white text-lg md:text-xl lg:text-2xl font-medium mb-5">
+              <h3 className="text-white text-lg md:text-xl lg:text-2xl font-medium mb-5">
                 Полный цикл поддержки
               </h3>
               <p className="main-text xl:leading-6">

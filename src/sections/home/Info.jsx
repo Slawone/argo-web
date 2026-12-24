@@ -21,7 +21,7 @@ export const Info = ({ text }) => {
       className="page-container section-border section-py text-center font-sans font-light text-base md:text-[28px] relative"
     >
       <motion.p variants={textVariants}>
-        <span className="text-black dark:text-white uppercase text-sm md:text-[24px]">
+        <span className="text-white uppercase text-sm md:text-[24px]">
           {firstWord}
         </span>{" "}
         <span className="text-color">{restText}</span>

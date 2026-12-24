@@ -14,15 +14,15 @@ export const MobileMenu = ({ items, open, onClick }) => {
     cn(
       "font-sans",
       isActive(href)
-        ? "text-black dark:text-white"
-        : "text-zinc-600 dark:text-zinc-400",
+        ? "text-white"
+        : "text-zinc-400",
     );
 
   return (
     <>
       <div
         className={cn(
-          "fixed inset-0 bg-black/50 dark:bg-black/80 transition-opacity min-[840px]:hidden",
+          "fixed inset-0 bg-black/80 transition-opacity min-[840px]:hidden",
           open
             ? "backdrop-opacity-100 overflow-y-hidden"
             : "opacity-0 pointer-events-none",
@@ -31,7 +31,7 @@ export const MobileMenu = ({ items, open, onClick }) => {
       />
       <div
         className={cn(
-          "fixed inset-y-0 right-0 z-50 w-4/5 max-w-sm py-4 px-2 flex flex-col justify-between bg-white dark:bg-black shadow-xl min-[840px]:hidden transform transition-transform duration-300",
+          "fixed inset-y-0 right-0 z-50 w-4/5 max-w-sm py-4 px-2 flex flex-col justify-between bg-black shadow-xl min-[840px]:hidden transform transition-transform duration-300",
           open ? "translate-x-0" : "translate-x-full",
         )}
         inert={!open}

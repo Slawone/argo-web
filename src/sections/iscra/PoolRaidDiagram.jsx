@@ -438,7 +438,7 @@ export const PoolRaidDiagram = () => {
     >
       {[1, 2, 3].map((level, row) => (
         <div key={level} className="flex items-center gap-1.75">
-          <span className="w-20 shrink-0 text-base font-medium text-[#a1a1a1] dark:text-[#fffff1] xl:w-27.5 xl:text-[20.5px] xl:leading-6">
+          <span className="w-20 shrink-0 text-base font-medium text-[#fffff1] xl:w-27.5 xl:text-[20.5px] xl:leading-6">
             {raidPages[level] ? (
               <Link href={raidPages[level]} className="underline-offset-4 hover:underline">
                 RAID Z-{level}
@@ -452,7 +452,7 @@ export const PoolRaidDiagram = () => {
             {tracks.slice(row * 8, row * 8 + 8).map((track, index) => (
               <motion.span
                 key={index}
-                className="h-[1.4px] w-[9.54%] bg-[#1f1f1f] dark:bg-[#ededed]"
+                className="h-[1.4px] w-[9.54%] bg-[#ededed]"
                 initial={{ opacity: track.opacity[0] }}
                 animate={
                   reducedMotion ? { opacity: 1 } : { opacity: track.opacity }

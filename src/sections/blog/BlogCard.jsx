@@ -12,7 +12,7 @@ const formatDate = (date) =>
 export const BlogCard = ({ post }) => (
   <Link
     href={`/blog/${post.slug}`}
-    className="group flex flex-col overflow-hidden rounded-2xl border border-black/8 transition-colors hover:border-black/20 dark:border-white/14 dark:hover:border-white/30"
+    className="group flex flex-col overflow-hidden rounded-2xl border transition-colors border-white/14 hover:border-white/30"
   >
     {post.cover && (
       <div className="relative aspect-video w-full overflow-hidden">

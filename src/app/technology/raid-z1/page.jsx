@@ -31,8 +31,8 @@ export const metadata = {
     images: [ogImage("raid-z1")],
   },
 };
-const primary = "text-[#1f1f1f] dark:text-[#fffff1]";
-const secondary = "text-[#1f1f1f] dark:text-[#a1a1a1]";
+const primary = "text-[#fffff1]";
+const secondary = "text-[#a1a1a1]";
 const Text = ({ children }) => {
   const lines = children.split("\n");
   return (
@@ -244,14 +244,14 @@ const Cards = ({ items }) => (
     items={items}
     titleClassName={`${primary} xl:whitespace-nowrap`}
     labelClassName="xl:whitespace-normal xl:text-[20.5px] xl:leading-6"
-    cellClassName="min-w-0 border-[#d4d4d4] dark:border-[#1d2332] [&>svg]:hidden"
+    cellClassName="min-w-0 border-[#1d2332] [&>svg]:hidden"
   />
 );
 
 export default function RaidZ1Page() {
   const logos = [0, 1, 3, 2, 4].map((index) => iscraVariants.logos[index]);
   return (
-    <main className="page-iscra flow-root bg-white font-sans dark:bg-black [&_.main-border]:border-[#d4d4d4] [&_.section-border]:border-[#d4d4d4] dark:[&_.main-border]:border-[#1d2332] dark:[&_.section-border]:border-[#1d2332]">
+    <main className="page-iscra flow-root font-sans bg-black [&_.main-border]:border-[#1d2332] [&_.section-border]:border-[#1d2332]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -271,8 +271,8 @@ export default function RaidZ1Page() {
         className="xl:grid-cols-[53fr_47fr] xl:min-h-121.25 xl:pb-7"
         nameClassName="text-center whitespace-nowrap text-[80px] sm:text-[120px] md:text-[clamp(88px,12vw,140px)] lg:text-[140px] xl:text-[200px] leading-normal bg-[linear-gradient(0deg,#004ede_33.654%,#55319b_79.808%)] bg-clip-text text-transparent xl:pl-0 xl:mt-30.75"
         textClassName="min-w-0 items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
-        titleClassName="text-[#1f1f1f] dark:text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5] xl:whitespace-nowrap"
-        subtitleClassName="text-[#1f1f1f] dark:text-[#fffff1] font-extralight xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
+        titleClassName="text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5] xl:whitespace-nowrap"
+        subtitleClassName="text-[#fffff1] font-extralight xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         Уровень избыточности с одним блоком чётности
       </IscraProtocolHero>
@@ -311,7 +311,7 @@ hole и Read-Modify-Write за счёт переменной ширины стр
               </div>
               <Link
                 href="/technology/raid-z/"
-                className="mt-auto inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 self-start rounded-lg border border-[#1f1f1f] bg-[#ededed] px-4 py-2 text-base font-light text-black dark:border-[#a1a1a1]"
+                className="mt-auto inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 self-start rounded-lg border bg-[#ededed] px-4 py-2 text-base font-light text-black border-[#a1a1a1]"
               >
                 RAID-Z
                 <Image src="/raid-z/button.svg" width={19} height={19} alt="" />

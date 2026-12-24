@@ -149,7 +149,7 @@ const compareRows = [
 const compareCellClassName =
   "min-h-12 items-center justify-center px-2 py-2 text-center text-xs xl:text-[14px] xl:leading-[17px] font-normal";
 const compareColumnClassNames = ["text-color", "text-color", "text-color", "title-color"];
-const compareHeadCellClassName = "uppercase text-[10px] xl:text-[12px] bg-black/3 dark:bg-white/6";
+const compareHeadCellClassName = "uppercase text-[10px] xl:text-[12px] bg-white/6";
 
 const featureItems = [
   {
@@ -183,7 +183,7 @@ const featureItems = [
 
 export default function IscraCrow() {
   return (
-    <main className="page-iscra font-sans bg-white dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name="C/ROW"
@@ -227,7 +227,7 @@ export default function IscraCrow() {
       <PartnerInfo textClassName="max-w-260">
         <span className="font-normal xl:text-[30px]">
           <span className="title-color">Российская СХД мирового уровня. </span>
-          <span className="text-[#a1a1a1] dark:text-[#ededed]">Нативно. Надёжно. Навсегда.</span>
+          <span className="text-[#ededed]">Нативно. Надёжно. Навсегда.</span>
         </span>
       </PartnerInfo>
       <PartnerTable

@@ -27,27 +27,19 @@ export const PartnerHero = ({ logo, title, visual, className, contentClassName, 
           {logo && (
             <motion.div variants={textVariants}>
               <Image
-                src={logo.light}
+                src={logo.src}
                 width={logo.width}
                 height={logo.height}
                 alt={logo.alt}
                 priority
-                className={cn("dark:hidden w-56 md:w-72 lg:w-92 h-auto", logo.className)}
-              />
-              <Image
-                src={logo.dark}
-                width={logo.width}
-                height={logo.height}
-                alt=""
-                priority
-                className={cn("hidden dark:block w-56 md:w-72 lg:w-92 h-auto", logo.className)}
+                className={cn("w-56 md:w-72 lg:w-92 h-auto", logo.className)}
               />
             </motion.div>
           )}
           {title && (
             <motion.h1
               variants={textVariants}
-              className="text-[#1f1f1f] dark:text-[#ededed] uppercase font-medium whitespace-pre-line text-2xl leading-[1.45] md:text-[32px] xl:text-[40px] xl:leading-14.75"
+              className="text-[#ededed] uppercase font-medium whitespace-pre-line text-2xl leading-[1.45] md:text-[32px] xl:text-[40px] xl:leading-14.75"
             >
               {title}
             </motion.h1>
@@ -55,7 +47,7 @@ export const PartnerHero = ({ logo, title, visual, className, contentClassName, 
           {title ? (
             <motion.p
               variants={textVariants}
-              className="text-[#1f1f1f] dark:text-[#ededed] uppercase font-light text-sm md:text-base lg:text-lg leading-normal"
+              className="text-[#ededed] uppercase font-light text-sm md:text-base lg:text-lg leading-normal"
             >
               {children}
             </motion.p>

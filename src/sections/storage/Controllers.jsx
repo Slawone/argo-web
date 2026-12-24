@@ -6,7 +6,7 @@ export const Controllers = () => {
     <section className="page-container section-border">
       <div className="grid md:grid-cols-[7fr_5fr]">
         {/* left */}
-        <div className="flex flex-col items-start gap-8 font-light section-py px-4 md:border-r md:border-r-black/8 md:dark:border-white/14">
+        <div className="flex flex-col items-start gap-8 font-light section-py px-4 md:border-r md:border-white/14">
           <p className="text-lg md:text-xl lg:text-2xl font-light text-color">
             <span className="title-color">Нет единой точки отказа.</span>{" "}
             Контроллеры системы хранения обеспечивают балансировку нагрузки и

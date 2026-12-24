@@ -32,7 +32,7 @@ const segments = (pool) => {
       id: "overhead",
       label: "Оверхед ZFS",
       fraction: pool.vdevCount ? overhead : 0,
-      className: "bg-zinc-400 dark:bg-zinc-600",
+      className: "bg-zinc-600",
     },
   ];
 };
@@ -44,7 +44,7 @@ export const CapacityBar = ({ pool }) => (
         Доли на диаграмме указаны от сырой ёмкости пула.
       </p>
     )}
-    <div className="flex h-6 w-full rounded-lg overflow-hidden border border-black/8 dark:border-white/14">
+    <div className="flex h-6 w-full rounded-lg overflow-hidden border border-white/14">
       {segments(pool).map((segment) => (
         <div
           key={segment.id}

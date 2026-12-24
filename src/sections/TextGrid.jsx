@@ -33,7 +33,7 @@ export const TextGrid = ({
           <div
             key={item.title}
             className={cn(
-              "px-5 py-10 flex flex-col justify-start border-b last-of-type:border-b-0 border-black/8 dark:border-white/14 md:border-b-0 md:odd:border-r relative",
+              "px-5 py-10 flex flex-col justify-start border-b last-of-type:border-b-0 border-white/14 md:border-b-0 md:odd:border-r relative",
               (index < total - 2 || (odd && index >= total - 2)) && "md:border-b",
               filled && index === count - 1 && "max-md:border-b-0",
               odd && "md:even:border-r md:last-of-type:border-b",

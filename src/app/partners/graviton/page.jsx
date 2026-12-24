@@ -37,8 +37,7 @@ export const metadata = {
 };
 
 const logo = {
-  light: "/graviton/logo-red.svg",
-  dark: "/graviton/logo.svg",
+  src: "/graviton/logo.svg",
   width: 368,
   height: 68,
   alt: "Гравитон",
@@ -47,18 +46,11 @@ const logo = {
 const visual = (
   <div className="relative w-80 lg:w-md aspect-448/461">
     <Image
-      src="/graviton/logo-light.svg"
-      width={322}
-      height={327}
-      alt=""
-      className="dark:hidden absolute left-[14.06%] top-[15.6%] w-[71.875%] h-auto"
-    />
-    <Image
       src="/graviton/logo-neon.svg"
       width={448}
       height={461}
       alt=""
-      className="hidden dark:block absolute inset-0 w-full h-full"
+      className="block absolute inset-0 w-full h-full"
     />
   </div>
 );
@@ -69,7 +61,7 @@ export default function Graviton() {
   const { faqGraviton } = faqVariants;
 
   return (
-    <main className="font-sans bg-white dark:bg-black">
+    <main className="font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <PartnerHero logo={logo} visual={visual}>
         Компания Гравитон надёжный партнёр в области импортозамещения,
@@ -113,7 +105,7 @@ export default function Graviton() {
               width={36}
               height={36}
               alt=""
-              className="shrink-0 w-7 md:w-9 invert dark:invert-0 md:group-hover:scale-110 transition-transform"
+              className="shrink-0 w-7 md:w-9 invert-0 md:group-hover:scale-110 transition-transform"
             />
           </a>
         }

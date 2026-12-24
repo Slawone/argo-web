@@ -138,7 +138,7 @@ const cloneItems = [
 
 export default function IscraAtomicSnapshot() {
   return (
-    <main className="page-iscra font-sans bg-white dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name={
@@ -162,7 +162,7 @@ export default function IscraAtomicSnapshot() {
         )}
         textClassName="items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
         titleClassName="xl:text-[55px] xl:leading-[1.5]"
-        subtitleClassName="text-[#a1a1a1] dark:text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
+        subtitleClassName="text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         Все данные в снимке соответствуют одному согласованному моменту времени, даже если
         снимок создаётся для нескольких файловых систем
@@ -237,7 +237,7 @@ export default function IscraAtomicSnapshot() {
             <div>
               <Link
                 href="/technology/writableclone/"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-[#e5e5e5] dark:border-white/20 bg-white px-4 py-1.5 text-sm md:text-base font-normal text-[#1f1f1f] shadow-sm transition-transform md:hover:scale-105"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-white/20 bg-white px-4 py-1.5 text-sm md:text-base font-normal text-[#1f1f1f] shadow-sm transition-transform md:hover:scale-105"
               >
                 Writable Clone
                 <Sparkles className="size-4 text-[#007AFF]" />

@@ -13,7 +13,7 @@ import {
   PartnerTextGrid,
 } from "@/sections";
 
-const textColor = "text-[#1f1f1f] dark:text-[#ededed]";
+const textColor = "text-[#ededed]";
 const infoClassName = `${textColor} font-normal xl:text-[30px]`;
 
 function TechnologyLink({ href, children }) {
@@ -61,7 +61,7 @@ export default function JbodPage({
   ];
 
   return (
-    <main className="font-sans bg-white dark:bg-black">
+    <main className="font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" lastLabel={name} />
       {hero ?? (
         <PartnerProductHero
@@ -77,12 +77,6 @@ export default function JbodPage({
           }
           subtitleClassName={`${textColor} font-light`}
           image={{ src: "/norsitrans/jbod12-hero-dark.svg", width: 657, height: 227 }}
-          imageLight={{
-            src: "/norsitrans/jbod12-hero-light.svg",
-            width: 527,
-            height: 97,
-            className: "md:w-full md:ml-0 md:mt-0",
-          }}
           imageClassName="md:mt-12 md:mx-auto md:w-full md:max-w-131.75"
           serverOffset={{ x: 65, y: 65, right: 65 }}
         />
@@ -125,7 +119,7 @@ export default function JbodPage({
         products={norsiVariants.products}
         minprom={norsiVariants.minprom}
         buttonClassName="button-accent-norsi"
-        className="[&_.text-color]:text-[#1f1f1f] dark:[&_.text-color]:text-[#a1a1a1]"
+        className="[&_.text-color]:text-[#a1a1a1]"
       />
       <PartnerInfo textClassName={infoClassName}>{tableTitle}</PartnerInfo>
       <PartnerTable

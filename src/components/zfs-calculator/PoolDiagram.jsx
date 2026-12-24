@@ -24,10 +24,10 @@ const Disk = ({ index, vdevIndex, role, failed, clickable, onClick }) => (
     }
     className={cn(
       diskBaseClassName,
-      role === "data" && "border-black/25 dark:border-white/30 text-color",
+      role === "data" && "border-white/30 text-color",
       role === "parity" && "bg-[#FF9000] border-transparent text-black",
       role === "spare" &&
-        "border-dashed border-black/25 dark:border-white/30 text-color",
+        "border-dashed border-white/30 text-color",
       failed && "bg-red-500! border-transparent! text-white line-through",
       clickable && "cursor-pointer hover:ring-2 hover:ring-red-400",
       !clickable && "cursor-default",
@@ -85,7 +85,7 @@ export const PoolDiagram = ({
   };
 
   return (
-    <div className="min-w-0 border border-black/8 dark:border-white/14 rounded-xl p-4 flex flex-col gap-5">
+    <div className="min-w-0 border border-white/14 rounded-xl p-4 flex flex-col gap-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 className="title-color text-lg md:text-xl font-normal uppercase">
           Пул ZFS
@@ -99,7 +99,7 @@ export const PoolDiagram = ({
             "button min-h-10 border rounded-xl px-3 py-2 text-sm font-sans font-light cursor-pointer transition-all disabled:cursor-not-allowed disabled:opacity-50",
             simulating
               ? "bg-[#FF9000] border-transparent text-black"
-              : "border-black/8 dark:border-white/[.145] text-[#0a0a0a] dark:text-white hover:bg-black/4 dark:hover:bg-[#1a1a1a]",
+              : "border-white/[.145] text-white hover:bg-[#1a1a1a]",
           )}
         >
           {simulating ? "Завершить симуляцию" : "Симуляция отказов"}
@@ -173,7 +173,7 @@ export const PoolDiagram = ({
                   key={d}
                   className={cn(
                     diskBaseClassName,
-                    "border-dashed border-black/25 dark:border-white/30 text-color",
+                    "border-dashed border-white/30 text-color",
                   )}
                 >
                   {pool.usedDisks + d + 1}
@@ -186,7 +186,7 @@ export const PoolDiagram = ({
 
       <div className="flex flex-wrap gap-x-5 gap-y-2">
         <LegendItem
-          className="border-black/25 dark:border-white/30"
+          className="border-white/30"
           label="Данные"
         />
         <LegendItem
@@ -195,7 +195,7 @@ export const PoolDiagram = ({
         />
         <LegendItem className="bg-red-500 border-transparent" label="Отказ" />
         <LegendItem
-          className="border-dashed border-black/25 dark:border-white/30"
+          className="border-dashed border-white/30"
           label="Резерв"
         />
       </div>

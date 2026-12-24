@@ -3,9 +3,9 @@ const logos = [
   { src: "/utinet/isp.png", width: 60, height: 61, label: "ИСП" },
   { src: "/utinet/minprom.svg", width: 205, height: 49, label: "Минпромторг России" },
   { src: "/utinet/made-in-russia.svg", width: 146, height: 44, label: "Сделано в России" },
-].map((logo) => ({ ...logo, className: "invert dark:invert-0" }));
+].map((logo) => ({ ...logo, className: "invert-0" }));
 
-const minprom = { light: "/utinet/badge.svg", dark: "/utinet/badge.svg" };
+const minprom = "/utinet/badge.svg";
 
 const products = [
   {
@@ -23,13 +23,10 @@ const products = [
 ].map(({ title, series }) => ({
   title,
   minprom: true,
-  image: {
-    light: `/utinet/${series}-light.png`,
-    dark: `/utinet/${series}.png`,
-    className: series === "6000"
-      ? "w-full h-auto aspect-324/163 object-fill"
-      : "w-full h-auto aspect-324/163 object-cover",
-  },
+  image: `/utinet/${series}.png`,
+  imageClassName: series === "6000"
+    ? "w-full h-auto aspect-324/163 object-fill"
+    : "w-full h-auto aspect-324/163 object-cover",
 }));
 
 const benefits = [

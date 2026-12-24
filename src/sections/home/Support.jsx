@@ -30,7 +30,7 @@ export const Support = () => {
           <ArgoStorage className="w-3/4 h-auto mb-5 md:w-full md:hover:-translate-y-1 transition-all" />
           <motion.p variants={textVariants}>Визуализация состояния оборудования и нагрузки</motion.p>
         </div>
-        <div className="border-black/8 dark:border-white/14 md:border-r md:border-l px-4 flex flex-col items-center md:pt-30 lg:pt-40">
+        <div className="border-white/14 md:border-r md:border-l px-4 flex flex-col items-center md:pt-30 lg:pt-40">
           <ArgoForm className="w-3/4 h-auto mb-5 md:w-full md:hover:-translate-y-1 transition-all" />
           <motion.p variants={textVariants}>Управление через личные кабинеты</motion.p>
         </div>

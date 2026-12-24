@@ -6,7 +6,7 @@ export const InputField = ({ id, label, type = "text", form, setForm, errors }) 
   const fieldClassName = `w-full p-2 pl-5 border rounded-xl focus:outline-none focus:ring-2 transition-colors title-color ${
     errors[id]
       ? "border-red-500 focus:ring-red-300"
-      : "border-gray-300 dark:border-white/20 focus:ring-blue-300"
+      : "border-white/20 focus:ring-blue-300"
   }`;
 
   return (

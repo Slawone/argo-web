@@ -44,7 +44,7 @@ export const PartnersUniver = () => {
   return (
     <section className="relative page-container section-border font-sans font-light text-color">
       <div className="section-border grid md:grid-cols-[8fr_4fr]">
-        <div className="section-py px-4 md:border-r md:border-r-black/8 md:dark:border-white/14 flex flex-col items-start gap-5">
+        <div className="section-py px-4 md:border-r md:border-white/14 flex flex-col items-start gap-5">
           <div className="text-[12px] md:text-sm text-[#00B6CC] border rounded-full px-4 py-2 uppercase">
             Кейсы
           </div>
@@ -62,7 +62,7 @@ export const PartnersUniver = () => {
               <ExternalLink
                 width={18}
                 height={18}
-                className="inline ml-1 -mt-1 text-black dark:text-white"
+                className="inline ml-1 -mt-1 text-white"
               />
             </a>
           </p>
@@ -83,7 +83,7 @@ export const PartnersUniver = () => {
           className="md:mt-2"
         />
       </div>
-      <div className="section-border grid grid-cols-2 md:grid-cols-3 divide-x divide-y divide-black/8 dark:divide-white/14 md:[&>*:nth-child(3n)]:border-r-0">
+      <div className="section-border grid grid-cols-2 md:grid-cols-3 divide-x divide-y divide-white/14 md:[&>*:nth-child(3n)]:border-r-0">
         {images.map((item, index) => (
           <div key={index} className="flex items-center justify-center py-10">
             <Image
@@ -107,7 +107,7 @@ export const PartnersUniver = () => {
         </p>
       </div>
       <div className="section-border font-sans font-light text-base grid md:grid-cols-[2fr_8fr] items-center">
-        <div className="px-4 section-py md:border-r border-black/8 dark:border-white/14">
+        <div className="px-4 section-py md:border-r border-white/14">
           <Image
             src={"/partners/mirea.svg"}
             alt="РТУ МИРЭА"
@@ -148,12 +148,12 @@ export const PartnersUniver = () => {
           className="max-w-90 md:max-w-170 h-auto px-4 absolute top-1/3 md:top-1/5 left-1/2 -translate-x-1/2"
         />
         <div className="md:grid md:grid-cols-2">
-          <div className="h-35 md:h-90 md:border-r border-black/8 dark:border-white/14"></div>
+          <div className="h-35 md:h-90 md:border-r border-white/14"></div>
           <div className="h-35 md:h-90"></div>
         </div>
       </div>
       <div className="section-border font-sans font-light text-base grid md:grid-cols-[2fr_8fr] items-center">
-        <div className="px-4 section-py md:border-r border-black/8 dark:border-white/14">
+        <div className="px-4 section-py md:border-r border-white/14">
           <Image
             src={"/partners/mei.svg"}
             alt="МЭИ"
@@ -172,8 +172,8 @@ export const PartnersUniver = () => {
           </p>
         </div>
       </div>
-      <div className="border border-black/8 dark:border-white/14 font-sans font-light text-base grid md:grid-cols-2">
-        <div className="section-py px-4 md:border-r border-black/8 dark:border-white/14">
+      <div className="border border-white/14 font-sans font-light text-base grid md:grid-cols-2">
+        <div className="section-py px-4 md:border-r border-white/14">
           <h3 className="mb-5"><span className="title-color">Мы сотрудничаем с ведущими вузами,</span> чтобы:</h3>
           <ul className="mb-5 flex flex-col gap-5">
             <li className="flex items-center gap-1">

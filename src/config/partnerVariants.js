@@ -143,7 +143,7 @@ const accents = {
   graviton: {
     tab: "bg-[#D40032] text-white",
     text: "text-[#D40032]",
-    row: "bg-[#d5d5d5] dark:bg-white",
+    row: "bg-white",
     rowValue: "text-black",
   },
   iscra: {
@@ -151,8 +151,8 @@ const accents = {
     tabIdle: "title-color",
     text: "text-[#FF9000]",
     title: "text-[#FF9000]",
-    line: "text-[#1f1f1f] dark:text-[#707070]",
-    number: "text-[#1f1f1f] dark:text-[#a1a1a1]",
+    line: "text-[#707070]",
+    number: "text-[#a1a1a1]",
     row: "bg-[#FF9000]",
     rowLabel: "text-black",
     rowValue: "text-black",
@@ -160,8 +160,8 @@ const accents = {
   norsi: {
     tab: "bg-[#007AFF] text-white",
     text: "text-[#007AFF]",
-    row: "bg-[#d4d4d4] dark:bg-[#1d2332]",
-    rowValue: "text-black dark:text-white",
+    row: "bg-[#1d2332]",
+    rowValue: "text-white",
   },
 };
 

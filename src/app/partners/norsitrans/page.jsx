@@ -38,8 +38,7 @@ export const metadata = {
 };
 
 const logo = {
-  light: "/norsitrans/logo-black.svg",
-  dark: "/norsitrans/logo.svg",
+  src: "/norsitrans/logo.svg",
   width: 369,
   height: 75,
   alt: "Норси Транс",
@@ -48,20 +47,12 @@ const logo = {
 const visual = (
   <div className="relative w-80 lg:w-118 aspect-472/366 my-16 xl:mt-21 xl:mb-31 xl:mr-12">
     <Image
-      src="/norsitrans/hero-chrome-light.webp"
-      width={943}
-      height={726}
-      alt=""
-      priority
-      className="dark:hidden absolute inset-x-0 top-0 w-full h-auto"
-    />
-    <Image
       src="/norsitrans/hero-chrome.webp"
       width={943}
       height={732}
       alt=""
       priority
-      className="hidden dark:block absolute inset-0 w-full h-full"
+      className="block absolute inset-0 w-full h-full"
     />
   </div>
 );
@@ -72,7 +63,7 @@ export default function NorsiTrans() {
   const { faqNorsiTrans } = faqVariants;
 
   return (
-    <main className="font-sans bg-white dark:bg-black">
+    <main className="font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <PartnerHero logo={logo} visual={visual}>
         ЗАО “НОРСИ-ТРАНС” отечественная компания полного цикла:
@@ -114,7 +105,7 @@ export default function NorsiTrans() {
               width={36}
               height={36}
               alt=""
-              className="shrink-0 w-7 md:w-9 invert dark:invert-0 md:group-hover:scale-110 transition-transform"
+              className="shrink-0 w-7 md:w-9 invert-0 md:group-hover:scale-110 transition-transform"
             />
           </a>
         }

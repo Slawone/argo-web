@@ -30,8 +30,8 @@ export const metadata = {
   },
 };
 
-const primary = "text-[#1f1f1f] dark:text-[#fffff1]";
-const secondary = "text-[#1f1f1f] dark:text-[#a1a1a1]";
+const primary = "text-[#fffff1]";
+const secondary = "text-[#a1a1a1]";
 const cardContent = [
   {
     title: "Основные причины URE",
@@ -89,16 +89,16 @@ const Cards = ({ items, offWhite = false }) => (
       label: <div className="whitespace-pre-line">{text}</div>,
     }))}
     fillEmpty
-    titleClassName={`xl:whitespace-nowrap text-[#1f1f1f] ${offWhite ? "dark:text-[#fffff1]" : "dark:text-white"}`}
+    titleClassName={`xl:whitespace-nowrap ${offWhite ? "text-[#fffff1]" : "text-white"}`}
     labelClassName="xl:w-[561px] xl:whitespace-normal xl:text-[20.5px] xl:leading-6"
-    cellClassName="min-w-0 border-[#ededed] dark:border-[#1d2332] [&>svg]:hidden"
+    cellClassName="min-w-0 border-[#1d2332] [&>svg]:hidden"
   />
 );
 
 export default function ReadErrorPage() {
   const logos = [0, 1, 3, 2, 4].map((index) => iscraVariants.logos[index]);
   return (
-    <main className="page-iscra flow-root bg-white font-sans dark:bg-black [&_.main-border]:border-[#ededed] [&_.section-border]:border-[#ededed] dark:[&_.main-border]:border-[#1d2332] dark:[&_.section-border]:border-[#1d2332]">
+    <main className="page-iscra flow-root font-sans bg-black [&_.main-border]:border-[#1d2332] [&_.section-border]:border-[#1d2332]">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name="ERROR"
@@ -112,8 +112,8 @@ export default function ReadErrorPage() {
         className="xl:min-h-121.25 xl:pb-7"
         nameClassName="min-w-0 text-center uppercase whitespace-nowrap text-[80px] sm:text-[120px] md:text-[clamp(88px,12vw,140px)] lg:text-[140px] xl:text-[200px] leading-normal xl:leading-none bg-[linear-gradient(180deg,#2c0a07_0%,#ff1500_71.635%,#ffc518_100%)] bg-clip-text text-transparent xl:pl-0 xl:mt-34.25 xl:translate-x-27.5"
         textClassName="min-w-0 items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
-        titleClassName="text-[#1f1f1f] dark:text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
-        subtitleClassName="text-[#1f1f1f] dark:text-[#fffff1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
+        titleClassName="text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
+        subtitleClassName="text-[#fffff1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         <Text>{`Ошибка чтения, при которой накопитель не может
 прочитать данные с носителя`}</Text>
@@ -249,7 +249,7 @@ RAID-массивов, где ошибка чтения
                 lines={[
                   <span key="iscra">
                     Комплексная защита данных в{" "}
-                    <span className="text-[#1f1f1f]/80 dark:text-[#fffff1]/80">
+                    <span className="text-[#fffff1]/80">
                       ISCRA STORAGE:
                     </span>{" "}
                     объединяет
@@ -262,7 +262,7 @@ RAID-массивов, где ошибка чтения
             </p>
           }
           right={
-            <p className="font-normal text-[#1f1f1f]/80 dark:text-[#fffff1]/80">
+            <p className="font-normal text-[#fffff1]/80">
               <Text>{`Совместное использование этих технологий
 позволяет снизить риск потери данных
 вследствие невосстановимых ошибок
@@ -294,7 +294,7 @@ RAID-массивов, где ошибка чтения
               </p>
               <Link
                 href="/technology/dittoblocks/"
-                className="inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 self-start rounded-lg border border-[#1f1f1f] bg-[#ededed] px-4 py-2 text-base font-light text-[#1f1f1f] dark:border-white dark:text-black"
+                className="inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 self-start rounded-lg border bg-[#ededed] px-4 py-2 text-base font-light border-white text-black"
               >
                 Bit Rot
                 <Image

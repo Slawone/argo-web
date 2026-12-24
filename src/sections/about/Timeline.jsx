@@ -14,7 +14,7 @@ const TimelineEvent = ({
 }) => (
   <div className="grid gap-5 md:grid-cols-[333px_minmax(0,1fr)] md:gap-0">
     <div className="pr-9.25">
-      <h3 className="text-lg font-medium uppercase leading-7.5 text-[#1f1f1f] dark:text-[#ededed] md:text-xl xl:text-[28px]">
+      <h3 className="text-lg font-medium uppercase leading-7.5 text-[#ededed] md:text-xl xl:text-[28px]">
         {label}
       </h3>
     </div>
@@ -27,7 +27,7 @@ const TimelineEvent = ({
           alt=""
           className={
             start
-              ? "absolute left-0 top-0 h-30.5 w-9 dark:invert-0 invert"
+              ? "absolute left-0 top-0 h-30.5 w-9 invert-0"
               : "absolute left-0 top-0 h-9 w-9"
           }
         />
@@ -82,7 +82,7 @@ const logos = {
   ),
 };
 export const Timeline = () => (
-  <section className="page-container relative pb-10 font-sans text-[#1f1f1f] dark:text-[#a1a1a1]">
+  <section className="page-container relative pb-10 font-sans text-[#a1a1a1]">
     <div
       aria-hidden="true"
       className="hidden md:block absolute bottom-10 left-4 top-0 w-px bg-[linear-gradient(180deg,#ff6600_0%,#ff00e5_25%,#c300ff_50%,#00b6cc_75%,#00b6cc_100%)] md:left-87.75"
@@ -90,12 +90,12 @@ export const Timeline = () => (
     <div className="flex flex-col gap-12 md:gap-[127.5px]">
       <TimelineEvent label="Начало пути" start materials={logos.intel}>
         <span className="xl:whitespace-nowrap">
-          <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+          <span className="font-medium text-[#ededed]">
             2009
           </span>{" "}
           — Начало разработки собственной архитектуры хранения данных
           участниками{" "}
-          <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+          <span className="font-medium text-[#ededed]">
             OpenSolaris Community
           </span>
         </span>
@@ -108,7 +108,7 @@ export const Timeline = () => (
         возможность перенять передовые решения мирового уровня.
       </TimelineEvent>
       <TimelineEvent icon="event-2011.svg">
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2011
         </span>{" "}
         — (MVP) Создание первой версии продукта, на базе операционной системы
@@ -120,39 +120,39 @@ export const Timeline = () => (
       <TimelineEvent
         label={
           <>
-            <span className="font-light text-zinc-600 dark:text-[#a1a1a1]">
+            <span className="font-light text-[#a1a1a1]">
               Проект
             </span>{" "}
-            <span className="font-medium text-[#1f1f1f] dark:text-[#ebedf0]">
+            <span className="font-medium text-[#ebedf0]">
               «Платон»
             </span>
           </>
         }
         icon="event-2015.svg"
       >
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2015
         </span>{" "}
         <span>{` `}</span> <span>{`— `}</span>{" "}
         <span>{`Инсталляция первого импортонезависимого решения хранения  на 20PB в России, проект «Платон».`}</span>
       </TimelineEvent>
       <TimelineEvent icon="event-2016.svg">
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2016
         </span>{" "}
         <span>{` `}</span> <span>—</span>{" "}
         <span>{` Внедрение блочного и объектного доступа (На платформе `}</span>{" "}
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           MinIO
         </span>{" "}
         <span>{`), к файловой системе `}</span>{" "}
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           ZFS
         </span>{" "}
         <span>.</span>
       </TimelineEvent>
       <TimelineEvent icon="event-2017.svg">
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2017
         </span>{" "}
         <span>{` `}</span> <span>—</span>{" "}
@@ -161,10 +161,10 @@ export const Timeline = () => (
       <TimelineEvent
         label={
           <>
-            <span className="font-light text-zinc-600 dark:text-[#a1a1a1]">
+            <span className="font-light text-[#a1a1a1]">
               Опыт
             </span>{" "}
-            <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+            <span className="font-medium text-[#ededed]">
               инсталляций
             </span>
           </>
@@ -172,7 +172,7 @@ export const Timeline = () => (
         icon="event-2018.svg"
         materials={logos.nvidia}
       >
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2018
         </span>{" "}
         <span>{` `}</span> <span>—</span>{" "}
@@ -194,7 +194,7 @@ export const Timeline = () => (
           </div>
         }
       >
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">{`2019 `}</span>{" "}
+        <span className="font-medium text-[#ededed]">{`2019 `}</span>{" "}
         <span>—</span>{" "}
         <span>
           {" "}
@@ -204,7 +204,7 @@ export const Timeline = () => (
         </span>
       </TimelineEvent>
       <TimelineEvent label="Инновации" icon="event-2020.svg">
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2020
         </span>{" "}
         <span>{` `}</span> <span>—</span>{" "}
@@ -240,7 +240,7 @@ export const Timeline = () => (
         </div>
       </TimelineEvent>
       <TimelineEvent icon="event-2021.svg">
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2021
         </span>{" "}
         <span>{` `}</span>{" "}
@@ -284,7 +284,7 @@ export const Timeline = () => (
           </div>
         }
       >
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2022
         </span>{" "}
         <span>{` `}</span>{" "}
@@ -309,7 +309,7 @@ export const Timeline = () => (
           </div>
         }
       >
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2023
         </span>{" "}
         <span>{` – Внесение в реестр как СХД/ПАК (с оборудованием «Гравитон»). Первые поставки в цифровые регионы.`}</span>
@@ -335,7 +335,7 @@ export const Timeline = () => (
           </div>
         }
       >
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2024
         </span>{" "}
         <span>
@@ -379,23 +379,23 @@ export const Timeline = () => (
           </div>
         }
       >
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           2025
         </span>{" "}
         <span className="font-medium">{` `}</span>{" "}
         <span>{`— Выделение объектного доступа как самостоятельного решения. Альтернативные аппаратные платформы. Оптимизация производительности. Новая эра партнерств и технологий. Внедрение новых `}</span>{" "}
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           Framework
         </span>{" "}
         <span>
           {" "}
           {`. `} <br className="hidden xl:block" /> {`Создание `}{" "}
         </span>{" "}
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           РБК
         </span>{" "}
         <span>{` и `}</span>{" "}
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           Телеграм
         </span>{" "}
         <span>{` каналов.`}</span>
@@ -413,14 +413,14 @@ export const Timeline = () => (
               href="https://t.me/argo_technology_ist"
               target="_blank"
               rel="noopener noreferrer"
-              className="button inline-flex items-center gap-2.5 rounded-lg! border-[#00B6CC] bg-white px-7.5! text-base dark:bg-[#0a0a0a]"
+              className="button inline-flex items-center gap-2.5 rounded-lg! border-[#00B6CC] px-7.5! text-base bg-[#0a0a0a]"
             >
               <Image
                 src="/about/brand-argo.svg"
                 width={20}
                 height={17}
                 alt=""
-                className="invert dark:invert-0"
+                className="invert-0"
               />
               ARGO.TECH
             </a>
@@ -428,14 +428,14 @@ export const Timeline = () => (
               href="https://companies.rbc.ru/id/1165007052583-argotech/"
               target="_blank"
               rel="noopener noreferrer"
-              className="button inline-flex items-center gap-2.5 rounded-lg! border-[#00B6CC] bg-white px-7.5! text-base dark:bg-[#0a0a0a]"
+              className="button inline-flex items-center gap-2.5 rounded-lg! border-[#00B6CC] px-7.5! text-base bg-[#0a0a0a]"
             >
               <Image
                 src="/about/brand-rbc.svg"
                 width={17}
                 height={17}
                 alt=""
-                className="invert dark:invert-0"
+                className="invert-0"
               />
               РБК
             </a>
@@ -443,14 +443,14 @@ export const Timeline = () => (
               href="https://tenchat.ru/1165007052583"
               target="_blank"
               rel="noopener noreferrer"
-              className="button inline-flex items-center gap-2.5 rounded-lg! border-[#00B6CC] bg-white px-7.5! text-base uppercase dark:bg-[#0a0a0a]"
+              className="button inline-flex items-center gap-2.5 rounded-lg! border-[#00B6CC] px-7.5! text-base uppercase bg-[#0a0a0a]"
             >
               <Image
                 src="/about/brand-tenchat.svg"
                 width={20}
                 height={19}
                 alt=""
-                className="invert dark:invert-0"
+                className="invert-0"
               />
               TenChat
             </a>
@@ -458,12 +458,12 @@ export const Timeline = () => (
         }
       >
         <span>{`Новая платформа хранения `}</span>{" "}
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           ISCRA
         </span>{" "}
         <span>. Новая версия решения</span>{" "}
         <span className="font-medium">{` `}</span>{" "}
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           STORAGE
         </span>{" "}
         <span>
@@ -472,7 +472,7 @@ export const Timeline = () => (
           <br className="hidden xl:block" />{" "}
           {`Новые ИИ-решения в Реестре. Запуск продукта `}{" "}
         </span>{" "}
-        <span className="font-medium text-[#1f1f1f] dark:text-[#ededed]">
+        <span className="font-medium text-[#ededed]">
           РЕ:Сурс
         </span>{" "}
         <span className="font-medium">.</span>

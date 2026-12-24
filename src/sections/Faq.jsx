@@ -11,13 +11,13 @@ export const Faq = ({
   return (
     <section
       className={cn(
-        "page-container border border-black/8 dark:border-white/14 grid md:grid-cols-2",
+        "page-container border border-white/14 grid md:grid-cols-2",
         className,
       )}
     >
       <div
         className={cn(
-          "section-py px-4 flex items-center justify-center border-b md:border-b-0 border-black/8 dark:border-white/14 md:border-r md:border-r-black/8 md:dark:border-white/14",
+          "section-py px-4 flex items-center justify-center border-b md:border-b-0 border-white/14 md:border-r md:border-white/14",
           titleCellClassName,
         )}
       >

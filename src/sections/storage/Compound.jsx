@@ -16,7 +16,7 @@ const tabContent = {
     <ul className="flex flex-col gap-2 text-[12px] title-color" style={{ fontFamily: "'JetBrains Mono', ui-monospace, monospace" }}>
       <li>1 High Availability</li>
       <li>2 <span className="text-[#00FF66]">Sync</span> / Async Replication</li>
-      <li className="bg-[rgba(12,50,27,0.5)] dark:bg-[rgba(12,50,27,1)]">3 <span className="text-[#00FF66]">RAID</span> / Erasure Coding</li>
+      <li className="bg-[rgba(12,50,27,1)]">3 <span className="text-[#00FF66]">RAID</span> / Erasure Coding</li>
       <li>4 <span className="text-[#00FF66]">Multipathing</span></li>
       <li>5 Write-Ahead Logging / Journaling</li>
       <li>6 Self-Healing</li>
@@ -38,7 +38,7 @@ const tabContent = {
   services: (
     <ul className="flex flex-col gap-2 text-[12px] title-color" style={{ fontFamily: "'JetBrains Mono', ui-monospace, monospace" }}>
       <li>1 <span className="text-[#00FF66]">Snapshots</span> и Clones</li>
-      <li className="bg-[rgba(12,50,27,0.5)] dark:bg-[rgba(12,50,27,1)]">2 Checksumming</li>
+      <li className="bg-[rgba(12,50,27,1)]">2 Checksumming</li>
       <li>3 <span className="text-[#00FF66]">Scrubbing</span></li>
       <li>4 RAID</li>
       <li>5 <span className="text-[#00FF66]">Thin Provisioning</span></li>
@@ -104,7 +104,7 @@ export const Compound = () => {
       <div className="relative">
         <div className="grid lg:grid-cols-[5fr_7fr]">
           {/* Левая колонка */}
-          <div className="flex flex-col items-start gap-8 font-light section-py px-4 md:border-r md:border-r-black/8 md:dark:border-white/14">
+          <div className="flex flex-col items-start gap-8 font-light section-py px-4 md:border-r md:border-white/14">
             <motion.h2
               variants={textVariants}
               className="text-base md:text-xl lg:text-[28px] font-light uppercase leading-none title-color"
@@ -126,7 +126,7 @@ export const Compound = () => {
                 width={20}
                 height={20}
                 alt="reestr"
-                className="dark:invert"
+                className="invert"
               />
               Реестр программного обеспечения
             </a>
@@ -134,12 +134,12 @@ export const Compound = () => {
 
           {/* Правая колонка */}
           <div className="section-py flex flex-col items-center gap-5 md:gap-10">
-            <div className="w-full max-w-160 rounded-3xl bg-white dark:bg-black border border-black/8 dark:border-white/14">
-              <div className="grid grid-cols-3 border-b border-black/8 dark:border-white/14">
+            <div className="w-full max-w-160 rounded-3xl bg-black border border-white/14">
+              <div className="grid grid-cols-3 border-b border-white/14">
                 {tabs.map((tab) => (
                   <button
                     key={tab.id}
-                    className={`cursor-pointer px-5 py-3 text-[9px] sm:text-sm border-r last-of-type:border-r-0 border-black/8 dark:border-white/14 ${activeTab === tab.id ? "title-color" : "text-color"}`}
+                    className={`cursor-pointer px-5 py-3 text-[9px] sm:text-sm border-r last-of-type:border-r-0 border-white/14 ${activeTab === tab.id ? "title-color" : "text-color"}`}
                     onClick={() => setActiveTab(tab.id)}
                   >
                     {tab.label}
@@ -170,7 +170,7 @@ export const Compound = () => {
                   width={20}
                   height={20}
                   alt="reestr"
-                  className="invert dark:invert-0"
+                  className="invert-0"
                 />
                 Presentation
               </a>
@@ -184,7 +184,7 @@ export const Compound = () => {
                   width={20}
                   height={20}
                   alt="reestr"
-                  className="dark:invert"
+                  className="invert"
                 />
                 Options
               </a>

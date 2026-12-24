@@ -16,7 +16,7 @@ export const PartnerMechanisms = ({ items, columnClassName, textClassName }) => 
       viewport={{ once: true }}
       className="page-container border main-border font-sans font-light"
     >
-      <dl className="divide-y divide-black/8 dark:divide-white/14">
+      <dl className="divide-y divide-white/14">
         {items.map((item, index) => (
           <div
             key={index}

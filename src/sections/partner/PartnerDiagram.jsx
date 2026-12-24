@@ -13,7 +13,7 @@ const place = ({ left, top, width }) => ({
   width: `${(width / CELL_W) * 100}%`,
 });
 
-export const PartnerDiagram = ({ title, alt, image, imageLight }) => {
+export const PartnerDiagram = ({ title, alt, image }) => {
   const { containerVariants, textVariants, imageVariants } = motionVariants;
 
   return (
@@ -39,20 +39,12 @@ export const PartnerDiagram = ({ title, alt, image, imageLight }) => {
             style={{ aspectRatio: `${CELL_W} / ${CELL_H}` }}
           >
             <Image
-              src={imageLight.src}
-              width={imageLight.width}
-              height={imageLight.height}
-              alt={alt}
-              style={place(imageLight.place)}
-              className="dark:hidden absolute h-auto max-w-none"
-            />
-            <Image
               src={image.src}
               width={image.width}
               height={image.height}
               alt={alt}
               style={place(image.place)}
-              className="hidden dark:block absolute h-auto max-w-none"
+              className="block absolute h-auto max-w-none"
             />
           </div>
         </motion.div>

@@ -102,10 +102,7 @@ const paladinResilienceTab = {
   ],
 };
 
-const jbodImage = {
-  light: "/norsitrans/jbod12-light.svg",
-  dark: "/norsitrans/jbod12-dark.svg",
-};
+const jbodImage = "/norsitrans/jbod12-dark.svg";
 
 const paladinJbods = [
   {

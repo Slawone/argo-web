@@ -96,7 +96,7 @@ export const OrderForm = ({ isOpen, onClose, source }) => {
           style={{ backgroundColor: "rgba(0,0,0,0.55)", backdropFilter: "blur(4px)" }}
         >
           <motion.div
-            className="relative w-full max-w-md bg-white dark:bg-[#111] rounded-2xl shadow-2xl p-8 font-sans font-light"
+            className="relative w-full max-w-md bg-[#111] rounded-2xl shadow-2xl p-8 font-sans font-light"
             initial={{ opacity: 0, y: 32, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 16, scale: 0.97 }}
@@ -104,7 +104,7 @@ export const OrderForm = ({ isOpen, onClose, source }) => {
           >
             <button
               onClick={onClose}
-              className="absolute top-5 right-5 text-black/30 dark:text-white/30 hover:text-black dark:hover:text-white transition-colors cursor-pointer"
+              className="absolute top-5 right-5 text-white/30 hover:text-white transition-colors cursor-pointer"
               aria-label="Закрыть"
             >
               <X className="w-5 h-5" />
@@ -121,15 +121,15 @@ export const OrderForm = ({ isOpen, onClose, source }) => {
                   transition={{ duration: 0.3 }}
                 >
                   <MailCheck className="w-12 h-12 title-color" />
-                  <h2 className="text-xl text-[#0a0a0a] dark:text-white">
+                  <h2 className="text-xl text-white">
                     Заявка отправлена!
                   </h2>
-                  <p className="text-sm text-black/50 dark:text-white/50 leading-5">
+                  <p className="text-sm text-white/50 leading-5">
                     Наш менеджер свяжется с вами в ближайшее время.
                   </p>
                   <button
                     onClick={onClose}
-                    className="mt-2 px-8 py-3 rounded-full text-sm bg-[#0a0a0a] dark:bg-white text-white dark:text-[#0a0a0a] hover:bg-[#383838] dark:hover:bg-[#ccc] transition-colors md:cursor-pointer"
+                    className="mt-2 px-8 py-3 rounded-full text-sm bg-white text-[#0a0a0a] hover:bg-[#ccc] transition-colors md:cursor-pointer"
                   >
                     Закрыть
                   </button>
@@ -142,10 +142,10 @@ export const OrderForm = ({ isOpen, onClose, source }) => {
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <h2 className="text-xl md:text-2xl font-semibold text-[#0a0a0a] dark:text-white mb-2 title-color">
+                  <h2 className="text-xl md:text-2xl font-semibold text-white mb-2 title-color">
                     Оставить заявку
                   </h2>
-                  <p className="text-sm text-black/50 dark:text-white/50 mb-7 leading-5">
+                  <p className="text-sm text-white/50 mb-7 leading-5">
                     Заполните форму, и наш менеджер свяжется с вами в ближайшее время.
                   </p>
 
@@ -172,7 +172,7 @@ export const OrderForm = ({ isOpen, onClose, source }) => {
                     Нажимая кнопку, вы соглашаетесь с{" "}
                     <a
                       href="/documents/Политика_о_защите,_хранении,_обработке_и_передаче_персональных_данных.pdf"
-                      className="underline underline-offset-2 hover:text-black/60 dark:hover:text-white/60 transition-colors"
+                      className="underline underline-offset-2 hover:text-white/60 transition-colors"
                       target="_blank"
                     >
                       политикой конфиденциальности

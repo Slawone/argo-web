@@ -9,7 +9,6 @@ export const PartnerProductHero = ({
   title,
   subtitle,
   image,
-  imageLight,
   titleClassName = "title-color",
   subtitleClassName = "title-color",
   imageClassName: extraImageClassName,
@@ -37,22 +36,13 @@ export const PartnerProductHero = ({
         <div className="grid md:grid-cols-2 items-start gap-8 px-4 py-10 md:py-20">
           <motion.div variants={imageVariants} className={cn("order-2 md:order-1", extraImageClassName)}>
             <Image
-              src={imageLight.src}
-              width={imageLight.width}
-              height={imageLight.height}
-              alt={title}
-              priority
-              style={imageStyle}
-              className={cn("dark:hidden", imageClassName, imageLight.className)}
-            />
-            <Image
               src={image.src}
               width={image.width}
               height={image.height}
               alt={title}
               priority
               style={imageStyle}
-              className={`hidden dark:block ${imageClassName}`}
+              className={`block ${imageClassName}`}
             />
           </motion.div>
           <div className="order-1 md:order-2 flex flex-col gap-5 md:gap-8 md:text-right xl:pr-5.75">

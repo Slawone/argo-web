@@ -44,8 +44,8 @@ const applicationJsonLd = {
   offers: { "@type": "Offer", price: "0", priceCurrency: "RUB" },
   description,
 };
-const primary = "text-[#1f1f1f] dark:text-[#fffff1]";
-const secondary = "text-[#1f1f1f] dark:text-[#a1a1a1]";
+const primary = "text-[#fffff1]";
+const secondary = "text-[#a1a1a1]";
 const Text = ({ children }) => <TechnologyLines lines={children.split("\n")} />;
 const Heading = ({ children }) => (
   <PartnerInfo
@@ -144,7 +144,7 @@ const recommendations = [
 export default function CalculatorPage() {
   const logos = [0, 1, 3, 2, 4].map((index) => iscraVariants.logos[index]);
   return (
-    <main className="page-iscra flow-root bg-white font-sans dark:bg-black [&_.main-border]:border-[#ededed] [&_.section-border]:border-[#ededed] dark:[&_.main-border]:border-[#1d2332] dark:[&_.section-border]:border-[#1d2332]">
+    <main className="page-iscra flow-root font-sans bg-black [&_.main-border]:border-[#1d2332] [&_.section-border]:border-[#1d2332]">
       {[applicationJsonLd, buildFaqJsonLd(calculatorFaq)].map((schema) => (
         <script
           key={schema["@type"]}
@@ -167,8 +167,8 @@ export default function CalculatorPage() {
         className="xl:min-h-121.25 xl:pb-7"
         nameClassName="min-w-0 whitespace-pre-line text-center uppercase text-[50px] sm:text-[80px] md:text-[clamp(48px,7.5vw,96px)] lg:text-[clamp(88px,7.5vw,96px)] xl:text-[120px] xl:w-[650px] leading-[1.5] bg-[linear-gradient(180deg,#16aaf8_20.192%,#d036b4_48.077%,#5e2f59_100%)] bg-clip-text text-transparent xl:pl-0 xl:mt-14"
         textClassName="min-w-0 items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
-        titleClassName="text-[#1f1f1f] dark:text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
-        subtitleClassName="text-[#1f1f1f] dark:text-[#fffff1] font-extralight xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
+        titleClassName="text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
+        subtitleClassName="text-[#fffff1] font-extralight xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         Онлайн-калькулятор ZFS: рассчитайте полезную ёмкость, эффективность и
         отказоустойчивость пула для RAIDZ1, RAIDZ2, RAIDZ3, mirror и stripe.
@@ -209,7 +209,7 @@ DevOps- и SRE-инженерам, архитекторам систем хра�
               </p>
               <Link
                 href="/technology/raid-z/"
-                className="inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 self-start rounded-lg border border-[#1f1f1f] bg-[#ededed] px-4 py-2 text-base font-light text-black dark:border-[#fffff1]"
+                className="inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 self-start rounded-lg border bg-[#ededed] px-4 py-2 text-base font-light text-black border-[#fffff1]"
               >
                 RAID-Z
                 <Image
@@ -231,7 +231,7 @@ DevOps- и SRE-инженерам, архитекторам систем хра�
         items={recommendations}
         titleClassName={primary}
         labelClassName="xl:w-[561px] xl:whitespace-normal xl:text-[20.5px] xl:leading-6"
-        cellClassName="min-w-0 border-[#ededed] dark:border-[#1d2332] [&>svg]:hidden"
+        cellClassName="min-w-0 border-[#1d2332] [&>svg]:hidden"
       />
       <Heading>
         <strong className="font-bold">Калькулятор RAID Z:</strong>{" "}

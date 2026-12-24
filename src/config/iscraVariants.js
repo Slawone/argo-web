@@ -7,7 +7,7 @@ const logos = [
     height: 68,
     href: "/partners/graviton",
     label: "Гравитон",
-    className: "w-37.5 invert dark:invert-0",
+    className: "w-37.5 invert-0",
   },
   {
     src: "/norsitrans/logo.svg",
@@ -15,11 +15,10 @@ const logos = [
     height: 75,
     href: "/partners/norsitrans",
     label: "Норси Транс",
-    className: "w-41.5 invert dark:invert-0",
+    className: "w-41.5 invert-0",
   },
   {
     src: "/iscra/depo.png",
-    srcLight: "/iscra/depo-light.png",
     width: 295,
     height: 180,
     label: "DEPO Computers",
@@ -27,15 +26,14 @@ const logos = [
   },
   {
     src: "/iscra/utinet.png",
-    srcLight: "/iscra/utinet-light.png",
     width: 502,
     height: 50,
+    href: "/partners/utinet",
     label: "UTINET",
     className: "w-41.5",
   },
   {
     src: "/iscra/amur.png",
-    srcLight: "/iscra/amur-light.png",
     width: 502,
     height: 69,
     label: "AMUR",

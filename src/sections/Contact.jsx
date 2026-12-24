@@ -19,7 +19,7 @@ const initialForm = {
 };
 
 const fieldClassName =
-  "w-full h-11 px-3.25 border rounded-lg bg-transparent title-color font-light text-base md:text-lg xl:text-xl placeholder:text-zinc-400 dark:placeholder:text-[#a1a1a1] focus:outline-none focus:ring-2 transition-colors";
+  "w-full h-11 px-3.25 border rounded-lg bg-transparent title-color font-light text-base md:text-lg xl:text-xl placeholder:text-[#a1a1a1] focus:outline-none focus:ring-2 transition-colors";
 
 const Field = ({ id, label, error, className, children }) => (
   <div className={cn("flex flex-col gap-2", className)}>
@@ -49,7 +49,7 @@ export const Contact = ({ source = "", className, gridClassName, descriptionClas
   const borderClass = (id) =>
     errors[id]
       ? "border-red-500 focus:ring-red-300"
-      : "border-gray-300 dark:border-[#a1a1a1] focus:ring-blue-300";
+      : "border-[#a1a1a1] focus:ring-blue-300";
 
   const validate = () => {
     const e = {};
@@ -179,8 +179,8 @@ export const Contact = ({ source = "", className, gridClassName, descriptionClas
                   className={cn(
                     fieldClassName,
                     borderClass("product"),
-                    "cursor-pointer dark:bg-black",
-                    !form.product && "text-zinc-400! dark:text-[#a1a1a1]!",
+                    "cursor-pointer bg-black",
+                    !form.product && "text-[#a1a1a1]!",
                   )}
                 >
                   <option value="">Выберите продукт</option>

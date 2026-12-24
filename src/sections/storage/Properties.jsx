@@ -44,7 +44,7 @@ export const Properties = () => {
             ))}
           </ul>
         </div>
-        <div className="border-black/8 dark:border-white/14 md:border-r md:border-l py-5 px-4 pt-5 md:pt-30">
+        <div className="border-white/14 md:border-r md:border-l py-5 px-4 pt-5 md:pt-30">
           <ul className="flex flex-col gap-2 md:gap-5">
             {propVariant2.map((item, index) => (
               <li key={index} className="md:h-25 flex flex-col md:gap-2">

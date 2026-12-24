@@ -40,7 +40,7 @@ export default function GravitonSkh424a24bm() {
   const { faqGraviton } = faqVariants;
 
   return (
-    <main className="font-sans bg-white dark:bg-black">
+    <main className="font-sans bg-black">
       <Breadcrumbs
         className="page-container pt-2 mb-5 font-light text-color"
         lastLabel="СХ424А24БМ"
@@ -49,7 +49,6 @@ export default function GravitonSkh424a24bm() {
         title={"Система хранения данных\nГравитон СХ424А24БМ, ТСЦМ.\n466539.006-01"}
         subtitle="Одна система: множество государственных задач"
         image={{ src: "/graviton/graviton-amd.svg", width: 768, height: 353 }}
-        imageLight={{ src: "/graviton/graviton-amd-light.svg", width: 768, height: 353 }}
         serverOffset={{ x: 86, y: 83 }}
       />
       <PartnerLogos items={gravitonVariants.logos} />

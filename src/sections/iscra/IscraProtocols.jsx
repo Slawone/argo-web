@@ -85,14 +85,14 @@ const boxContent = {
 
 const baseKind = {
   consumer:
-    "border-2 border-[#d9d9d9] dark:border-[#fffefe] shadow-[0_0_14px_3px_rgba(0,0,0,0.28)] dark:shadow-[0_0_8px_2px_rgba(255,255,255,0.5),0_0_20px_5px_rgba(255,255,255,0.22)]",
+    "border-2 border-[#fffefe] shadow-[0_0_8px_2px_rgba(255,255,255,0.5),0_0_20px_5px_rgba(255,255,255,0.22)]",
   plain: "border-[1.5px] border-[#a1a1a1]",
-  ip: "border-2 border-[#c4c4c4] dark:border-[#fffefe]",
+  ip: "border-2 border-[#fffefe]",
   file: "border-[1.5px] border-[#FF9000]",
 };
 
 const activeKind =
-  "border-2 border-[#FF9000] shadow-[0_0_8px_1px_rgba(255,144,0,0.45)] dark:shadow-[0_0_6px_2px_rgba(255,144,0,0.9),0_0_18px_6px_rgba(255,144,0,0.5),inset_0_0_10px_2px_rgba(255,144,0,0.4)]";
+  "border-2 border-[#FF9000] shadow-[0_0_6px_2px_rgba(255,144,0,0.9),0_0_18px_6px_rgba(255,144,0,0.5),inset_0_0_10px_2px_rgba(255,144,0,0.4)]";
 
 const icons = {
   multi: (
@@ -201,14 +201,14 @@ export const IscraProtocols = ({ intro, items, initial = "nfs" }) => {
           className="flex items-start justify-center lg:justify-end px-4 py-8 lg:py-0 lg:pt-25 lg:pr-5"
         >
           <div
-            className="relative w-full max-w-116.5 text-[#1f1f1f] dark:text-white @container"
+            className="relative w-full max-w-116.5 text-white @container"
             style={{ aspectRatio: `${STACK_W} / ${STACK_H}` }}
           >
             <div className="absolute inset-0" style={{ fontSize: cq(28) }}>
               {boxes.map((box) => {
                 const isActive = box.group === active;
                 const className = cn(
-                  "absolute flex flex-col items-center justify-center text-center rounded-[2.2cqw] bg-white dark:bg-black cursor-pointer transition-[border-color,box-shadow] duration-300 leading-[1.18]",
+                  "absolute flex flex-col items-center justify-center text-center rounded-[2.2cqw] bg-black cursor-pointer transition-[border-color,box-shadow] duration-300 leading-[1.18]",
                   baseKind[box.kind],
                   isActive && box.kind !== "ip" && activeKind,
                   box.id === "fc" && "pb-[6cqw]",

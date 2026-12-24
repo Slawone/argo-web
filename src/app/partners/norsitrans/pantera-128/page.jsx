@@ -39,7 +39,7 @@ export default function NorsiPantera128() {
   const { compoundTabs, features, mechanisms } = norsiProductsVariants.pantera128;
 
   return (
-    <main className="font-sans bg-white dark:bg-black">
+    <main className="font-sans bg-black">
       <Breadcrumbs
         className="page-container pt-2 mb-5 font-light text-color"
         lastLabel={MODEL}
@@ -48,7 +48,6 @@ export default function NorsiPantera128() {
         title={"Одноконтроллерная\nсистема хранения данных\nПАНТЕРА-128"}
         subtitle={"Плотность под конкретные задачи:\nархивы, бэкап, холодное хранение."}
         image={{ src: "/norsitrans/pantera-dark.svg", width: 768, height: 353 }}
-        imageLight={{ src: "/norsitrans/pantera-light.svg", width: 768, height: 353 }}
         serverOffset={{ x: 86, y: 85 }}
       />
       <PartnerLogos items={norsiVariants.brandLogos} />

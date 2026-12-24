@@ -22,9 +22,9 @@ const neonRects = [
 ];
 
 const contactClassName =
-  "border border-black bg-white text-[#1f1f1f] hover:bg-black/4 dark:border-0 dark:bg-[#ededed] dark:text-[#0a0a0a] dark:hover:bg-[#ccc]";
+  "border-black border-0 bg-[#ededed] text-[#0a0a0a] hover:bg-[#ccc]";
 const presentationClassName =
-  "border border-black bg-[#0a0a0a] text-[#ededed] hover:bg-[#1a1a1a] dark:border-white/10";
+  "border bg-[#0a0a0a] text-[#ededed] hover:bg-[#1a1a1a] border-white/10";
 
 export const S3Hero = ({ title, alt, source = "Связаться", presentationHref }) => {
   const { containerVariants, textVariants } = motionVariants;
@@ -40,20 +40,12 @@ export const S3Hero = ({ title, alt, source = "Связаться", presentation
     >
       <div className="relative isolate">
         <Image
-          src="/s3/hero-base-light.webp"
-          width={IMAGE_WIDTH}
-          height={IMAGE_HEIGHT}
-          alt={alt}
-          priority
-          className="dark:hidden w-[101.1%] max-w-none -ml-[1.1%] h-auto"
-        />
-        <Image
           src="/s3/hero-base-dark.webp"
           width={IMAGE_WIDTH}
           height={IMAGE_HEIGHT}
           alt={alt}
           priority
-          className="hidden dark:block w-[101.1%] max-w-none -ml-[1.1%] h-auto"
+          className="block w-[101.1%] max-w-none -ml-[1.1%] h-auto"
         />
         <div
           aria-hidden="true"
@@ -76,17 +68,7 @@ export const S3Hero = ({ title, alt, source = "Связаться", presentation
 
             return (
               <div key={index} style={style} className="absolute overflow-hidden">
-                <div className="absolute inset-0 mix-blend-multiply dark:hidden">
-                  <Image
-                    src="/s3/hero-light.webp"
-                    width={IMAGE_WIDTH}
-                    height={IMAGE_HEIGHT}
-                    alt=""
-                    style={imageStyle}
-                    className="absolute max-w-none h-auto"
-                  />
-                </div>
-                <div className="absolute inset-0 mix-blend-screen hidden dark:block">
+                <div className="absolute inset-0 mix-blend-screen block">
                   <Image
                     src="/s3/hero-dark.webp"
                     width={IMAGE_WIDTH}
@@ -103,7 +85,7 @@ export const S3Hero = ({ title, alt, source = "Связаться", presentation
         <div className="px-4 pt-6 pb-8 flex flex-col items-center gap-5 text-center lg:absolute lg:inset-x-0 lg:top-[51%] lg:p-0 lg:gap-6.5">
           <motion.h1
             variants={textVariants}
-            className="text-[#1f1f1f] dark:text-[#ededed] font-extralight text-base md:text-lg xl:text-[18px] leading-6 xl:leading-6.75"
+            className="text-[#ededed] font-extralight text-base md:text-lg xl:text-[18px] leading-6 xl:leading-6.75"
           >
             {title}
           </motion.h1>

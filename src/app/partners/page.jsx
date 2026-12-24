@@ -25,7 +25,7 @@ export default function Partners() {
   const { logos1, logos2, logos3 } = partnersLogos;
 
   return (
-    <main className="font-sans bg-white dark:bg-black">
+    <main className="font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <PartnersHero />
       <PartnersList logos={logos1} />

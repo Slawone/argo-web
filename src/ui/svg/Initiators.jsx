@@ -16,7 +16,7 @@ export const Initiators = ({ className }) => {
         width="351"
         height="55.9664"
         rx="7.5"
-        className="fill-white dark:fill-[#0A0A0A]"
+        className="fill-[#0A0A0A]"
       />
       <motion.rect
         x="0.849609"
@@ -72,7 +72,7 @@ export const Initiators = ({ className }) => {
         width="51.5404"
         height="51.5404"
         rx="7.5"
-        className="fill-white dark:fill-[#0A0A0A] stroke-black/8 dark:stroke-white/14"
+        className="fill-[#0A0A0A] stroke-white/14"
       />
       <path
         fillRule="evenodd"
@@ -86,7 +86,7 @@ export const Initiators = ({ className }) => {
         width="51.5404"
         height="51.5404"
         rx="7.5"
-        className="fill-white dark:fill-[#0A0A0A] stroke-black/8 dark:stroke-white/14"
+        className="fill-[#0A0A0A] stroke-white/14"
       />
       <path
         fillRule="evenodd"
@@ -115,7 +115,7 @@ export const Initiators = ({ className }) => {
         width="51.5404"
         height="51.5404"
         rx="7.5"
-        className="fill-white dark:fill-[#0A0A0A] stroke-black/8 dark:stroke-white/14"
+        className="fill-[#0A0A0A] stroke-white/14"
       />
       <path
         fillRule="evenodd"
@@ -164,7 +164,7 @@ export const Initiators = ({ className }) => {
         width="51.5404"
         height="51.5404"
         rx="7.5"
-        className="fill-white dark:fill-[#0A0A0A] stroke-black/8 dark:stroke-white/14"
+        className="fill-[#0A0A0A] stroke-white/14"
       />
       <path
         fillRule="evenodd"

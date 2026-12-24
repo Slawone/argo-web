@@ -6,7 +6,7 @@ const logos = [
   { src: "/norsitrans/amd.png", width: 521, height: 512, label: "AMD", className: "w-14 lg:w-19" },
 ].map((logo) => ({
   ...logo,
-  className: `${logo.className} dark:invert-60`,
+  className: `${logo.className} invert-60`,
 }));
 
 const brandLogos = Array(5).fill({
@@ -15,17 +15,14 @@ const brandLogos = Array(5).fill({
   height: 75,
   href: "/partners/norsitrans",
   label: "Норси Транс",
-  className: "w-full max-w-41.5 invert dark:invert-0",
+  className: "w-full max-w-41.5 invert-0",
 });
 
-const image = (name) => ({
-  light: `/norsitrans/${name}-light.png`,
-  dark: `/norsitrans/${name}.png`,
-});
+const image = (name) => `/norsitrans/${name}.png`;
 
-const minprom = { light: "/norsitrans/minprom.svg", dark: "/norsitrans/minprom.svg" };
+const minprom = "/norsitrans/minprom.svg";
 
-const soonImage = { light: "/norsitrans/soon.png", dark: "/norsitrans/soon.png" };
+const soonImage = "/norsitrans/soon.png";
 
 const products = [
   {

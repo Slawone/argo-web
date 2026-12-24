@@ -35,7 +35,7 @@ const textClassName = "font-normal leading-8.25";
 
 export default function IscraDittoBlocks() {
   return (
-    <main className="page-iscra font-sans bg-white dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name={"BIT\nROT"}

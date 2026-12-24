@@ -21,7 +21,7 @@ export const PartnerInfo = ({ model, className, textClassName, children }) => {
       <motion.p variants={textVariants} className={cn("max-w-245 mx-auto text-color", textClassName)}>
         {model && (
           <>
-            <span className="text-black dark:text-white uppercase text-sm md:text-[24px] font-normal">
+            <span className="text-white uppercase text-sm md:text-[24px] font-normal">
               {model}:
             </span>{" "}
           </>

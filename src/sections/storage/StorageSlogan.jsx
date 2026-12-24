@@ -28,10 +28,6 @@ const glowLayers = buildLayers(
   (distance) => 0.9 * Math.exp(-distance / 7) + 0.22 * Math.exp(-distance / 40),
   110,
 );
-const shadowLayers = buildLayers(
-  (distance) => 0.55 * Math.exp(-distance / 12) + 0.38 * Math.exp(-distance / 50),
-  130,
-);
 
 const Triangle = ({ className }) => (
   <svg
@@ -39,18 +35,7 @@ const Triangle = ({ className }) => (
     aria-hidden="true"
     className={cn("h-auto overflow-visible", className)}
   >
-    <g className="dark:hidden" strokeLinejoin="round" fill="none">
-      {shadowLayers.map((layer) => (
-        <polygon
-          key={layer.width}
-          points={POINTS}
-          strokeWidth={layer.width}
-          strokeOpacity={layer.opacity}
-          className="stroke-black"
-        />
-      ))}
-    </g>
-    <g className="hidden dark:inline" strokeLinejoin="round" fill="none">
+    <g strokeLinejoin="round" fill="none">
       {glowLayers.map((layer) => (
         <polygon
           key={layer.width}
@@ -61,7 +46,7 @@ const Triangle = ({ className }) => (
         />
       ))}
     </g>
-    <polygon points={POINTS} className="fill-white dark:fill-black" />
+    <polygon points={POINTS} className="fill-black" />
   </svg>
 );
 

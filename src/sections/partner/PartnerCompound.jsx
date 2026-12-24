@@ -30,7 +30,7 @@ export const PartnerCompound = ({
         width={20}
         height={20}
         alt=""
-        className="invert dark:invert-0"
+        className="invert-0"
       />
       Реестр программного обеспечения
     </>

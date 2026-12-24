@@ -15,7 +15,7 @@ export const DataSecurity = () => {
       viewport={{ once: true }}
       className="page-container text-color main-text section-border grid md:grid-cols-2"
     >
-      <div className="py-5 px-4 grid grid-rows-[auto_1fr] md:border-r border-black/8 dark:border-white/14 md:py-10 md:px-4">
+      <div className="py-5 px-4 grid grid-rows-[auto_1fr] md:border-r border-white/14 md:py-10 md:px-4">
         <div className="">
           <motion.div variants={textVariants} className="mb-2">
             Широкий портфель

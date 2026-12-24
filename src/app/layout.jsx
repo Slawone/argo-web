@@ -1,5 +1,4 @@
 import { Suspense } from "react";
-import { ThemeProvider } from "next-themes";
 import { Header } from "@/widgets";
 import { Footer } from "@/widgets";
 import { Metrika } from "@/components";
@@ -54,30 +53,23 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="ru" suppressHydrationWarning>
+    <html lang="ru">
       <body className="antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
         />
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
-          <ConsentProvider>
-            <OrderFormProvider>
-              <Header />
-              {children}
-              <Footer />
-              <CookieBanner />
-              <Suspense fallback={null}>
-                <Metrika />
-              </Suspense>
-            </OrderFormProvider>
-          </ConsentProvider>
-        </ThemeProvider>
+        <ConsentProvider>
+          <OrderFormProvider>
+            <Header />
+            {children}
+            <Footer />
+            <CookieBanner />
+            <Suspense fallback={null}>
+              <Metrika />
+            </Suspense>
+          </OrderFormProvider>
+        </ConsentProvider>
       </body>
     </html>
   );

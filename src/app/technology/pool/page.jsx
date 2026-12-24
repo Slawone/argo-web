@@ -32,7 +32,7 @@ export const metadata = {
   },
 };
 
-const primary = "text-[#1f1f1f] dark:text-[#fffff1]";
+const primary = "text-[#fffff1]";
 
 const properties = [
   {
@@ -159,7 +159,7 @@ const Action = ({ href, children }) => {
     <Component
       href={href}
       type={href ? undefined : "button"}
-      className="inline-flex min-h-10 w-full max-w-62.5 items-center justify-center gap-2.5 self-start rounded-lg border border-[#1f1f1f] bg-[#ededed] px-4 py-2 text-base font-light text-black dark:border-[#a1a1a1]"
+      className="inline-flex min-h-10 w-full max-w-62.5 items-center justify-center gap-2.5 self-start rounded-lg border bg-[#ededed] px-4 py-2 text-base font-light text-black border-[#a1a1a1]"
     >
       {children}
       <Image src="/pool/button.svg" width={19} height={19} alt="" />
@@ -188,7 +188,7 @@ const Topic = ({ left, right, children }) => (
 export default function PoolPage() {
   const logos = [0, 1, 3, 2, 4].map((index) => iscraVariants.logos[index]);
   return (
-    <main className="page-iscra flow-root bg-white font-sans dark:bg-black [&_.main-border]:border-[#d4d4d4] [&_.section-border]:border-[#d4d4d4] dark:[&_.main-border]:border-[#1d2332] dark:[&_.section-border]:border-[#1d2332]">
+    <main className="page-iscra flow-root font-sans bg-black [&_.main-border]:border-[#1d2332] [&_.section-border]:border-[#1d2332]">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name="POOL"
@@ -202,8 +202,8 @@ export default function PoolPage() {
         className="xl:min-h-121.25 xl:pb-7"
         nameClassName="text-center text-[110px] sm:text-[160px] md:text-[clamp(130px,17vw,170px)] lg:text-[180px] xl:text-[200px] leading-normal bg-[linear-gradient(0deg,#007aff_26.442%,#00b6cc_65.385%)] bg-clip-text text-transparent xl:pl-0 xl:mt-30.75"
         textClassName="items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
-        titleClassName="text-[#1f1f1f] dark:text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
-        subtitleClassName="text-[#1f1f1f] dark:text-[#fffff1] font-extralight xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
+        titleClassName="text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
+        subtitleClassName="text-[#fffff1] font-extralight xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         <DesignLines
           lines={[
@@ -258,23 +258,16 @@ export default function PoolPage() {
         </Topic>
       </div>
       <section className="page-container mt-8 grid border main-border md:mt-12.75 md:grid-cols-[280fr_990fr] xl:mt-26 xl:min-h-182.25">
-        <h2 className="border-b main-border px-5 py-8 text-xl font-normal text-[#1f1f1f] dark:text-white md:border-b-0 md:border-r xl:pl-12.5 xl:pt-12.5 xl:text-[28px] xl:leading-[33.2px]">
+        <h2 className="border-b main-border px-5 py-8 text-xl font-normal text-white md:border-b-0 md:border-r xl:pl-12.5 xl:pt-12.5 xl:text-[28px] xl:leading-[33.2px]">
           POOL
         </h2>
         <div className="flex min-w-0 items-center justify-center px-4 py-8 md:px-9.25 xl:pt-5 xl:pb-17.5">
-          <Image
-            src="/pool/diagram-light.png"
-            width={874}
-            height={547}
-            alt="Пул ZFS объединяет VDEV с дисками; планировщик ISCRA Scheduler управляет очередями ввода-вывода и транзакционными группами TXG"
-            className="h-auto max-w-full dark:hidden"
-          />
           <Image
             src="/pool/diagram-dark.png"
             width={874}
             height={547}
             alt="Пул ZFS объединяет VDEV с дисками; планировщик ISCRA Scheduler управляет очередями ввода-вывода и транзакционными группами TXG"
-            className="hidden h-auto max-w-full dark:block"
+            className="h-auto max-w-full block"
           />
         </div>
       </section>
@@ -308,7 +301,7 @@ export default function PoolPage() {
         items={properties}
         titleClassName={primary}
         labelClassName="xl:whitespace-normal xl:text-[20.5px] xl:leading-6"
-        cellClassName="border-[#d4d4d4] dark:border-[#1d2332] [&>svg]:hidden"
+        cellClassName="border-[#1d2332] [&>svg]:hidden"
       />
       <Heading>
         <strong className="font-medium">Примеры работы с Pool</strong>
@@ -329,7 +322,7 @@ export default function PoolPage() {
         cellClassName="min-w-0 px-4 py-5 text-sm leading-6 md:text-lg xl:px-9.25 xl:pt-7.25 xl:pb-9.25 xl:text-2xl xl:leading-[33.2px]"
         headColumnClassNames={Array(3).fill(`${primary} font-bold`)}
         columnClassNames={Array(3).fill(
-          "text-[#1f1f1f] dark:text-[#a1a1a1] font-light",
+          "text-[#a1a1a1] font-light",
         )}
       />
       <div className="pt-8 md:pt-12.75">

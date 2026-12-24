@@ -70,7 +70,7 @@ export const ZfsCalculator = () => {
     <section
       id="zfs-calculator"
       aria-label="Интерактивный калькулятор пула ZFS"
-      className="page-container bg-white dark:bg-black [color-scheme:light] dark:[color-scheme:dark] px-4 md:px-6 font-light flex flex-col gap-4"
+      className="page-container bg-black [color-scheme:dark] px-4 md:px-6 font-light flex flex-col gap-4"
     >
       <motion.div {...fadeIn} className="flex flex-col gap-4">
         <div className="grid min-w-0 gap-4 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_232px]">

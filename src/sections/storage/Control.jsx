@@ -17,7 +17,7 @@ export const Control = () => {
     >
       <div className="grid lg:grid-cols-[5fr_7fr]">
         {/* Левая колонка */}
-        <div className="font-light section-py px-4 md:border-r md:border-r-black/8 md:dark:border-white/14">
+        <div className="font-light section-py px-4 md:border-r md:border-white/14">
           <motion.h2
             variants={textVariants}
             className="text-base md:text-xl lg:text-[28px] font-light uppercase leading-none title-color sticky top-30"
