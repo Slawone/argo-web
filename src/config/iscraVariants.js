@@ -28,6 +28,7 @@ const logos = [
     src: "/iscra/utinet.png",
     width: 502,
     height: 50,
+    href: "/partners/utinet",
     label: "UTINET",
     className: "w-41.5",
   },

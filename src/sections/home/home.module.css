@@ -466,8 +466,15 @@
 }
 
 .trackingRows {
+  --highlight-duration: 280ms;
+  --highlight-easing: cubic-bezier(.22, 1, .36, 1);
   position: relative;
   isolation: isolate;
+}
+
+.trackingRows:not(:hover) {
+  --highlight-duration: 560ms;
+  --highlight-easing: cubic-bezier(.4, 0, .2, 1);
 }
 
 .trackingRows::before {
@@ -481,8 +488,8 @@
   pointer-events: none;
   transform: translateY(var(--highlight-y, 0px));
   transition:
-    transform 280ms cubic-bezier(.22, 1, .36, 1),
-    height 280ms cubic-bezier(.22, 1, .36, 1);
+    transform var(--highlight-duration) var(--highlight-easing),
+    height var(--highlight-duration) var(--highlight-easing);
 }
 
 .trackingRows li > :is(span, strong) {
