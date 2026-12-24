@@ -185,7 +185,7 @@
     display: block;
     position: absolute;
     top: 43.1%;
-    left: 70%;
+    right: 0;
     width: min(100%, 319px);
     font-size: 20px;
     line-height: 24px;
