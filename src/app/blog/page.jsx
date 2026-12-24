@@ -26,7 +26,7 @@ export default async function BlogPage() {
   const posts = await getBlogPosts();
 
   return (
-    <section className="font-sans section-py bg-white dark:bg-black">
+    <section className="font-sans section-py bg-black">
       <div className="page-container">
         <Breadcrumbs className="mb-5 font-light text-color" />
         <h1 className="text-[20px] md:text-[30px] uppercase title-color font-medium mb-7.5">

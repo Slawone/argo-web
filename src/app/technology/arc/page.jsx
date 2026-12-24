@@ -38,10 +38,10 @@ const bigGridLabelClassName = "xl:whitespace-normal xl:text-[28px] xl:leading-[3
 const gridCellClassName = "xl:pb-9";
 
 const pillLinkClassName =
-  "inline-flex items-center gap-1.5 rounded-lg border border-[#e5e5e5] dark:border-white/20 bg-white px-4 py-1.5 text-sm md:text-base font-normal text-[#1f1f1f] shadow-sm transition-transform md:hover:scale-105";
+  "inline-flex items-center gap-1.5 rounded-lg border border-white/20 bg-white px-4 py-1.5 text-sm md:text-base font-normal text-[#1f1f1f] shadow-sm transition-transform md:hover:scale-105";
 
-const leadClassName = "font-medium text-[#1f1f1f] dark:text-[#ededed]";
-const tailClassName = "dark:text-[#a1a1a1]";
+const leadClassName = "font-medium text-[#ededed]";
+const tailClassName = "text-[#a1a1a1]";
 
 const arcItems = [
   {
@@ -162,7 +162,7 @@ const SectionHeading = ({ children, gray = false }) => (
 
 export default function IscraArc() {
   return (
-    <main className="page-iscra font-sans bg-white dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name="ARC"
@@ -177,7 +177,7 @@ export default function IscraArc() {
         nameClassName="text-center uppercase text-[64px] md:text-[120px] lg:text-[160px] xl:text-[200px] leading-normal bg-[linear-gradient(180deg,#007AFF_0%,#004999_96.11%)] bg-clip-text text-transparent"
         textClassName="items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
         titleClassName="xl:text-[55px] xl:leading-[1.5]"
-        subtitleClassName="text-[#a1a1a1] dark:text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
+        subtitleClassName="text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         ARC (Adaptive Replacement Cache) алгоритм кэширования для управления
         оперативной памятью.

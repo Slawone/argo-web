@@ -33,7 +33,7 @@ const roles = [
   ["Partner", "93%", "36%", "#d7a2ff"],
 ];
 
-const borderColor = "border-[#d4d4d4] dark:border-[#1f1f1f]";
+const borderColor = "border-[#1f1f1f]";
 const heroImagePosition = "absolute left-1/2 top-[49.3%] -translate-1/2";
 const statement =
   "py-[clamp(1.5rem,4vw,3.5rem)] text-center text-[length:clamp(1.25rem,2.1vw,1.875rem)] font-light leading-[1.15] xl:py-12.75 xl:leading-[33.2px]";
@@ -84,7 +84,7 @@ const details = [
 
 export default function ContactsPage() {
   return (
-    <main className="page-iscra bg-white font-sans text-[#1f1f1f] dark:bg-black dark:text-[#ededed]">
+    <main className="page-iscra font-sans bg-black text-[#ededed]">
       <div className="page-container">
         <h1 className="sr-only">Контакты ARGO.TECH</h1>
         <div
@@ -101,53 +101,37 @@ export default function ContactsPage() {
             )}
           >
             <Image
-              src="/contacts/orbit-light.svg"
-              alt=""
-              width={1117}
-              height={1118}
-              unoptimized
-              className="dark:hidden"
-            />
-            <Image
               src="/contacts/orbit-dark.svg"
               alt=""
               width={1125}
               height={1118}
               unoptimized
-              className="hidden dark:block"
+              className="block"
             />
           </div>
           <div
             className={cn(
               heroImagePosition,
-              "w-[7.1%] dark:w-[8%] [&_img]:h-auto [&_img]:w-full",
+              "w-[8%] [&_img]:h-auto [&_img]:w-full",
             )}
           >
-            <Image
-              src="/contacts/symbol-light.svg"
-              alt=""
-              width={90}
-              height={90}
-              unoptimized
-              className="dark:hidden"
-            />
             <Image
               src="/contacts/symbol-dark.svg"
               alt=""
               width={102}
               height={102}
               unoptimized
-              className="hidden dark:block"
+              className="block"
             />
           </div>
           {roles.map(([role, left, top, accent]) => (
             <span
               key={role}
               className={cn(
-                "absolute left-[clamp(10%,var(--role-x),90%)] -translate-1/2 rounded-lg bg-white p-[clamp(.125rem,.7vw,.625rem)] text-[clamp(.5rem,1.3vw,1.125rem)] font-light whitespace-nowrap md:left-(--role-x) dark:bg-black",
+                "absolute left-[clamp(10%,var(--role-x),90%)] -translate-1/2 rounded-lg p-[clamp(.125rem,.7vw,.625rem)] text-[clamp(.5rem,1.3vw,1.125rem)] font-light whitespace-nowrap md:left-(--role-x) bg-black",
                 accent
                   ? "border-2 border-(--role-accent) shadow-[0_0_.65rem_color-mix(in_srgb,var(--role-accent)_45%,transparent)]"
-                  : "border border-[#b8b8b8] dark:border-[#394050]",
+                  : "border border-[#394050]",
               )}
               style={{ "--role-x": left, "--role-accent": accent, top }}
             >
@@ -157,7 +141,7 @@ export default function ContactsPage() {
         </div>
 
         <p className={cn(statement, "text-color")}>
-          <strong className="font-medium dark:text-[#ebedf0]">
+          <strong className="font-medium text-[#ebedf0]">
             ARGO.TECH:
           </strong>{" "}
           на связи 24/7 с вами и вашими данными.
@@ -169,7 +153,7 @@ export default function ContactsPage() {
           cellClassName="text-color font-light xl:pb-8"
           left={
             <>
-              <h2 className="mb-5 text-xl font-medium md:text-2xl dark:text-[#fffff1]">
+              <h2 className="mb-5 text-xl font-medium md:text-2xl text-[#fffff1]">
                 Экспертиза и вовлеченность
               </h2>
               <p>
@@ -189,7 +173,7 @@ export default function ContactsPage() {
           }
           right={
             <>
-              <h2 className="mb-5 text-xl font-medium md:text-2xl dark:text-[#fffff1]">
+              <h2 className="mb-5 text-xl font-medium md:text-2xl text-[#fffff1]">
                 Технический аудит
               </h2>
               <p className="mb-5">
@@ -261,7 +245,7 @@ export default function ContactsPage() {
         </section>
 
         <p className={cn(statement, "text-color")}>
-          <strong className="font-medium dark:text-[#ebedf0]">
+          <strong className="font-medium text-[#ebedf0]">
             ARGO.TECH:
           </strong>{" "}
           от инженеров, для инженеров
@@ -294,7 +278,7 @@ export default function ContactsPage() {
               </p>
               <Link
                 href="/storage/iscrastorage"
-                className="button inline-flex w-full max-w-62.5 items-center justify-center self-start rounded-lg border-[#1f1f1f] bg-[#ededed] text-base text-[#1f1f1f] hover:bg-zinc-200 md:h-11 dark:border-white"
+                className="button inline-flex w-full max-w-62.5 items-center justify-center self-start rounded-lg bg-[#ededed] text-base text-[#1f1f1f] hover:bg-zinc-200 md:h-11 border-white"
               >
                 ISCRA STORAGE
                 <Image
@@ -311,7 +295,7 @@ export default function ContactsPage() {
       </div>
       <Contact
         source="Контакты"
-        className="scroll-mt-20 xl:max-w-317.5! xl:pt-0 xl:pb-12"
+        className="scroll-mt-20 xl:pt-0 xl:pb-12"
         gridClassName="xl:grid-cols-[396px_1fr]"
         descriptionClassName="xl:pt-16.25"
       />

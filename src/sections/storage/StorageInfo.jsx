@@ -15,7 +15,7 @@ export const StorageInfo = () => {
       className="page-container section-border section-py text-center text-color font-sans font-light text-base md:text-[28px] relative"
     >
       <motion.p variants={textVariants}>
-        <span className="text-black dark:text-white uppercase text-sm md:text-[24px]">
+        <span className="text-white uppercase text-sm md:text-[24px]">
           СХД АРГО
         </span>{" "}
         обеспечивает интуитивное и безопасное управление всеми компонентами системы <br /> хранения данных

@@ -12,7 +12,7 @@ export const ZfsConfigurator = ({ className, showCalculatorButton = false }) => 
     )}
   >
     <div className="min-w-0 border-b main-border px-4 py-8 md:border-b-0 md:border-r xl:px-9.25 xl:pt-7.25 xl:pb-9.25">
-      <h2 className="mb-5.75 text-2xl font-medium uppercase text-[#1f1f1f] tracking-[-1.5px] dark:text-[#ededed] xl:text-[30px] xl:leading-[33.2px]">
+      <h2 className="mb-5.75 text-2xl font-medium uppercase tracking-[-1.5px] text-[#ededed] xl:text-[30px] xl:leading-[33.2px]">
         <Link href="/calculator/">Конфигуратор</Link>
       </h2>
       <p className="text-base font-light md:text-lg xl:text-[20.5px] xl:leading-7.5">
@@ -26,7 +26,7 @@ export const ZfsConfigurator = ({ className, showCalculatorButton = false }) => 
       {showCalculatorButton && (
         <Link
           href="/calculator/"
-          className="mt-8.5 inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 rounded-lg border border-[#1f1f1f] bg-[#ededed] px-4 py-2 text-base font-light text-black dark:border-[#fffff1]"
+          className="mt-8.5 inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 rounded-lg border bg-[#ededed] px-4 py-2 text-base font-light text-black border-[#fffff1]"
         >
           Конфигуратор RAID Z
           <Image src="/raid-z/button.svg" width={18.7} height={18.699} alt="" />

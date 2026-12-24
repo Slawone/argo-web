@@ -15,7 +15,7 @@ export const Union = () => {
       viewport={{ once: true }}
       className="page-container section-border text-color font-sans px-4 grid md:grid-cols-[7fr_5fr] items-stretch"
     >
-      <div className="py-5 md:py-10 md:pr-4 md:border-r md:border-r-black/8 md:dark:border-r-white/14 h-full flex flex-col  justify-end">
+      <div className="py-5 md:py-10 md:pr-4 md:border-r md:border-r-white/14 h-full flex flex-col justify-end">
         <div className="mb-5">
           <Active className="w-full h-auto" />
         </div>

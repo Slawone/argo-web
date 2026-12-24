@@ -17,7 +17,7 @@ export const PartnersWork = () => {
             Мы открыты к взаимодействию с партнерами и заказчиками и предлагаем <span className="title-color">полный цикл услуг</span> по подбору технологического партнера и выбору оптимального решения - от анализа потребностей до запуска системы. 
           </p>
         </div>
-        <div className="border-black/8 dark:border-white/14 md:border-r md:border-l px-4 flex flex-col md:items-center gap-2 md:gap-5 md:pt-30 lg:pt-40">
+        <div className="border-white/14 md:border-r md:border-l px-4 flex flex-col md:items-center gap-2 md:gap-5 md:pt-30 lg:pt-40">
           <div className="h-59.75">
             <Image
               src="/partnersWork/chat.svg"

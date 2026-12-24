@@ -23,20 +23,11 @@ const awards = [
   },
 ];
 
-const storageImage = {
-  light: "/graviton/storage-active-light.png",
-  dark: "/graviton/storage-active.png",
-};
+const storageImage = "/graviton/storage-active.png";
 
-const soonImage = {
-  light: "/graviton/storage-soon.png",
-  dark: "/graviton/storage-soon.png",
-};
+const soonImage = "/graviton/storage-soon.png";
 
-const minprom = {
-  light: "/graviton/minprom-light.svg",
-  dark: "/graviton/minprom.svg",
-};
+const minprom = "/graviton/minprom.svg";
 
 const logos = Array(5).fill({
   src: "/graviton/logo.svg",
@@ -44,7 +35,7 @@ const logos = Array(5).fill({
   height: 68,
   href: "/partners/graviton",
   label: "Гравитон",
-  className: "w-full invert dark:invert-0",
+  className: "w-full invert-0",
 });
 
 const products = [

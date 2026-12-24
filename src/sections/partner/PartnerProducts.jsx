@@ -23,7 +23,7 @@ export const PartnerProducts = ({ products, minprom, buttonClassName, className 
           const alt = product.soon
             ? ""
             : [product.title, product.model].filter(Boolean).join(" ");
-          const imageClassName = product.image.className ?? "w-full h-auto aspect-896/412 object-contain";
+          const imageClassName = product.imageClassName ?? "w-full h-auto aspect-896/412 object-contain";
 
           return (
             <motion.li
@@ -34,37 +34,20 @@ export const PartnerProducts = ({ products, minprom, buttonClassName, className 
               <div className="flex flex-col gap-5 px-4 py-5 md:px-9 border-b main-border">
                 <div className="h-8.25">
                   {product.minprom && (
-                    <>
-                      <Image
-                        src={minprom.light}
-                        width={134}
-                        height={33}
-                        alt="Минпромторг России"
-                        className="dark:hidden"
-                      />
-                      <Image
-                        src={minprom.dark}
-                        width={134}
-                        height={33}
-                        alt="Минпромторг России"
-                        className="hidden dark:block"
-                      />
-                    </>
+                    <Image
+                      src={minprom}
+                      width={134}
+                      height={33}
+                      alt="Минпромторг России"
+                    />
                   )}
                 </div>
                 <Image
-                  src={product.image.light}
+                  src={product.image}
                   width={896}
                   height={412}
                   alt={alt}
-                  className={`dark:hidden ${imageClassName}`}
-                />
-                <Image
-                  src={product.image.dark}
-                  width={896}
-                  height={412}
-                  alt={alt}
-                  className={`hidden dark:block ${imageClassName}`}
+                  className={`block ${imageClassName}`}
                 />
               </div>
               <div className="flex flex-1 flex-col items-start justify-between gap-5 px-4 py-6 md:px-9 md:min-h-50">

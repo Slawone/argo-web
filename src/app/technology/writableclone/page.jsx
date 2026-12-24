@@ -137,7 +137,7 @@ const useItems = [
   {
     title: "Мгновенное развёртывание",
     label: (
-      <span className="text-[#1f1f1f] dark:text-[#20ec73]">
+      <span className="text-[#20ec73]">
         Создать 100 виртуальных машин из одного шаблона — секунды, а не часы. Все 100 клонов
         делят одни и те же блоки, пока в них не начали писать.
       </span>
@@ -162,7 +162,7 @@ const useItems = [
 const compareHead = [
   "Характеристика",
   "Snapshot",
-  <span key="clone" className="text-[#1f1f1f] dark:text-[#20ec73]">
+  <span key="clone" className="text-[#20ec73]">
     Writable Clone
   </span>,
 ];
@@ -182,7 +182,7 @@ const compareRows = [
 
 export default function IscraWritableClone() {
   return (
-    <main className="page-iscra font-sans bg-white dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name="CLONE"
@@ -199,7 +199,7 @@ export default function IscraWritableClone() {
         )}
         textClassName="items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
         titleClassName="xl:text-[55px] xl:leading-[1.5]"
-        subtitleClassName="text-[#a1a1a1] dark:text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
+        subtitleClassName="text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         мгновенные записываемые копии данных
       </IscraProtocolHero>
@@ -241,7 +241,7 @@ export default function IscraWritableClone() {
         cellClassName={gridCellClassName}
       />
       <PartnerInfo textClassName="max-w-260">
-        <span className="font-normal text-[#1f1f1f] dark:text-[#20ec73] xl:text-[30px]">
+        <span className="font-normal text-[#20ec73] xl:text-[30px]">
           Преимущество Writable Clone ISCRA STORAGE:
         </span>
       </PartnerInfo>

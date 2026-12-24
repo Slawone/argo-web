@@ -6,7 +6,7 @@ const MdxImage = ({ src, alt, ...props }) => (
       src={src}
       alt={alt || ""}
       loading="lazy"
-      className="w-full rounded-2xl border border-black/8 dark:border-white/14"
+      className="w-full rounded-2xl border border-white/14"
       {...props}
     />
     {alt && (
@@ -21,7 +21,7 @@ export const mdxComponents = {
   pre: (props) => (
     <pre
       {...props}
-      className="overflow-x-auto rounded-xl border border-black/8 bg-[#171717] p-4 dark:border-white/14"
+      className="overflow-x-auto rounded-xl border bg-[#171717] p-4 border-white/14"
     />
   ),
   a: ({ href = "", children, ...props }) => {

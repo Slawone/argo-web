@@ -1,10 +1,11 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
-@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+  --background: #000000;
+  --foreground: #ffffff;
+  --page-content-max-width: 1270px;
 }
 
 @theme inline {
@@ -13,20 +14,14 @@
   --font-sans: "Oswald", "Arial Narrow", ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #000000;
-    --foreground: #ffffff;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
 }
 
 .page-container {
-  @apply max-w-305 mx-4 xl:mx-auto;
+  max-width: min(var(--page-content-max-width), calc(100% - 2rem));
+  @apply mx-4 xl:mx-auto;
 }
 
 .flex-center {
@@ -38,19 +33,19 @@ body {
 }
 
 .main-border {
-  @apply border-black/8 dark:border-white/14;
+  @apply border-white/14;
 }
 
 .section-border {
-  @apply border border-b-0 border-black/8 dark:border-white/14;
+  @apply border border-b-0 border-white/14;
 }
 
 .title-color {
-  @apply text-black dark:text-white;
+  @apply text-white;
 }
 
 .text-color {
-  @apply text-zinc-600 dark:text-zinc-400;
+  @apply text-zinc-400;
 }
 
 .accent-color {
@@ -62,7 +57,7 @@ body {
 }
 
 .accent-graviton {
-  @apply text-[#D40032] dark:text-white;
+  @apply text-white;
 }
 
 .accent-iscra {
@@ -70,18 +65,18 @@ body {
 }
 
 .page-iscra .text-color {
-  @apply text-[#1f1f1f] dark:text-[#a1a1a1];
+  @apply text-[#a1a1a1];
 }
 
 .page-utinet > section:not(:where(#contact)) {
   & .text-color:not(.title-color),
   &.text-color,
   & h1.title-color {
-    @apply text-[#1f1f1f] dark:text-[#a1a1a1];
+    @apply text-[#a1a1a1];
   }
 
   & .title-color {
-    @apply text-[#1f1f1f] dark:text-[#ededed];
+    @apply text-[#ededed];
   }
 }
 
@@ -114,53 +109,41 @@ body {
 }
 
 .button-primary {
-  @apply bg-[#171717] dark:bg-[#ededed] text-white dark:text-[#0a0a0a] hover:bg-[#383838] dark:hover:bg-[#ccc] border-0 outline-0;
+  @apply bg-[#ededed] text-[#0a0a0a] hover:bg-[#ccc] border-0 outline-0;
 }
 
 .button-secondary {
-  @apply border-black/8 text-[#0a0a0a] dark:text-white hover:border-transparent hover:bg-black/4 dark:border-white/[.145] dark:hover:bg-[#1a1a1a];
+  @apply text-white hover:border-transparent border-white/[.145] hover:bg-[#1a1a1a];
 }
 
 .button-accent-graviton {
-  @apply border-transparent bg-[#D40032] text-white hover:bg-[#b8002b] dark:bg-transparent dark:border-white/[.145] dark:text-white dark:hover:bg-[#1a1a1a];
+  @apply bg-transparent border-white/[.145] text-white hover:bg-[#1a1a1a];
 }
 
 .button-accent-utinet {
-  @apply border-transparent bg-[#539ACD] text-white dark:text-black;
+  @apply border-transparent bg-[#539ACD] text-black;
 }
 
 .button-accent-norsi {
-  @apply border-transparent bg-[#007AFF] text-white hover:bg-[#0066d6] dark:bg-transparent dark:border-white/[.145] dark:text-white dark:hover:bg-[#1a1a1a];
+  @apply bg-transparent border-white/[.145] text-white hover:bg-[#1a1a1a];
 }
 
 .docs-prose {
   @apply max-w-none font-sans;
-  --tw-prose-body: #52525b;
+  --tw-prose-body: #a1a1aa;
   --tw-prose-headings: #00b6cc;
-  --tw-prose-lead: #52525b;
+  --tw-prose-lead: #a1a1aa;
   --tw-prose-links: #00b6cc;
-  --tw-prose-bold: #000000;
+  --tw-prose-bold: #ffffff;
   --tw-prose-counters: #00b6cc;
   --tw-prose-bullets: #00b6cc;
-  --tw-prose-hr: rgb(0 0 0 / 0.08);
-  --tw-prose-quotes: #000000;
-  --tw-prose-quote-borders: #00b6cc;
-  --tw-prose-captions: #52525b;
-  --tw-prose-code: #000000;
-  --tw-prose-pre-code: #ededed;
-  --tw-prose-pre-bg: #171717;
-  --tw-prose-th-borders: rgb(0 0 0 / 0.08);
-  --tw-prose-td-borders: rgb(0 0 0 / 0.08);
-}
-
-.dark .docs-prose {
-  --tw-prose-body: #a1a1aa;
-  --tw-prose-lead: #a1a1aa;
-  --tw-prose-bold: #ffffff;
   --tw-prose-hr: rgb(255 255 255 / 0.14);
   --tw-prose-quotes: #ffffff;
+  --tw-prose-quote-borders: #00b6cc;
   --tw-prose-captions: #a1a1aa;
   --tw-prose-code: #ffffff;
+  --tw-prose-pre-code: #ededed;
+  --tw-prose-pre-bg: #171717;
   --tw-prose-th-borders: rgb(255 255 255 / 0.14);
   --tw-prose-td-borders: rgb(255 255 255 / 0.14);
 }
@@ -170,15 +153,6 @@ body {
 }
 
 .s3-files {
-  --s3-c1: white;
-  --s3-c2: #1f1f1f;
-  --s3-c3: #1f1f1f;
-  --s3-c4: white;
-  --s3-c5: #1f1f1f;
-  --s3-c6: none;
-}
-
-.dark .s3-files {
   --s3-c1: black;
   --s3-c2: white;
   --s3-c3: white;

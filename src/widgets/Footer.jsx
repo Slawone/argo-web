@@ -6,7 +6,7 @@ import { ExternalLink } from "lucide-react";
 import { useOrderForm } from "@/components";
 import { cn } from "@/utils";
 import { motionVariants } from "@/config";
-import ThemeToggleFooter from "@/ui/theme-toggle-footer";
+import BackToTop from "@/ui/BackToTop";
 
 export const Footer = () => {
   const {containerVariants, itemVariants, textVariants } = motionVariants;
@@ -18,10 +18,10 @@ export const Footer = () => {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
-      className="bg-white dark:bg-black text-black dark:text-zinc-50 w-full"
+      className="bg-black text-zinc-50 w-full"
       id="footer"
     >
-      <div className="relative max-w-305 mx-auto px-4 section-py grid gap-5 md:grid-cols-[2fr_1fr]">
+      <div className="relative max-w-(--page-content-max-width) mx-auto px-4 section-py grid gap-5 md:grid-cols-[2fr_1fr]">
         <div className="pl-4 xl:pl-0 flex flex-col gap-5 md:flex-row md:gap-20">
           <div className="">
             <motion.h4
@@ -55,7 +55,7 @@ export const Footer = () => {
                   8 <span>(499)</span> 430 00 54
                 </a>
               </li>
-              <li className="hover:translate-x-1 transition hover:text-black dark:hover:text-white">
+              <li className="hover:translate-x-1 transition hover:text-white">
                 <a href="mailto:info@argo.tech">E-mail: info@argo.tech</a>
               </li>
             </motion.ul>
@@ -108,14 +108,14 @@ export const Footer = () => {
               variants={itemVariants}
               className="text-color text-sm font-sans md:text-[18px] font-light flex flex-col gap-2"
             >
-              <li className="inline-20 hover:translate-x-1 transition hover:text-black dark:hover:text-white">
+              <li className="inline-20 hover:translate-x-1 transition hover:text-white">
                 <a
                   className="flex items-center gap-2"
                   href="https://t.me/argo_technology_ist"
                   target="_blank"
                 >
                   <Image
-                    className={cn("dark:invert")}
+                    className={cn("invert")}
                     src="/tg.svg"
                     alt=""
                     width={15}
@@ -125,14 +125,14 @@ export const Footer = () => {
                   Телеграмм
                 </a>
               </li>
-              <li className="inline-20 hover:translate-x-1 transition hover:text-black dark:hover:text-white">
+              <li className="inline-20 hover:translate-x-1 transition hover:text-white">
                 <a
                   className="flex items-center gap-2"
                   href="https://max.ru/join/A9BI2uNQbcqGW2DuMSXPXK1BlxoEZkYoez2rA5vA84U"
                   target="_blank"
                 >
                   <Image
-                    className={cn("dark:invert")}
+                    className={cn("invert")}
                     src="/max-light.svg"
                     alt=""
                     width={15}
@@ -142,7 +142,7 @@ export const Footer = () => {
                   Max
                 </a>
               </li>
-              <li className="inline-30 hover:translate-x-1 transition hover:text-black dark:hover:text-white">
+              <li className="inline-30 hover:translate-x-1 transition hover:text-white">
                 <a
                   href="https://companies.rbc.ru/id/1165007052583-argotech/"
                   target="_blank"
@@ -152,7 +152,7 @@ export const Footer = () => {
               </li>
             </motion.ul>
           </div>
-          <ThemeToggleFooter className="" />
+          <BackToTop />
         </div>
       </div>
     </motion.footer>

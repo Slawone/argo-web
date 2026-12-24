@@ -152,7 +152,7 @@ const Heading = ({ children, secondary = false }) => (
       className={
         secondary
           ? "text-color xl:text-[30px]"
-          : "text-[#1f1f1f] dark:text-[#fffff1] xl:text-[30px]"
+          : "text-[#fffff1] xl:text-[30px]"
       }
     >
       {children}
@@ -163,7 +163,7 @@ const Grid = ({ items }) => (
   <PartnerTextGrid
     items={items}
     fillEmpty={items.length % 2 === 1}
-    titleClassName="text-[#1f1f1f] dark:text-[#fffff1] xl:mb-[10.4px]"
+    titleClassName="text-[#fffff1] xl:mb-[10.4px]"
     labelClassName="xl:whitespace-normal xl:text-[20.5px] xl:leading-6"
     cellClassName="xl:pb-8"
   />
@@ -196,7 +196,7 @@ const Topic = ({ left, right, label, href }) => {
 
 export default function VdevPage() {
   return (
-    <main className="page-iscra bg-white font-sans dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name="VDEV"
@@ -208,9 +208,9 @@ export default function VdevPage() {
           </>
         }
         className="xl:min-h-125.5 xl:pb-7"
-        nameClassName="text-center text-[110px] sm:text-[160px] md:text-[clamp(130px,17vw,170px)] lg:text-[180px] xl:text-[200px] leading-normal bg-[linear-gradient(0deg,#7129ff_26.442%,#ff9100_65.385%)] dark:bg-[linear-gradient(180deg,#7129ff_26.442%,#ff9100_65.385%)] bg-clip-text text-transparent xl:pl-0"
+        nameClassName="text-center text-[110px] sm:text-[160px] md:text-[clamp(130px,17vw,170px)] lg:text-[180px] xl:text-[200px] leading-normal bg-[linear-gradient(180deg,#7129ff_26.442%,#ff9100_65.385%)] bg-clip-text text-transparent xl:pl-0"
         textClassName="items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
-        titleClassName="text-[#1f1f1f] dark:text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
+        titleClassName="text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
         subtitleClassName="text-[#a1a1a1] font-light xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         Логическая группа физических дисков, SSD или разделов, объединённых в
@@ -218,7 +218,7 @@ export default function VdevPage() {
       </IscraProtocolHero>
       <PartnerLogos items={iscraVariants.logos} />
       <Heading secondary>
-        <strong className="font-bold text-[#1f1f1f] dark:text-[#fffff1]">
+        <strong className="font-bold text-[#fffff1]">
           VIRTUAL DEVICE:
         </strong>{" "}
         Фундаментальный строительный блок пула хранения
@@ -230,7 +230,7 @@ export default function VdevPage() {
           <div className="font-normal">
             <p>
               {" "}
-              <span className="font-medium text-[#1f1f1f] dark:text-[#fffff1]">
+              <span className="font-medium text-[#fffff1]">
                 VDEV в ISCRA STORAGE (Virtual Device)
               </span>
               <span className="font-medium">{` `}</span>
@@ -241,7 +241,7 @@ export default function VdevPage() {
         }
         right={
           <div className="font-normal">
-            <span className="text-[#1f1f1f] dark:text-[#fffff1]">
+            <span className="text-[#fffff1]">
               VDEV в ISCRA STORAGE (Virtual Device)
             </span>{" "}
             <span>{` это строительный блок пула (zpool): один или несколько vdev образуют пул, а внутри пула создаются датасеты.`}</span>
@@ -257,7 +257,7 @@ export default function VdevPage() {
           href="/technology/pool/"
           left={
             <>
-              <span className="text-[#1f1f1f] dark:text-[#fffff1]">{`VDEV в ISCRA STORAGE (Virtual Device) `}</span>{" "}
+              <span className="text-[#fffff1]">{`VDEV в ISCRA STORAGE (Virtual Device) `}</span>{" "}
               <span>
                 {" "}
                 {`группа устройств `} <br />{" "}
@@ -284,7 +284,7 @@ export default function VdevPage() {
           left={
             <>
               <span>{`Физические диски это нижний уровень хранения в архитектуре `}</span>{" "}
-              <span className="text-[#1f1f1f] dark:text-[#fffff1]">{`Native ZFS ISCRA STORAGE: `}</span>{" "}
+              <span className="text-[#fffff1]">{`Native ZFS ISCRA STORAGE: `}</span>{" "}
               <span>
                 HDD, SSD и NVMe содержат блоки данных, метаданных и
                 избыточности. Однако сам по себе диск не определяет защиту
@@ -304,23 +304,16 @@ export default function VdevPage() {
       </div>
       <section className="page-container mt-8 border main-border md:mt-12.75">
         <div className="grid md:grid-cols-[350fr_920fr]">
-          <h2 className="border-b main-border px-5 py-8 text-xl font-normal text-[#1f1f1f] dark:text-[#fffff1] md:border-b-0 md:border-r xl:pl-12.5 xl:pt-12.5 xl:text-[28px]">
+          <h2 className="border-b main-border px-5 py-8 text-xl font-normal text-[#fffff1] md:border-b-0 md:border-r xl:pl-12.5 xl:pt-12.5 xl:text-[28px]">
             ISCRA STORAGE
           </h2>
           <div className="px-4 py-10 md:px-9.25 xl:py-24">
-            <Image
-              src="/vdev/diagram-light.png"
-              width={745}
-              height={698}
-              alt="Архитектура ISCRA STORAGE: диски, VDEV, пул, датасеты и блочные тома"
-              className="mx-auto h-auto max-w-full dark:hidden"
-            />
             <Image
               src="/vdev/diagram-dark.png"
               width={745}
               height={698}
               alt="Архитектура ISCRA STORAGE: диски, VDEV, пул, датасеты и блочные тома"
-              className="mx-auto hidden h-auto max-w-full dark:block"
+              className="mx-auto h-auto max-w-full block"
             />
           </div>
         </div>
@@ -339,12 +332,12 @@ export default function VdevPage() {
         gridClassName="grid-cols-[minmax(110px,300fr)_minmax(0,970fr)]"
         cellClassName="min-w-0 px-4 py-5 text-sm leading-6 md:text-lg xl:px-9.25 xl:pt-7.25 xl:pb-9.25 xl:text-2xl xl:leading-[33.2px]"
         headColumnClassNames={[
-          "text-[#1f1f1f] dark:text-[#fffff1] font-bold",
-          "text-[#1f1f1f] dark:text-[#fffff1] font-light",
+          "text-[#fffff1] font-bold",
+          "text-[#fffff1] font-light",
         ]}
         columnClassNames={[
-          "text-[#1f1f1f] dark:text-[#fffff1] font-bold",
-          "text-[#1f1f1f] dark:text-[#a1a1a1] font-light break-words",
+          "text-[#fffff1] font-bold",
+          "text-[#a1a1a1] font-light break-words",
         ]}
       />
       <Heading>
@@ -359,7 +352,7 @@ export default function VdevPage() {
           href="/technology/slog/"
           left={
             <>
-              <span className="text-[#1f1f1f] dark:text-[#fffff1]">{`SLOG (Separate Log) `}</span>{" "}
+              <span className="text-[#fffff1]">{`SLOG (Separate Log) `}</span>{" "}
               <span>
                 это выделенное устройство (обычно SSD или NVMe) для журнала ZIL
                 (ZFS Intent Log), который используется для синхронных операций

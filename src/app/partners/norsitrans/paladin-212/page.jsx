@@ -40,7 +40,7 @@ export default function NorsiPaladin212() {
   const { compoundTabs, features, jbods, mechanisms } = norsiProductsVariants.paladin212;
 
   return (
-    <main className="font-sans bg-white dark:bg-black">
+    <main className="font-sans bg-black">
       <Breadcrumbs
         className="page-container pt-2 mb-5 font-light text-color"
         lastLabel={MODEL}
@@ -49,7 +49,6 @@ export default function NorsiPaladin212() {
         title={"Контроллер\nсистемы хранения данных\nПАЛАДИН-212"}
         subtitle={"Построен на базе материнской платы\nНИКА.469555.001."}
         image={{ src: "/norsitrans/paladin212-dark.svg", width: 670, height: 450 }}
-        imageLight={{ src: "/norsitrans/paladin212-light.svg", width: 670, height: 450 }}
         serverOffset={{ x: 40, y: 52 }}
       />
       <PartnerLogos items={norsiVariants.brandLogos} />

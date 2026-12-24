@@ -16,7 +16,7 @@ export const News = () => {
         >
           <Image
             className={cn(
-              "invert dark:invert-0",
+              "invert-0",
             )}
             src="/tg.svg"
             alt=""

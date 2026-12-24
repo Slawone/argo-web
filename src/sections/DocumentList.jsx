@@ -3,7 +3,7 @@ import { cn } from "@/utils";
 
 export const DocumentList = ({ items, itemClassName }) => {
   return (
-    <ul className="font-light border border-black/8 dark:border-white/14 rounded-2xl overflow-hidden">
+    <ul className="font-light border border-white/14 rounded-2xl overflow-hidden">
       {items.map((item) => {
         const content = (
           <>
@@ -24,7 +24,7 @@ export const DocumentList = ({ items, itemClassName }) => {
         return (
           <li
             key={item.title}
-            className="border-b border-b-black/8 dark:border-b-white/14 last:border-b-0"
+            className="border-b border-b-white/14 last:border-b-0"
           >
             {item.href ? (
               <a
@@ -33,7 +33,7 @@ export const DocumentList = ({ items, itemClassName }) => {
                 rel="noopener noreferrer"
                 className={cn(
                   rowClassName,
-                  "transition-colors hover:bg-black/4 dark:hover:bg-white/6 hover:text-black dark:hover:text-white",
+                  "transition-colors hover:bg-white/6 hover:text-white",
                 )}
               >
                 {content}

@@ -40,7 +40,7 @@ const tabs = [
             <Button variant="primary" className="flex-center">
               Перейти к продукту
               <Image
-                className="invert dark:invert-0"
+                className="invert-0"
                 src="/stars.svg"
                 alt=""
                 width={20}
@@ -163,7 +163,7 @@ export const Tabs = () => {
         <span className="absolute left-4 top-5 hidden md:block text-[12px] md:text-sm text-[#00B6CC] border rounded-full px-4 py-2 uppercase">
           Кейсы
         </span>
-        <div className="w-full px-4 py-5 md:border-r md:border-r-black/8 md:dark:border-white/14 h-40 md:h-70 lg:h-80 md:pt-20">
+        <div className="w-full px-4 py-5 md:border-r md:border-white/14 h-40 md:h-70 lg:h-80 md:pt-20">
           <AnimatePresence mode="wait">
             <motion.div
               key={active.id}
@@ -198,7 +198,7 @@ export const Tabs = () => {
       <div className="w-full px-4 relative bottom-3 left-1/2 -translate-x-1/2 md:absolute md:max-w-6/12 lg:max-w-5/12 xl:max-w-4/12 md:left-0 md:translate-x-0 md:bottom-10">
         <div
           ref={containerRef}
-          className="flex border border-black/8 dark:border-white/[.145] rounded-xl p-1 overflow-hidden"
+          className="flex border border-white/[.145] rounded-xl p-1 overflow-hidden"
         >
           {tabs.map((tab) => (
             <button
@@ -207,8 +207,8 @@ export const Tabs = () => {
               onClick={() => setActive(tab)}
               className={`cursor-pointer relative font-light flex-1 px-4 py-2 text-sm rounded-xl transition text-center z-10 ${
                 active.id === tab.id
-                  ? "bg-[#171717] dark:bg-[#ededed] border-transparent text-white dark:text-[#0a0a0a] hover:bg-[#383838] dark:hover:bg-[#ccc]"
-                  : "text-[#0a0a0a] dark:text-white"
+                  ? "bg-[#ededed] border-transparent text-[#0a0a0a] hover:bg-[#ccc]"
+                  : "text-white"
               }`}
             >
               {tab.label}

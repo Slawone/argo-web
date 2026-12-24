@@ -34,7 +34,7 @@ export const metadata = {
 };
 
 const pillLinkClassName =
-  "inline-flex items-center gap-1.5 rounded-lg border border-[#e5e5e5] dark:border-white/20 bg-white px-4 py-1.5 text-sm md:text-base font-normal text-[#1f1f1f] shadow-sm transition-transform md:hover:scale-105";
+  "inline-flex items-center gap-1.5 rounded-lg border border-white/20 bg-white px-4 py-1.5 text-sm md:text-base font-normal text-[#1f1f1f] shadow-sm transition-transform md:hover:scale-105";
 
 const splitGridClassName = "xl:text-[28px] xl:leading-[33.2px] xl:min-h-68.5";
 const gridLabelClassName = "xl:whitespace-normal xl:text-[20.5px] xl:leading-6";
@@ -65,7 +65,7 @@ const featureItems = [
 
 export default function IscraMruMfu() {
   return (
-    <main className="page-iscra font-sans bg-white dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name={
@@ -86,7 +86,7 @@ export default function IscraMruMfu() {
         nameClassName="text-center uppercase text-[64px] md:text-[110px] lg:text-[150px] xl:text-[180px] leading-[1.1] bg-[linear-gradient(180deg,#7129FF_0%,#A285DB_96.11%)] bg-clip-text text-transparent"
         textClassName="items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
         titleClassName="xl:text-[55px] xl:leading-[1.5]"
-        subtitleClassName="text-[#a1a1a1] dark:text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
+        subtitleClassName="text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         В ARC список MRU (Most Recently Used) отвечает за недавно запрошенные блоки, а
         MFU (Most Frequently Used) за данные, к которым обращались повторно. Такое

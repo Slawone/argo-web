@@ -63,7 +63,7 @@ export default async function BlogPostPage({ params }) {
   const articleJsonLd = buildArticleJsonLd(post);
 
   return (
-    <section className="font-sans section-py bg-white dark:bg-black">
+    <section className="font-sans section-py bg-black">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
@@ -107,7 +107,7 @@ export default async function BlogPostPage({ params }) {
         )}
 
         {post.tags?.length > 0 && (
-          <div className="mt-10 flex flex-wrap gap-2 border-t border-black/8 pt-5 dark:border-white/14">
+          <div className="mt-10 flex flex-wrap gap-2 border-t pt-5 border-white/14">
             {post.tags.map((tag) => (
               <span
                 key={tag}

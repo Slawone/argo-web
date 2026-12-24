@@ -75,7 +75,7 @@ export const Breadcrumbs = ({ className, lastLabel }) => {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <nav className={className}>
-        <Link href={"/"} className="hover:text-black dark:hover:text-white">
+        <Link href={"/"} className="hover:text-white">
           Главная
         </Link>
 
@@ -85,7 +85,7 @@ export const Breadcrumbs = ({ className, lastLabel }) => {
           const label = labelFor(segment, index);
 
           return (
-            <span className="hover:text-black dark:hover:text-white" key={href}>
+            <span className="hover:text-white" key={href}>
               {" / "}
               {isLast || unlinkedSegments.has(segment) ? (
                 <span>{label}</span>

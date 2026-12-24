@@ -57,11 +57,11 @@ const featureItems = features.map((item) => ({
   cellClassName: "xl:pb-9",
 }));
 
-const bandLead = "text-[#955fff] dark:text-[#ededed] font-medium";
+const bandLead = "text-[#ededed] font-medium";
 
 export default function S3Storage() {
   return (
-    <main className="page-iscra font-sans bg-white dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <S3Hero
         alt="Неоновая комната с логотипом ARGO SIII"
@@ -80,7 +80,7 @@ export default function S3Storage() {
         leftClassName="min-w-0 xl:pt-15.5 xl:pb-11.5 xl:pl-13 xl:pr-4"
         rightClassName="min-w-0 flex items-start xl:pt-26 xl:pl-10 xl:pr-10 xl:pb-10"
         left={
-          <div className="text-[#1f1f1f] dark:text-[#ededed] font-extralight">
+          <div className="text-[#ededed] font-extralight">
             <div className="flex items-center gap-5 mb-4">
               <h2 className="text-2xl xl:text-[28px] uppercase font-medium leading-10.25">
                 Состав
@@ -142,17 +142,17 @@ export default function S3Storage() {
           }
           right={
             <S3Files label="Стопка файлов в хранилище ARGO SIII">
-              <p className="pointer-events-none absolute left-[7.2%] top-[62.5%] -translate-y-1/2 whitespace-nowrap font-normal tracking-[0.07em] text-[4.6cqw] text-[#1f1f1f] dark:text-[#ededed]">
+              <p className="pointer-events-none absolute left-[7.2%] top-[62.5%] -translate-y-1/2 whitespace-nowrap font-normal tracking-[0.07em] text-[4.6cqw] text-[#ededed]">
                 Максимальный размер объекта 5Тб
               </p>
-              <p className="pointer-events-none absolute left-[7.2%] top-[77.2%] -translate-y-1/2 flex items-center gap-[0.6cqw] whitespace-nowrap font-mono font-semibold text-[2.05cqw] text-[#1f1f1f] dark:text-[#ededed]">
+              <p className="pointer-events-none absolute left-[7.2%] top-[77.2%] -translate-y-1/2 flex items-center gap-[0.6cqw] whitespace-nowrap font-mono font-semibold text-[2.05cqw] text-[#ededed]">
                 <span>Erasure</span>
                 <span className="rounded-[0.5cqw] bg-[#7129ff] px-[0.7cqw] text-white">Coding:</span>
                 <span>Reed-Solomon</span>
                 <span className="rounded-[0.5cqw] bg-[#7129ff] px-[0.7cqw] text-white">(10 4)</span>
                 <Copy className="ml-[0.8cqw] size-[2.5cqw] text-[#707070]" aria-hidden="true" />
               </p>
-              <p className="pointer-events-none absolute left-[7.2%] top-[88.3%] -translate-y-1/2 flex items-center gap-[0.6cqw] whitespace-nowrap font-mono font-semibold text-[2.05cqw] text-[#1f1f1f] dark:text-[#ededed]">
+              <p className="pointer-events-none absolute left-[7.2%] top-[88.3%] -translate-y-1/2 flex items-center gap-[0.6cqw] whitespace-nowrap font-mono font-semibold text-[2.05cqw] text-[#ededed]">
                 <span>Быстрее чем</span>
                 <span className="rounded-full border border-[#7129ff] px-[0.8cqw]">local</span>
                 <span>storage</span>
@@ -163,7 +163,7 @@ export default function S3Storage() {
       </div>
       <PartnerInfo textClassName="max-w-260">
         <span className="xl:text-[24px]">
-          <span className="text-[#1f1f1f] dark:text-[#ededed] font-medium">Миллиарды файлов</span>{" "}
+          <span className="text-[#ededed] font-medium">Миллиарды файлов</span>{" "}
           <span className="text-[#955ffd] font-medium">—</span>{" "}
           <span className="text-color font-medium">одна операция чтения</span>
         </span>
@@ -184,7 +184,7 @@ export default function S3Storage() {
       />
       <PartnerInfo textClassName="max-w-260">
         <span className="xl:text-[24px]">
-          <span className="text-[#1f1f1f] dark:text-[#ededed] font-medium">
+          <span className="text-[#ededed] font-medium">
             Пример организации кластера
           </span>
         </span>

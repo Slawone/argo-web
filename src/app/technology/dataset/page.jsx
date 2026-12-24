@@ -216,7 +216,7 @@ const Heading = ({ children, secondary = false }) => (
       className={
         secondary
           ? "text-color xl:text-[30px]"
-          : "text-[#1f1f1f] dark:text-[#fffff1] xl:text-[30px]"
+          : "text-[#fffff1] xl:text-[30px]"
       }
     >
       {children}
@@ -235,19 +235,19 @@ const Table = ({ head, rows, wideLabel = false }) => (
     minWidthClassName="min-w-0"
     cellClassName="min-w-0 px-4 py-5 text-sm leading-6 md:text-lg xl:px-9.25 xl:pt-7.25 xl:pb-9.25 xl:text-2xl xl:leading-[33.2px]"
     headColumnClassNames={[
-      "text-[#1f1f1f] dark:text-[#fffff1] font-bold",
-      "text-[#1f1f1f] dark:text-[#fffff1] font-light",
+      "text-[#fffff1] font-bold",
+      "text-[#fffff1] font-light",
     ]}
     columnClassNames={[
-      "text-[#1f1f1f] dark:text-[#a1a1a1] font-bold",
-      "text-[#1f1f1f] dark:text-[#a1a1a1] font-light break-words",
+      "text-[#a1a1a1] font-bold",
+      "text-[#a1a1a1] font-light break-words",
     ]}
   />
 );
 
 export default function DatasetPage() {
   return (
-    <main className="page-iscra bg-white font-sans dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name="DATASET"
@@ -261,7 +261,7 @@ export default function DatasetPage() {
         className="xl:grid-cols-[55fr_45fr] xl:min-h-125.5 xl:pb-7"
         nameClassName="text-center text-[80px] sm:text-[120px] md:text-[clamp(96px,12vw,140px)] lg:text-[130px] xl:text-[180px] leading-normal bg-[linear-gradient(180deg,#7129ff_26.442%,#ff00e5_65.385%)] bg-clip-text text-transparent xl:pl-0"
         textClassName="items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
-        titleClassName="text-[#1f1f1f] dark:text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
+        titleClassName="text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
         subtitleClassName="text-[#a1a1a1] font-light xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         Логический объект в пространстве имён Native ZFS, который является
@@ -269,7 +269,7 @@ export default function DatasetPage() {
       </IscraProtocolHero>
       <PartnerLogos items={iscraVariants.logos} />
       <Heading secondary>
-        <strong className="font-bold text-[#1f1f1f] dark:text-[#fffff1]">
+        <strong className="font-bold text-[#fffff1]">
           ISCRA STORAGE:
         </strong>{" "}
         Dataset это основная единица управления хранением
@@ -279,10 +279,10 @@ export default function DatasetPage() {
         gridClassName="md:grid-cols-[747fr_523fr] xl:text-[28px] xl:leading-[33.2px]"
         left={
           <div className="font-normal">
-            <span className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">
+            <span className="text-[#fffff1] font-medium">
               Dataset
             </span>{" "}
-            <span className="text-[#1f1f1f] dark:text-[#fffff1]">{` в ISCRA STORAGE`}</span>{" "}
+            <span className="text-[#fffff1]">{` в ISCRA STORAGE`}</span>{" "}
             <span>
               {" "}
               {` это основная единица управления хранением в Native ZFS. Все операции (создание, свойства, снапшоты, клоны, репликация) выполняются над датасетами. `}{" "}
@@ -295,8 +295,8 @@ export default function DatasetPage() {
         right={
           <div className="font-normal">
             <span>{`Каждый `}</span>{" "}
-            <span className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">{`Dataset `}</span>{" "}
-            <span className="text-[#1f1f1f] dark:text-[#fffff1]">
+            <span className="text-[#fffff1] font-medium">{`Dataset `}</span>{" "}
+            <span className="text-[#fffff1]">
               в ISCRA STORAGE
             </span>{" "}
             <span>{` может иметь собственные квоты, резервации и политики кэширования. Это позволяет разделять ресурсы между пользователями, проектами или приложениями.`}</span>
@@ -317,7 +317,7 @@ export default function DatasetPage() {
           rightClassName="min-w-0 xl:pt-5 xl:pr-5"
           left={
             <div className="min-w-0 font-light">
-              <h2 className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">
+              <h2 className="text-[#fffff1] font-medium">
                 Dataset в ISCRA STORAGE
               </h2>
               <p>
@@ -334,7 +334,7 @@ export default function DatasetPage() {
             </div>
           }
           right={
-            <p className="font-normal text-[#1f1f1f] dark:text-[#a1a1a1]">
+            <p className="font-normal text-[#a1a1a1]">
               <TechnologyLines
                 lines={[
                   "Каждый Dataset в ISCRA STORAGE имеет 86",
@@ -354,7 +354,7 @@ export default function DatasetPage() {
       <div className="pt-8 md:pt-12.75">
         <PartnerTextGrid
           items={properties}
-          titleClassName="text-[#1f1f1f] dark:text-[#fffff1] xl:mb-[10.4px]"
+          titleClassName="text-[#fffff1] xl:mb-[10.4px]"
           labelClassName="xl:whitespace-normal xl:text-[20.5px] xl:leading-6"
           cellClassName="xl:pb-8"
         />
@@ -373,7 +373,7 @@ export default function DatasetPage() {
             <div className="font-normal">
               <p>
                 {" "}
-                <span className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">
+                <span className="text-[#fffff1] font-medium">
                   Native ZFS ISCRA STORAGE,</span>{" "}
                 <span>{` разделяет физическое хранение (VDEV) и логическое управление данными (Dataset), но они работают вместе: датасеты (Dataset) потребляют пространство из пула, который состоит из VDEV, а Native ZFS распределяет блоки датасетов (Dataset) по всем доступным top-level vdev.`}</span>{" "}
               </p>{" "}

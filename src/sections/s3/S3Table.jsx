@@ -4,7 +4,7 @@ const Dot = ({ on }) => (
   <span
     className={cn(
       "size-3 rounded-full",
-      on ? "bg-[#7129ff]" : "bg-[#d6d6d6] dark:bg-[#464646]",
+      on ? "bg-[#7129ff]" : "bg-[#464646]",
     )}
   />
 );
@@ -16,7 +16,7 @@ export const S3Table = ({ head, rows, className }) => (
         {head.map((cell) => (
           <div
             key={cell}
-            className="flex h-12 xl:h-13.5 items-center justify-center border-r main-border last:border-r-0 px-2 text-center text-base xl:text-xl font-normal text-[#1f1f1f] dark:text-[#ededed]"
+            className="flex h-12 xl:h-13.5 items-center justify-center border-r main-border last:border-r-0 px-2 text-center text-base xl:text-xl font-normal text-[#ededed]"
           >
             {cell}
           </div>

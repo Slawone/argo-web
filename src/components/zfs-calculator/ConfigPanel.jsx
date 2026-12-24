@@ -12,8 +12,8 @@ const pillClassName = (active) =>
   cn(
     "h-9 px-3 rounded-lg border text-sm md:text-base font-light transition cursor-pointer whitespace-nowrap",
     active
-      ? "bg-[#171717] dark:bg-[#ededed] text-white dark:text-[#0a0a0a] border-transparent"
-      : "border-black/8 dark:border-white/14 text-color hover:border-black/30 dark:hover:border-white/30",
+      ? "bg-[#ededed] text-[#0a0a0a] border-transparent"
+      : "border-white/14 text-color hover:border-white/30",
   );
 
 const Stepper = ({ id, value, min, max, onChange, disabled }) => {
@@ -46,7 +46,7 @@ const Stepper = ({ id, value, min, max, onChange, disabled }) => {
     <div className="flex flex-col gap-2">
       <div
         className={cn(
-          "flex h-11 border border-black/8 dark:border-white/14 rounded-lg overflow-hidden",
+          "flex h-11 border border-white/14 rounded-lg overflow-hidden",
           disabled && "opacity-50",
         )}
       >
@@ -55,7 +55,7 @@ const Stepper = ({ id, value, min, max, onChange, disabled }) => {
           aria-label="Уменьшить"
           disabled={disabled || value <= min}
           onClick={() => set(value - 1)}
-          className="w-11 shrink-0 flex-center title-color cursor-pointer hover:bg-black/4 dark:hover:bg-white/10 disabled:cursor-not-allowed"
+          className="w-11 shrink-0 flex-center title-color cursor-pointer hover:bg-white/10 disabled:cursor-not-allowed"
         >
           <Minus className="w-4 h-4" />
         </button>
@@ -93,7 +93,7 @@ const Stepper = ({ id, value, min, max, onChange, disabled }) => {
           aria-label="Увеличить"
           disabled={disabled || value >= max}
           onClick={() => set(value + 1)}
-          className="w-11 shrink-0 flex-center title-color cursor-pointer hover:bg-black/4 dark:hover:bg-white/10 disabled:cursor-not-allowed"
+          className="w-11 shrink-0 flex-center title-color cursor-pointer hover:bg-white/10 disabled:cursor-not-allowed"
         >
           <Plus className="w-4 h-4" />
         </button>
@@ -125,7 +125,7 @@ export const ConfigPanel = ({
   const type = VDEV_TYPES[config.vdevType];
 
   return (
-    <div className="min-w-0 border border-black/8 dark:border-white/14 rounded-xl p-4 md:p-6 flex flex-col gap-5">
+    <div className="min-w-0 border border-white/14 rounded-xl p-4 md:p-6 flex flex-col gap-5">
       <div className="flex items-center justify-between gap-3">
         <h2 className="title-color text-lg md:text-xl font-normal uppercase">
           Конфигурация пула
@@ -133,7 +133,7 @@ export const ConfigPanel = ({
         <button
           type="button"
           onClick={onReset}
-          className="inline-flex items-center gap-1.5 text-sm text-color hover:text-black dark:hover:text-white transition cursor-pointer"
+          className="inline-flex items-center gap-1.5 text-sm text-color hover:text-white transition cursor-pointer"
         >
           <RotateCcw className="w-4 h-4" />
           Сбросить
@@ -254,7 +254,7 @@ export const ConfigPanel = ({
             "flex items-center gap-3 rounded-lg border px-3.5 py-3 text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00B6CC]",
             config.reserveSpace
               ? "border-[#00B6CC] bg-[#00B6CC]/10"
-              : "border-black/8 dark:border-white/14",
+              : "border-white/14",
           )}
         >
           <span
@@ -263,7 +263,7 @@ export const ConfigPanel = ({
               "flex size-5 shrink-0 items-center justify-center rounded border",
               config.reserveSpace
                 ? "border-[#00B6CC] bg-[#00B6CC] text-black"
-                : "border-black/30 dark:border-white/30",
+                : "border-white/30",
             )}
           >
             {config.reserveSpace && <Check className="size-4" />}

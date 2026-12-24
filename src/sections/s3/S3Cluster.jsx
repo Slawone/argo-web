@@ -16,7 +16,7 @@ const Ring = ({ value }) => {
   return (
     <svg
       viewBox="0 0 60 60"
-      className="size-13 xl:size-14 shrink-0 -rotate-90 overflow-visible dark:drop-shadow-[0_0_5px_#7129ff]"
+      className="size-13 xl:size-14 shrink-0 -rotate-90 overflow-visible drop-shadow-[0_0_5px_#7129ff]"
       aria-hidden="true"
     >
       <circle cx="30" cy="30" r={radius} fill="none" strokeWidth="2.5" className="stroke-[#7129ff]/25" />
@@ -35,7 +35,7 @@ const Ring = ({ value }) => {
         y="30"
         textAnchor="middle"
         dominantBaseline="central"
-        className="rotate-90 origin-center fill-[#1f1f1f] dark:fill-[#ededed] text-base font-normal"
+        className="rotate-90 origin-center fill-[#ededed] text-base font-normal"
       >
         {value}
       </text>
@@ -98,13 +98,13 @@ export const S3Cluster = ({ types, nodes, status }) => {
             className="flex items-center justify-between gap-4 rounded-lg border main-border px-4 py-5 xl:px-5 xl:h-22.75"
           >
             <div className="min-w-0">
-              <p className="flex items-baseline gap-3 text-sm text-[#1f1f1f] dark:text-[#ededed]">
+              <p className="flex items-baseline gap-3 text-sm text-[#ededed]">
                 <span>
                   argo.tech/siii/<span className="text-[#004ede]">{item.name}</span>
                 </span>
-                <span className="text-xs text-[#707070] dark:text-[#a1a1a1]">(1m ago)</span>
+                <span className="text-xs text-[#a1a1a1]">(1m ago)</span>
               </p>
-              <p className="mt-1 text-base whitespace-nowrap text-[#1f1f1f] dark:text-[#ededed]">
+              <p className="mt-1 text-base whitespace-nowrap text-[#ededed]">
                 {item.sync}
               </p>
             </div>

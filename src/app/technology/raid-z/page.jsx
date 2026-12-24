@@ -31,8 +31,8 @@ export const metadata = {
   },
 };
 
-const primary = "text-[#1f1f1f] dark:text-[#fffff1]";
-const secondary = "text-[#1f1f1f] dark:text-[#a1a1a1]";
+const primary = "text-[#fffff1]";
+const secondary = "text-[#a1a1a1]";
 
 // Inline emphasis and desktop line endings follow the design; mobile text wraps freely.
 const Text = ({ children }) => (
@@ -219,7 +219,7 @@ const Cards = ({ items }) => (
     items={items}
     titleClassName={primary}
     labelClassName="xl:whitespace-normal xl:text-[20.5px] xl:leading-6"
-    cellClassName="min-w-0 border-[#d4d4d4] dark:border-[#1d2332] [&>svg]:hidden"
+    cellClassName="min-w-0 border-[#1d2332] [&>svg]:hidden"
   />
 );
 const Action = ({ children, href, purple = false }) => {
@@ -228,7 +228,7 @@ const Action = ({ children, href, purple = false }) => {
     <Component
       href={href}
       type={href ? undefined : "button"}
-      className="inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 rounded-lg border border-[#1f1f1f] bg-[#ededed] px-4 py-2 text-base font-light text-black dark:border-[#fffff1]"
+      className="inline-flex min-h-11 w-full max-w-62.5 items-center justify-center gap-2.5 rounded-lg border bg-[#ededed] px-4 py-2 text-base font-light text-black border-[#fffff1]"
     >
       {children}
       <Image
@@ -263,18 +263,11 @@ const Topic = ({ left, right, children }) => (
 const Diagram = ({ type, alt }) => (
   <div className="min-w-0 border-b main-border px-4 py-8 md:px-9.25 xl:py-10.5 xl:min-h-171">
     <Image
-      src={`/raid-z/${type}-light.png`}
-      width={561}
-      height={600}
-      alt={alt}
-      className="mx-auto h-auto max-w-full dark:hidden xl:mx-0 xl:max-w-none"
-    />
-    <Image
       src={`/raid-z/${type}-dark.png`}
       width={561}
       height={600}
       alt={alt}
-      className="mx-auto hidden h-auto max-w-full dark:block xl:mx-0 xl:max-w-none"
+      className="mx-auto h-auto max-w-full block xl:mx-0 xl:max-w-none"
     />
   </div>
 );
@@ -282,7 +275,7 @@ const Diagram = ({ type, alt }) => (
 export default function RaidZPage() {
   const logos = [0, 1, 3, 2, 4].map((index) => iscraVariants.logos[index]);
   return (
-    <main className="page-iscra flow-root bg-white font-sans dark:bg-black [&_.main-border]:border-[#d4d4d4] [&_.section-border]:border-[#d4d4d4] dark:[&_.main-border]:border-[#1d2332] dark:[&_.section-border]:border-[#1d2332]">
+    <main className="page-iscra flow-root font-sans bg-black [&_.main-border]:border-[#1d2332] [&_.section-border]:border-[#1d2332]">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name="RAID Z"
@@ -296,8 +289,8 @@ export default function RaidZPage() {
         className="xl:min-h-121.25 xl:pb-7"
         nameClassName="text-center text-[90px] sm:text-[130px] md:text-[clamp(100px,13vw,150px)] lg:text-[150px] xl:text-[200px] leading-normal bg-[linear-gradient(0deg,#ff9000_33.654%,#f50e0e_79.808%)] bg-clip-text text-transparent xl:pl-0 xl:mt-30.75"
         textClassName="min-w-0 items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
-        titleClassName="text-[#1f1f1f] dark:text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
-        subtitleClassName="text-[#1f1f1f] dark:text-[#fffff1] font-extralight xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
+        titleClassName="text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
+        subtitleClassName="text-[#fffff1] font-extralight xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         <Lines
           lines={[
@@ -391,7 +384,7 @@ export default function RaidZPage() {
         </Topic>
       </div>
       <Heading>
-        <strong className="invisible font-bold dark:visible">
+        <strong className="font-bold visible">
           RAID-Z полностью реализован в программном обеспечении ISCRA
         </strong>
       </Heading>

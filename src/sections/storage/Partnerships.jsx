@@ -1,8 +1,6 @@
 'use client';
 
 import Image from "next/image";
-import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
 import { Button } from "@/ui";
 import { useOrderForm } from "@/components";
 
@@ -34,27 +32,15 @@ const images = [
 ];
 
 export const Partnerships = () => {
-  const { resolvedTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
   const { open } = useOrderForm();
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-    const srcPath =
-    mounted && resolvedTheme === "dark"
-      ? "/partnership-dark.svg"
-      : "/partnership-light.svg";
 
   return (
     <section className="page-container section-border">
       <div className="grid md:grid-cols-2">
         {/* left */}
-        <div className="md:border-r md:border-r-black/8 md:dark:border-white/14">
+        <div className="md:border-r md:border-white/14">
           <div className="">
-            <h2 className="text-base md:text-xl lg:text-[28px] font-light uppercase leading-none title-color pt-10 pl-4 pb-10 border-b md:border-b-black/8 dark:border-b-white/14">
+            <h2 className="text-base md:text-xl lg:text-[28px] font-light uppercase leading-none title-color pt-10 pl-4 pb-10 border-b border-b-white/14">
               Партнерства
             </h2>
           </div>
@@ -62,7 +48,7 @@ export const Partnerships = () => {
             {images.map((item, index) => (
               <div
                 key={index}
-                className="flex justify-center py-10 border-b odd:border-r border-black/8 dark:border-white/14"
+                className="flex justify-center py-10 border-b odd:border-r border-white/14"
               >
                 <Image
                   src={item.source}
@@ -74,7 +60,7 @@ export const Partnerships = () => {
               </div>
             ))}
           </div>
-          <div className="border-b border-black/8 dark:border-white/14 md:border-0 pl-4 py-5">
+          <div className="border-b border-white/14 md:border-0 pl-4 py-5">
             <Button onClick={() => open("Стать партнером")}>Стать партнером</Button>
           </div>
         </div>
@@ -85,7 +71,7 @@ export const Partnerships = () => {
             заказчиков, помогая сделать правильный выбор
           </div>
           <div className="px-4 md:min-h-87.5 flex items-center">
-            <Image src={srcPath} width={560} height={206} alt="partnership" /> 
+            <Image src="/partnership-dark.svg" width={560} height={206} alt="partnership" />
           </div>
         </div>
       </div>

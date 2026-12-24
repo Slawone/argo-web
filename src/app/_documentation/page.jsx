@@ -11,7 +11,7 @@ export const metadata = {
 
 export default function DocumentationPage() {
   return (
-    <section className="font-sans section-py bg-white dark:bg-black">
+    <section className="font-sans section-py bg-black">
       <div className="page-container">
         <Breadcrumbs className="mb-5 font-light text-color" />
         <h1 className="text-[20px] md:text-[45px] uppercase title-color font-medium mb-7.5">
@@ -28,7 +28,7 @@ export default function DocumentationPage() {
             <Link
               key={product.slug}
               href={`/documentation/${product.slug}`}
-              className="group flex items-center justify-between gap-4 rounded-2xl border border-black/8 p-5 transition-colors hover:border-black/20 dark:border-white/14 dark:hover:border-white/30"
+              className="group flex items-center justify-between gap-4 rounded-2xl border p-5 transition-colors border-white/14 hover:border-white/30"
             >
               <div>
                 <h2 className="title-color text-lg uppercase md:text-xl">

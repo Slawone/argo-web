@@ -14,7 +14,7 @@ const segments = routes.flat().map(({ d, opacity, times, easeOut }) => ({
   },
 }));
 
-// Keep the seven location markers above the light trails in both themes.
+// Keep the seven location markers above the light trails.
 const markers = [
   [280.5, 71.731], [82.42, 141.321], [206.346, 141.321], [422.352, 141.321],
   [363.451, 210.91], [194.821, 280.5], [509.255, 280.5],

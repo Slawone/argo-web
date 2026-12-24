@@ -7,8 +7,8 @@ import { ChevronDown } from "lucide-react";
 import { cn } from "@/utils";
 
 const linkClassName =
-  "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white transition font-sans";
-const activeClassName = "text-black dark:text-white";
+  "text-zinc-400 hover:text-white transition font-sans";
+const activeClassName = "text-white";
 const maxColumns = 4;
 
 const isActive = (pathname, href) =>
@@ -107,7 +107,7 @@ const Dropdown = ({ item }) => {
       >
         <ul
           className={cn(
-            "min-w-44 rounded-xl border main-border bg-white dark:bg-black p-2 shadow-lg",
+            "min-w-44 rounded-xl border main-border bg-black p-2 shadow-lg",
             hasColumns &&
               "grid grid-flow-col auto-cols-max overflow-x-auto",
           )}
@@ -124,7 +124,7 @@ const Dropdown = ({ item }) => {
                 onClick={close}
                 className={cn(
                   linkClassName,
-                  "block rounded-lg px-3 py-2 hover:bg-black/4 dark:hover:bg-white/8",
+                  "block rounded-lg px-3 py-2 hover:bg-white/8",
                   isActive(pathname, child.href) && activeClassName,
                 )}
               >

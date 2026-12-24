@@ -42,39 +42,28 @@ export const metadata = {
 const visual = (
   <div className="relative w-80 xl:w-111.25 xl:mr-6 aspect-445/437">
     <Image
-      src="/iscra/hero-light.svg"
-      width={309}
-      height={301}
-      alt=""
-      priority
-      className="dark:hidden absolute left-[13.26%] top-[13.5%] w-[69.44%] h-auto"
-    />
-    <Image
       src="/iscra/hero.svg"
       width={445}
       height={437}
       alt=""
       priority
-      className="hidden dark:block absolute inset-0 w-full h-full"
+      className="block absolute inset-0 w-full h-full"
     />
   </div>
 );
 
 const pillLinkClassName =
-  "inline-flex items-center gap-1.5 rounded-lg border border-[#e5e5e5] dark:border-white/20 bg-white px-4 py-1.5 text-sm md:text-base font-normal text-[#1f1f1f] shadow-sm transition-transform md:hover:scale-105";
+  "inline-flex items-center gap-1.5 rounded-lg border border-white/20 bg-white px-4 py-1.5 text-sm md:text-base font-normal text-[#1f1f1f] shadow-sm transition-transform md:hover:scale-105";
 const splitGridClassName = "xl:text-[27px] xl:leading-[33.2px] xl:min-h-68.5";
 
-const reliability = {
-  dark: { src: "/iscra/reliability.svg", width: 983, height: 478, place: { left: -33, top: -31, width: 983 } },
-  light: { src: "/iscra/reliability-light.svg", width: 836, height: 338, place: { left: 69, top: 21, width: 836 } },
-};
+const reliability = { src: "/iscra/reliability.svg", width: 983, height: 478, place: { left: -33, top: -31, width: 983 } };
 
 export default function IscraStorage() {
   const { logos, compoundTabs, protocols, features, details, mechanisms } = iscraVariants;
   const { faqIscra } = faqVariants;
 
   return (
-    <main className="page-iscra font-sans bg-white dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <PartnerHero
         title={"Система хранения данных\nразработанная в России"}
@@ -112,7 +101,7 @@ export default function IscraStorage() {
         }
         reestrHref="https://reestr.digital.gov.ru/reestr/307200/?sphrase_id=29283771"
       >
-        <div className="flex flex-col gap-8.25 font-light text-base md:text-xl xl:text-[23px] xl:leading-8.25 xl:whitespace-pre text-[#1f1f1f] dark:text-[#707070]">
+        <div className="flex flex-col gap-8.25 font-light text-base md:text-xl xl:text-[23px] xl:leading-8.25 xl:whitespace-pre text-[#707070]">
           <p>
             <span className="title-color font-medium">ISCRA STORAGE OS</span>
             {"\n"}(Intellectual Scalable Clusterised Reliable Appliance Storage)
@@ -164,8 +153,7 @@ export default function IscraStorage() {
         <PartnerDiagram
           title="Надежность"
           alt="Схема отказоустойчивой двухконтроллерной платформы ISCRA STORAGE: два активных контроллера с протоколами NFS, SMB, S3, FC, iSCSI и дисковые полки JBOD / JBOF"
-          image={reliability.dark}
-          imageLight={reliability.light}
+          image={reliability}
         />
       </div>
       <PartnerInfo className="py-8 md:py-12.75 xl:py-12.75">

@@ -25,7 +25,7 @@ export default function DocumentsPage() {
   const { reestr } = documentsVariants;
 
   return (
-    <main className="font-sans bg-white dark:bg-black">
+    <main className="font-sans bg-black">
       <section className="section-py">
         <div className="page-container">
           <Breadcrumbs className="mb-5 font-light text-color" />
@@ -33,7 +33,7 @@ export default function DocumentsPage() {
             {"Документация ISCRA STORAGE (№5850 / 20.09.2019)"}
           </h1>
 
-          <p className="font-light text-[16px] md:text-[18px] text-color border-b border-b-black/8 dark:border-b-white/14 pb-2 mb-7.5">
+          <p className="font-light text-[16px] md:text-[18px] text-color border-b border-b-white/14 pb-2 mb-7.5">
             Дата последнего обновления - 11.11.2025
           </p>
 

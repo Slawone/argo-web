@@ -205,7 +205,7 @@ const Heading = ({ children, secondary = false }) => (
       className={
         secondary
           ? "text-color xl:text-[30px]"
-          : "text-[#1f1f1f] dark:text-[#fffff1] xl:text-[30px]"
+          : "text-[#fffff1] xl:text-[30px]"
       }
     >
       {children}
@@ -215,7 +215,7 @@ const Heading = ({ children, secondary = false }) => (
 const Grid = ({ items, cellClassName = "" }) => (
   <PartnerTextGrid
     items={items}
-    titleClassName="text-[#1f1f1f] dark:text-[#fffff1] xl:mb-[10.4px]"
+    titleClassName="text-[#fffff1] xl:mb-[10.4px]"
     labelClassName="xl:whitespace-normal xl:text-[20.5px] xl:leading-6"
     cellClassName={`xl:pb-8 ${cellClassName}`}
   />
@@ -223,7 +223,7 @@ const Grid = ({ items, cellClassName = "" }) => (
 
 export default function UberblockPage() {
   return (
-    <main className="page-iscra bg-white font-sans dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name="UBERBLOCK"
@@ -237,7 +237,7 @@ export default function UberblockPage() {
         className="xl:min-h-125.5 xl:pb-7"
         nameClassName="text-center text-[60px] sm:text-[90px] md:text-[clamp(64px,8.5vw,100px)] lg:text-[105px] xl:text-[120px] xl:mt-30.75 xl:w-max xl:justify-self-center leading-normal bg-[linear-gradient(180deg,#007aff_27.885%,#ff00e5_100%)] bg-clip-text text-transparent xl:pl-0"
         textClassName="items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
-        titleClassName="text-[#1f1f1f] dark:text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
+        titleClassName="text-[#fffff1] md:text-3xl lg:text-5xl xl:text-[55px] xl:leading-[1.5]"
         subtitleClassName="text-[#a1a1a1] font-light xl:max-w-127.5 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         Блок метаданных пула Native ZFS ISCRA STORAGE, который указывает на
@@ -246,7 +246,7 @@ export default function UberblockPage() {
       </IscraProtocolHero>
       <PartnerLogos items={iscraVariants.logos} />
       <Heading secondary>
-        <strong className="font-bold text-[#1f1f1f] dark:text-[#fffff1]">
+        <strong className="font-bold text-[#fffff1]">
           ISCRA STORAGE:
         </strong>{" "}
         Атомарность как основное свойство всей системы
@@ -256,7 +256,7 @@ export default function UberblockPage() {
         gridClassName="md:grid-cols-[747fr_523fr] xl:min-h-68.5 xl:text-[28px] xl:leading-[33.2px]"
         left={
           <div className="font-normal">
-            <span className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">
+            <span className="text-[#fffff1] font-medium">
               Uberblock
             </span>{" "}
             <span>{` в Native ZFS ISCRA STORAGE это корневой блок метаданных пула, который содержит указатель на актуальное дерево данных и номер последней завершённой транзакционной группы. Он служит единственной точкой входа ко всем данным пула и обеспечивает атомарное переключение Native ZFS между старым и новым консистентным состоянием. `}</span>
@@ -267,10 +267,10 @@ export default function UberblockPage() {
             <p>
               {" "}
               <span>{`Благодаря механизму `}</span>{" "}
-              <span className="text-[#1f1f1f] dark:text-[#fffff1] font-medium">
+              <span className="text-[#fffff1] font-medium">
                 Copy-on-Write
               </span>{" "}
-              <span className="text-[#1f1f1f] dark:text-[#fffff1]">
+              <span className="text-[#fffff1]">
                 Uberblock
               </span>{" "}
               <span>{` гарантирует целостность данных при сбоях: без валидного Uberblock импорт пула Native ZFS невозможен.`}</span>{" "}
@@ -286,23 +286,16 @@ export default function UberblockPage() {
       <Grid items={commit} cellClassName="xl:px-6" />
       <section className="page-container my-8 border main-border md:my-12.75">
         <div className="grid md:grid-cols-[350fr_920fr]">
-          <h2 className="text-[#1f1f1f] dark:text-[#fffff1] border-b main-border px-5 py-8 text-xl font-normal md:border-b-0 md:border-r xl:pl-12.5 xl:pt-12.5 xl:text-[28px]">
+          <h2 className="text-[#fffff1] border-b main-border px-5 py-8 text-xl font-normal md:border-b-0 md:border-r xl:pl-12.5 xl:pt-12.5 xl:text-[28px]">
             UBERBLOCK
           </h2>
           <div className="px-4 pt-5 pb-10 md:px-9.25 md:pb-17.5">
-            <Image
-              src="/uberblock/diagram-light.png"
-              width={745}
-              height={698}
-              alt="Атомарная фиксация транзакции Uberblock и выбор согласованного состояния после сбоя"
-              className="mx-auto h-auto max-w-full dark:hidden"
-            />
             <Image
               src="/uberblock/diagram-dark.png"
               width={745}
               height={698}
               alt="Атомарная фиксация транзакции Uberblock и выбор согласованного состояния после сбоя"
-              className="mx-auto hidden h-auto max-w-full dark:block"
+              className="mx-auto h-auto max-w-full block"
             />
           </div>
         </div>
@@ -325,7 +318,7 @@ export default function UberblockPage() {
             <div className="font-normal">
               <p>
                 {" "}
-                <span className="text-[#1f1f1f] dark:text-[#fffff1]">
+                <span className="text-[#fffff1]">
                   ZVOL (ZFS Volume)
                 </span>{" "}
                 <span>

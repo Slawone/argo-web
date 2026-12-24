@@ -5,7 +5,7 @@ export const Scale = () => {
     <section className="page-container section-border">
       <div className="grid md:grid-cols-[4fr_8fr]">
         {/* Левая колонка */}
-        <div className="font-light section-py px-4 md:border-r md:border-r-black/8 md:dark:border-white/14">
+        <div className="font-light section-py px-4 md:border-r md:border-white/14">
           <h2
             className="text-base md:text-xl lg:text-[28px] font-light uppercase leading-none title-color sticky top-30 flex flex-col gap-6 md:gap-12"
           >

@@ -31,7 +31,7 @@ export default function NorsiJbod120() {
       hero={
         <PartnerProductHero
           title={"Дисковый массив\nНорси Транс JBOD-120"}
-          titleClassName="text-[#1f1f1f] dark:text-[#ededed] normal-case"
+          titleClassName="text-[#ededed] normal-case"
           subtitle={
             <>
               Дисковая полка повышенной плотности в форм-<br className="hidden xl:inline" />факторе 4U, предназначенная для построения
@@ -40,9 +40,8 @@ export default function NorsiJbod120() {
               <br className="hidden xl:inline" /> в одном корпусе на рынке хранения в России.
             </>
           }
-          subtitleClassName="text-[#1f1f1f] dark:text-[#ededed] font-light"
+          subtitleClassName="text-[#ededed] font-light"
           image={{ src: "/norsitrans/jbod120-hero-dark.png", width: 676, height: 412 }}
-          imageLight={{ src: "/norsitrans/jbod120-hero-light.png", width: 676, height: 412 }}
           imageClassName="md:mx-auto md:w-full md:max-w-[535px]"
           serverOffset={{ x: 70, y: 80, right: 71 }}
         />
@@ -68,18 +67,18 @@ export default function NorsiJbod120() {
         </>
       }
       featuresTitle={
-        <span className="dark:font-medium">
+        <span className="font-medium">
           Норси Транс: <span className="accent-norsi">технологии, которым доверяют</span>
         </span>
       }
       productsTitle={
-        <span className="dark:font-medium">
+        <span className="font-medium">
           <span className="accent-norsi">120 дисков в одном корпусе:</span> масштаб без компромиссов
         </span>
       }
       tableTitle={
         <>
-          <span className="dark:text-[#007aff]">Основные характеристики:</span> JBOD 120
+          <span className="text-[#007aff]">Основные характеристики:</span> JBOD 120
         </>
       }
       diagnostics={

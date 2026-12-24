@@ -31,32 +31,25 @@ export const CalculatorFaq = ({ items }) => (
         ...item,
         answer: <Answer {...item} />,
       }))}
-      className="border-[#ededed] dark:border-[#1d2332]"
+      className="border-[#1d2332]"
       titleClassName="text-[#f005e5] font-light xl:text-[243px] xl:-translate-y-[31.5px]"
-      titleCellClassName="border-[#ededed] md:border-r-[#ededed] dark:border-[#1d2332] md:dark:border-[#1d2332]"
+      titleCellClassName="border-[#1d2332] md:border-[#1d2332]"
       accordionProps={{
         className: "space-y-0",
         itemClassName:
-          "border-[#ededed] first:border-t-0 dark:border-[#1d2332] px-5 pt-6.25 pb-8.9 xl:min-h-[90.6px] xl:pr-7.5",
+          "first:border-t-0 border-[#1d2332] px-5 pt-6.25 pb-8.9 xl:min-h-[90.6px] xl:pr-7.5",
         questionClassName:
-          "mb-0 min-w-0 text-[#1f1f1f] dark:text-[#fffff1] text-lg md:text-xl xl:text-[22px] leading-7.5 tracking-[0.66px]",
+          "mb-0 min-w-0 text-[#fffff1] text-lg md:text-xl xl:text-[22px] leading-7.5 tracking-[0.66px]",
         answerClassName:
           "text-base leading-6 md:text-lg xl:text-[20.5px] xl:leading-6",
         icon: (
           <span className="flex -rotate-90">
             <Image
-              src="/raid-z1/chevron-light.svg"
-              width={14}
-              height={10}
-              alt=""
-              className="h-auto dark:hidden"
-            />
-            <Image
               src="/raid-z3/chevron-dark.svg"
               width={14}
               height={10}
               alt=""
-              className="hidden h-auto dark:block"
+              className="h-auto block"
             />
           </span>
         ),

@@ -64,7 +64,7 @@ export const DocsExplorer = ({ articles }) => {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Поиск по статьям"
-            className="w-full rounded-xl border border-black/8 bg-transparent py-2 pl-9 pr-3 text-sm font-light title-color outline-none focus:ring-2 focus:ring-[#00B6CC]/40 dark:border-white/14"
+            className="w-full rounded-xl border bg-transparent py-2 pl-9 pr-3 text-sm font-light title-color outline-none focus:ring-2 focus:ring-[#00B6CC]/40 border-white/14"
           />
         </div>
 
@@ -85,7 +85,7 @@ export const DocsExplorer = ({ articles }) => {
                         className={cn(
                           "block rounded-lg px-3 py-1.5 text-sm font-light transition-colors",
                           activeSlug === article.slug
-                            ? "bg-black/5 title-color dark:bg-white/10"
+                            ? "title-color bg-white/10"
                             : "text-color hover:title-color",
                         )}
                       >
@@ -113,7 +113,7 @@ export const DocsExplorer = ({ articles }) => {
               ref={(el) => {
                 articleRefs.current[article.slug] = el;
               }}
-              className="scroll-mt-24 border-b border-black/8 pb-10 last:border-b-0 dark:border-white/14"
+              className="scroll-mt-24 border-b pb-10 last:border-b-0 border-white/14"
             >
               <h2 className="title-color mb-4 text-xl font-medium md:text-2xl">
                 {article.title}

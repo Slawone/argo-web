@@ -5,8 +5,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/utils";
 
 const toneClassName = {
-  normal: "text-[#1f1f1f] dark:text-[#ededed]",
-  dim: "text-[#1f1f1f] dark:text-[#707070]",
+  normal: "text-[#ededed]",
+  dim: "text-[#707070]",
   accent: "text-[#7315f6]",
 };
 

@@ -38,7 +38,7 @@ export default function NorsiTiaraA4() {
   const { compoundTabs, features, mechanisms } = norsiProductsVariants.tiaraA4;
 
   return (
-    <main className="font-sans bg-white dark:bg-black">
+    <main className="font-sans bg-black">
       <Breadcrumbs
         className="page-container pt-2 mb-5 font-light text-color"
         lastLabel={MODEL}
@@ -47,7 +47,6 @@ export default function NorsiTiaraA4() {
         title={"Двухконтроллерная\nсистема хранения данных\nТИАРА-А4"}
         subtitle={"Два контроллера. Ноль простоев.\nОдна система: множество государственных задач"}
         image={{ src: "/norsitrans/tiara-hero.svg", width: 768, height: 353 }}
-        imageLight={{ src: "/norsitrans/tiara-hero-light.svg", width: 768, height: 353 }}
         serverOffset={{ x: 86, y: 85 }}
       />
       <PartnerLogos items={norsiVariants.brandLogos} />

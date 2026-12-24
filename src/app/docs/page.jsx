@@ -25,7 +25,7 @@ export default function DocumentsPage() {
   const { docs } = documentsVariants;
 
   return (
-    <main className="font-sans bg-white dark:bg-black">
+    <main className="font-sans bg-black">
       <section className="section-py">
         <div className="page-container">
           <Breadcrumbs className="mb-5 font-light text-color" />
@@ -33,7 +33,7 @@ export default function DocumentsPage() {
             {"Документы ооо “арго технолоджи ист”"}
           </h1>
 
-          <p className="font-light text-[16px] md:text-[18px] text-color border-b border-b-black/8 dark:border-b-white/14 pb-2 mb-7.5">
+          <p className="font-light text-[16px] md:text-[18px] text-color border-b border-b-white/14 pb-2 mb-7.5">
             Последнее обновление 12 января 2026
           </p>
 

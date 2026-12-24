@@ -5,7 +5,7 @@ export const Logo = ({ className = "" }) => {
   return (
     <Image
       className={cn(
-        "dark:invert cursor-pointer",
+        "invert cursor-pointer",
         className,
       )}
       src="/logo.svg"

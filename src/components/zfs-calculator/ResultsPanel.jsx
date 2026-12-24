@@ -12,7 +12,7 @@ import {
 } from "@/lib/zfs";
 
 const cardClassName =
-  "border border-black/8 dark:border-white/14 rounded-xl p-4 md:p-6 flex flex-col gap-3";
+  "border border-white/14 rounded-xl p-4 md:p-6 flex flex-col gap-3";
 
 const StatCard = ({ title, children }) => (
   <div className={cardClassName}>
@@ -75,7 +75,7 @@ export const ResultsPanel = ({ pool, recommendations, failureStatus }) => {
             Ёмкость до резервирования: {formatCapacity(pool.baseUsableBytes)}.
           </span>
         )}
-        <div className="h-2 rounded-full bg-black/8 dark:bg-white/10 overflow-hidden">
+        <div className="h-2 rounded-full bg-white/10 overflow-hidden">
           <div
             className="h-full bg-[#00B6CC] transition-all duration-300"
             style={{ width: `${pool.efficiency * 100}%` }}
@@ -133,9 +133,9 @@ export const ResultsPanel = ({ pool, recommendations, failureStatus }) => {
                   {formatPercent(item.fraction)}
                 </span>
               </div>
-              <div className="h-1.5 rounded-full bg-black/8 dark:bg-white/10 overflow-hidden">
+              <div className="h-1.5 rounded-full bg-white/10 overflow-hidden">
                 <div
-                  className="h-full bg-zinc-400 dark:bg-zinc-600 transition-all duration-300"
+                  className="h-full bg-zinc-600 transition-all duration-300"
                   style={{ width: `${item.fraction * 100}%` }}
                 />
               </div>

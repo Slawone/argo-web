@@ -44,7 +44,7 @@ export const IscraProtocolHero = ({
           <motion.h1
             variants={textVariants}
             className={cn(
-              "text-[#1f1f1f] dark:text-[#ededed] uppercase font-medium text-3xl md:text-4xl lg:text-5xl xl:text-[54px] xl:leading-[1.2]",
+              "text-[#ededed] uppercase font-medium text-3xl md:text-4xl lg:text-5xl xl:text-[54px] xl:leading-[1.2]",
               titleClassName,
             )}
           >
@@ -53,7 +53,7 @@ export const IscraProtocolHero = ({
           <motion.p
             variants={textVariants}
             className={cn(
-              "text-[#1f1f1f] dark:text-[#ededed] uppercase font-light text-sm md:text-base lg:text-lg xl:text-[22px] xl:pl-14.5",
+              "text-[#ededed] uppercase font-light text-sm md:text-base lg:text-lg xl:text-[22px] xl:pl-14.5",
               subtitleClassName,
             )}
           >

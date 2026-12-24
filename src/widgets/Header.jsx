@@ -6,7 +6,6 @@ import { Menu } from "lucide-react";
 import { cn } from "@/utils";
 import { DesktopMenu, MobileMenu } from "@/components";
 import { Button, Logo } from "@/ui";
-import ThemeToggle from "@/ui/theme-toggle";
 
 const navItems = [
   {
@@ -105,9 +104,9 @@ export const Header = () => {
   return (
     <header
       className={cn(
-        "bg-white dark:bg-black text-black dark:text-zinc-50 sticky top-0 z-50 h-20 w-full",
+        "bg-black text-zinc-50 sticky top-0 z-50 h-20 w-full",
         scrolled
-          ? "border-b border-b-solid border-b-black/8 dark:border-b-white/14"
+          ? "border-b border-b-solid border-b-white/14"
           : "border-b-0 shadow-none",
       )}
     >
@@ -130,7 +129,6 @@ export const Header = () => {
           >
             <Menu />
           </Button>
-          <ThemeToggle />
         </div>
       </div>
 

@@ -9,24 +9,7 @@ export const PartnerLogos = ({ items, gridClassName }) => {
         {items.map((item, index) => {
           const alt = item.label ?? "";
           const imageClassName = `h-auto ${item.className ?? ""}`;
-          const image = item.srcLight ? (
-            <>
-              <Image
-                src={item.srcLight}
-                width={item.width}
-                height={item.height}
-                alt={alt}
-                className={`dark:hidden ${imageClassName}`}
-              />
-              <Image
-                src={item.src}
-                width={item.width}
-                height={item.height}
-                alt={alt}
-                className={`hidden dark:block ${imageClassName}`}
-              />
-            </>
-          ) : (
+          const image = (
             <Image
               src={item.src}
               width={item.width}

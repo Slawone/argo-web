@@ -40,10 +40,10 @@ export const PartnersTech = () => {
   return (
     <section className="page-container">
       <div className="section-border grid md:grid-cols-[8fr_4fr]">
-        <div className="section-py px-4 md:border-r md:border-r-black/8 md:dark:border-white/14 flex items-center">
+        <div className="section-py px-4 md:border-r md:border-white/14 flex items-center">
           <p className="text-color font-light">
             Мы понимаем: ваше оборудование уникально как и задачи, которые оно решает. <span className="title-color">Наши партнеры</span> используют собственные технические архитектуры со специфическими возможностями, и мы создаем для них пространство индивидуализированных решений. <span className="title-color">Гарантируем сохранность инвестиций:</span> ваши системы будут эффективно работать сегодня и масштабироваться завтра. <a href="https://companies.rbc.ru/news/SKdBJAIQa1/5-pravil-strategicheskogo-partnerstva-s-liderami-tehnologicheskih-izmenenij/" className="" target="_blank">
-              <ExternalLink width={18} height={18} className="inline -mt-1 text-black dark:text-white" />
+              <ExternalLink width={18} height={18} className="inline -mt-1 text-white" />
             </a>
           </p>
         </div>
@@ -62,7 +62,7 @@ export const PartnersTech = () => {
           <span className="title-color">Технологические</span> партнерства
         </p>
       </div>
-      <div className="section-border grid grid-cols-2 md:grid-cols-3 divide-x divide-y divide-black/8 dark:divide-white/14 md:[&>*:nth-child(3n)]:border-r-0">
+      <div className="section-border grid grid-cols-2 md:grid-cols-3 divide-x divide-y divide-white/14 md:[&>*:nth-child(3n)]:border-r-0">
         {images.map((item, index) => (
           <div key={index} className="flex justify-center py-10">
             {item.internal ? (
@@ -83,7 +83,7 @@ export const PartnersTech = () => {
         ))}
       </div>
       <div className="section-border grid md:grid-cols-2">
-        <div className="text-color font-light px-4 py-5 border-black/8 dark:border-white/14 md:border-r">
+        <div className="text-color font-light px-4 py-5 border-white/14 md:border-r">
           <div className="md:flex justify-center mb-5 h-44">
             <Image src={"/partners/software.svg"} width={374} height={135} alt="" />
           </div>

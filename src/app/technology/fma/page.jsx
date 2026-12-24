@@ -32,7 +32,7 @@ export const metadata = {
   },
 };
 
-const accentClassName = "text-[#00a650] dark:text-[#20ec73]";
+const accentClassName = "text-[#20ec73]";
 const gridLabelClassName = "xl:whitespace-normal xl:text-[20.5px] xl:leading-6";
 const gridCellClassName = "xl:pb-9";
 const splitClassName = "xl:text-[26.5px]";
@@ -258,7 +258,7 @@ const classCellClassName =
   "items-start px-3 py-5 xl:px-9.25 xl:py-8.25 text-sm sm:text-base md:text-xl xl:text-[24px] xl:leading-[33.6px] break-words";
 const classColumnClassNames = [
   "text-color font-light",
-  "text-[#1f1f1f] dark:text-[#ededed] font-normal",
+  "text-[#ededed] font-normal",
 ];
 
 const sysevent = [
@@ -286,7 +286,7 @@ const sysevent = [
 
 export default function IscraFma() {
   return (
-    <main className="page-iscra font-sans bg-white dark:bg-black">
+    <main className="page-iscra font-sans bg-black">
       <Breadcrumbs className="page-container pt-2 mb-5 font-light text-color" />
       <IscraProtocolHero
         name="F.M.A."
@@ -303,7 +303,7 @@ export default function IscraFma() {
         )}
         textClassName="items-end text-right xl:gap-0 xl:pt-30.75 xl:pr-9"
         titleClassName="xl:text-[55px] xl:leading-[1.5]"
-        subtitleClassName="dark:text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
+        subtitleClassName="text-[#a1a1a1] font-extralight xl:max-w-124 xl:pl-0 xl:text-[20.5px] xl:leading-[1.5]"
       >
         подсистема управления отказами, которая автоматически обнаруживает, диагностирует и
         изолирует неисправности оборудования и программного обеспечения.
@@ -409,7 +409,7 @@ export default function IscraFma() {
         }
       />
       <PartnerInfo textClassName="max-w-260">
-        <span className="text-[#1f1f1f] dark:text-[#20ec73] xl:text-[30px]">
+        <span className="text-[#20ec73] xl:text-[30px]">
           Преимущество Native FMA ISCRA STORAGE:
         </span>
       </PartnerInfo>
