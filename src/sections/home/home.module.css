@@ -145,7 +145,13 @@
   }
 }
 
-@media (min-width: 1024px) {
+@media (max-width: 1023px) {
+  .triangle {
+    margin-top: 50px;
+  }
+}
+
+@media (min-width: 768px) {
   .hero {
     min-height: 552px;
     grid-template-columns: minmax(0, 1fr) 120px minmax(0, 1fr);
@@ -179,7 +185,7 @@
     display: block;
     position: absolute;
     top: 43.1%;
-    right: 0;
+    left: 70%;
     width: min(100%, 319px);
     font-size: 20px;
     line-height: 24px;
