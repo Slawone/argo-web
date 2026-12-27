@@ -56,78 +56,38 @@
   isolation: isolate;
 }
 
+/* Native-resolution WebGL glow; no SVG filters or CSS compositing. */
 .triangleArtwork {
   position: absolute;
-  top: -182px;
   left: 50%;
-  width: min(510px, calc(100vw - 32px));
-  height: 484px;
-  translate: -50% 0;
-  overflow: clip;
-  isolation: isolate;
+  top: 50%;
+  width: min(640px, calc(100vw - 24px));
+  height: 520px;
+  translate: -50% -50%;
   pointer-events: none;
-  mask-image: radial-gradient(ellipse, #000 38%, transparent 76%);
 }
-
-.triangleArtwork img,
-.triangleRays {
+.triangleCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.triangleFallback {
   position: absolute;
   left: 50%;
-  top: 0;
-  translate: -50% 0;
-  max-width: none;
+  top: 50%;
+  width: 90px;
+  height: 84px;
+  translate: -50% -50%;
+  background: #000;
+  clip-path: polygon(50.4% 0, 100% 100%, 0 100%);
+  border-bottom: 1px solid #849bd4;
 }
-
-.triangleArtwork img {
-  background: radial-gradient(ellipse at 50% 43%, #dbe5f440, #dbe5f418 28%, transparent 65%);
-  transition: opacity 680ms ease;
+.triangleArtwork:has(.triangleCanvas[data-ready="true"]) .triangleFallback {
+  display: none;
 }
-
-.triangle:not([data-glow="white"]) .triangleArtwork img,
-.triangle[data-spotlight="true"] .triangleArtwork img {
-  opacity: .31;
-}
-
-.triangleGlow {
-  opacity: 0;
-  transition: opacity 680ms cubic-bezier(.22, 1, .36, 1);
-}
-
-.triangleGlow[data-color="red"] {
-  color: #ff3e48;
-  --ray-core: #ffd5d8;
-}
-
-.triangleGlow[data-color="blue"] {
-  color: #4085ff;
-  --ray-core: #d3e2ff;
-}
-
-.triangleGlow line {
-  stroke: currentColor;
-  stroke-linecap: round;
-}
-
-.triangleGlow [data-layer="ambient"] { stroke-width: 58; opacity: .78; }
-.triangleGlow [data-layer="diffuse"] { stroke-width: 26; }
-.triangleGlow [data-layer="core"] { stroke: var(--ray-core); stroke-width: 7; }
-
-.triangle[data-glow="red"]:not([data-spotlight="true"]) .triangleGlow[data-color="red"],
-.triangle[data-glow="blue"]:not([data-spotlight="true"]) .triangleGlow[data-color="blue"] {
-  opacity: 1;
-}
-
-.triangleGlow[data-color="white"] {
-  color: #e8edf5;
-  --ray-core: #fff;
-}
-
-.triangle[data-spotlight="true"]:not([data-edge]) .triangleGlow[data-color="red"],
-.triangle[data-spotlight="true"][data-edge="red"] .triangleGlow[data-color="red"],
-.triangle[data-spotlight="true"][data-edge="blue"] .triangleGlow[data-color="blue"],
-.triangle[data-spotlight="true"][data-edge="white"] .triangleGlow[data-color="white"] {
-  opacity: 1;
-}
+.heroIntro { position: relative; z-index: 1; }
 
 .triangleTrigger {
   position: absolute;
@@ -290,8 +250,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .triangleArtwork img,
-  .triangleGlow,
   .message,
   .message button,
   .messageDetail {
