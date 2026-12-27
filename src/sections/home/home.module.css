@@ -56,27 +56,91 @@
   isolation: isolate;
 }
 
-.triangle img {
+.triangleArtwork {
   position: absolute;
-  top: -62px;
-  left: -54px;
-  max-width: none;
-  opacity: 0;
+  top: -182px;
+  left: 50%;
+  width: min(510px, calc(100vw - 32px));
+  height: 484px;
+  translate: -50% 0;
+  overflow: clip;
+  isolation: isolate;
   pointer-events: none;
-  transition: opacity 560ms cubic-bezier(.22, 1, .36, 1);
+  mask-image: radial-gradient(ellipse, #000 38%, transparent 76%);
 }
 
-.triangle img:is([data-state="red"], [data-state="blue"]) {
-  filter: blur(1.5px) saturate(.84) brightness(.94);
+.triangleArtwork img,
+.triangleRays {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  translate: -50% 0;
+  max-width: none;
 }
 
-.triangle img[data-state="blue"] {
-  top: -33px;
-  left: -25px;
+.triangleArtwork img {
+  background: radial-gradient(ellipse at 50% 43%, #dbe5f440, #dbe5f418 28%, transparent 65%);
+  transition: opacity 680ms ease;
 }
 
-.triangle img[data-visible="true"] {
+.triangle:not([data-glow="white"]) .triangleArtwork img,
+.triangle[data-spotlight="true"] .triangleArtwork img {
+  opacity: .31;
+}
+
+.triangleGlow {
+  opacity: 0;
+  transition: opacity 680ms cubic-bezier(.22, 1, .36, 1);
+}
+
+.triangleGlow[data-color="red"] {
+  color: #ff3e48;
+  --ray-core: #ffd5d8;
+}
+
+.triangleGlow[data-color="blue"] {
+  color: #4085ff;
+  --ray-core: #d3e2ff;
+}
+
+.triangleGlow line {
+  stroke: currentColor;
+  stroke-linecap: round;
+}
+
+.triangleGlow [data-layer="ambient"] { stroke-width: 58; opacity: .78; }
+.triangleGlow [data-layer="diffuse"] { stroke-width: 26; }
+.triangleGlow [data-layer="core"] { stroke: var(--ray-core); stroke-width: 7; }
+
+.triangle[data-glow="red"]:not([data-spotlight="true"]) .triangleGlow[data-color="red"],
+.triangle[data-glow="blue"]:not([data-spotlight="true"]) .triangleGlow[data-color="blue"] {
   opacity: 1;
+}
+
+.triangleGlow[data-color="white"] {
+  color: #e8edf5;
+  --ray-core: #fff;
+}
+
+.triangle[data-spotlight="true"]:not([data-edge]) .triangleGlow[data-color="red"],
+.triangle[data-spotlight="true"][data-edge="red"] .triangleGlow[data-color="red"],
+.triangle[data-spotlight="true"][data-edge="blue"] .triangleGlow[data-color="blue"],
+.triangle[data-spotlight="true"][data-edge="white"] .triangleGlow[data-color="white"] {
+  opacity: 1;
+}
+
+.triangleTrigger {
+  position: absolute;
+  inset: 18px 15px auto;
+  height: 84px;
+  clip-path: polygon(50.4% 0, 100% 100%, 0 100%);
+  cursor: pointer;
+}
+
+.triangle:has(.triangleTrigger:focus-visible) {
+  outline: 1px solid #a1a1a1;
+  outline-offset: 2px;
+  border-radius: 8px;
 }
 
 .messages {
@@ -91,7 +155,8 @@
   text-align: center;
 }
 
-.message {
+.message,
+.messageBody {
   display: contents;
 }
 
@@ -102,7 +167,10 @@
   padding: 5px 12px;
   cursor: pointer;
   font-weight: 700;
+  transition: color 320ms ease;
 }
+
+.messages[data-active="true"] button[aria-expanded="false"] { color: #a1a1a1; }
 
 .message:first-child button { grid-row: 1; }
 .message:last-child button { grid-row: 2; }
@@ -118,9 +186,9 @@
   opacity: 0;
   transform: translateY(6px);
   transition:
-    opacity 360ms ease,
-    transform 460ms cubic-bezier(.22, 1, .36, 1),
-    visibility 0s linear 360ms;
+    opacity 420ms ease,
+    transform 520ms cubic-bezier(.22, 1, .36, 1),
+    visibility 0s linear 420ms;
 }
 
 .message[data-expanded="true"] .messageDetail {
@@ -128,11 +196,6 @@
   opacity: 1;
   transform: translateY(0);
   transition-delay: 0s;
-}
-
-@keyframes reveal-message {
-  from { opacity: 0; }
-  to { opacity: 1; }
 }
 
 @media (width < 768px) {
@@ -151,7 +214,7 @@
   }
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .hero {
     min-height: 552px;
     grid-template-columns: minmax(0, 1fr) 120px minmax(0, 1fr);
@@ -194,6 +257,18 @@
 
   .message {
     display: block;
+    block-size: 24px;
+    overflow: clip;
+    overflow-clip-margin: 3px;
+    transition: block-size 480ms cubic-bezier(.22, 1, .36, 1);
+  }
+
+  .message[data-expanded="true"] {
+    block-size: var(--message-height, 72px);
+  }
+
+  .messageBody {
+    display: block;
   }
 
   .message button {
@@ -202,14 +277,8 @@
   }
 
   .messageDetail {
-    display: none;
     padding: 0;
     transform: none;
-  }
-
-  .message[data-expanded="true"] .messageDetail {
-    display: inline;
-    animation: reveal-message 540ms cubic-bezier(.22, 1, .36, 1) both;
   }
 }
 
@@ -221,13 +290,15 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .triangle img,
+  .triangleArtwork img,
+  .triangleGlow,
+  .message,
+  .message button,
   .messageDetail {
     transition: none;
-    transform: none;
   }
 
-  .message[data-expanded="true"] .messageDetail { animation: none; }
+  .messageDetail { transform: none; }
 }
 
 .partners {

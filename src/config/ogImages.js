@@ -127,6 +127,22 @@ export const ogImages = {
     partnerLogo: { src: "public/utinet/logo.svg", width: 262, height: 30 },
     image: { src: "public/utinet/diamond.svg", width: 420, height: 409 },
   },
+  "prostor-4000": {
+    alt: "Система хранения данных UTINET Prostor 4000",
+    title: "UTINET Prostor 4000",
+    subtitle: "Российская линейка гибридных систем хранения данных 4U",
+    accent: "#539ACD",
+    partnerLogo: { src: "public/utinet/logo.svg", width: 262, height: 30 },
+    image: { src: "public/utinet/prostor-4000/hero.svg", width: 520, height: 289 },
+  },
+  "prostor-6000": {
+    alt: "Система хранения данных UTINET Prostor 6000",
+    title: "UTINET Prostor 6000",
+    subtitle: "Унифицированная СХД для критической инфраструктуры",
+    accent: "#539ACD",
+    partnerLogo: { src: "public/utinet/logo.svg", width: 262, height: 30 },
+    image: { src: "public/utinet/prostor-6000/hero.svg", width: 520, height: 223 },
+  },
   norsitrans: {
     alt: "ARGO.TECH × Норси Транс",
     title: "Российские системы хранения данных",

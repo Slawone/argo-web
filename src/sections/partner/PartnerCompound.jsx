@@ -11,10 +11,13 @@ import { cn } from "@/utils";
 export const PartnerCompound = ({
   children,
   tabs,
+  listClassName,
   reestrHref,
+  reestrVariant = "secondary",
   accent,
   variant = "frame",
   actions,
+  showHeading = true,
   className,
 }) => {
   const { containerVariants, textVariants } = motionVariants;
@@ -30,7 +33,7 @@ export const PartnerCompound = ({
         width={20}
         height={20}
         alt=""
-        className="invert-0"
+        className={reestrVariant === "primary" ? "invert" : "invert-0"}
       />
       Реестр программного обеспечения
     </>
@@ -39,13 +42,13 @@ export const PartnerCompound = ({
     <a
       href={reestrHref}
       target="_blank"
-      className={cn("button button-secondary flex-center", reestrClassName)}
+      className={cn("button flex-center", `button-${reestrVariant}`, reestrClassName)}
     >
       {reestrContent}
     </a>
   ) : (
     <Button
-      variant="secondary"
+      variant={reestrVariant}
       className={cn("flex-center", reestrClassName)}
       disabled
     >
@@ -86,7 +89,7 @@ export const PartnerCompound = ({
           className="p-5 pt-6.5 pb-6 min-h-60"
         >
           {lines.length ? (
-            <ol className="flex flex-col gap-0.75 text-sm md:text-base font-normal">
+            <ol className={cn("flex flex-col gap-0.75 text-sm md:text-base font-normal", listClassName)}>
               {lines.map((line, index) => {
                 const barClassName = cn(
                   "flex-1 px-2 md:px-3",
@@ -97,10 +100,10 @@ export const PartnerCompound = ({
                   <>
                     <span
                       className={
-                        line.highlight
-                          ? (accent.rowLabel ?? accent.text)
-                          : line.accent
-                            ? accent.text
+                        line.accent
+                          ? accent.text
+                          : line.highlight
+                            ? (accent.rowLabel ?? accent.text)
                             : (accent.line ?? "title-color")
                       }
                     >
@@ -187,18 +190,20 @@ export const PartnerCompound = ({
           </div>
         ) : (
           <div className="flex flex-col items-start gap-8 section-py px-4 border-b lg:border-b-0 lg:border-r main-border">
-            <motion.h2
-              variants={textVariants}
-              className="text-base md:text-xl lg:text-[28px] uppercase leading-none title-color font-semibold"
-            >
-              Состав
-            </motion.h2>
-            <motion.p
+            {showHeading && (
+              <motion.h2
+                variants={textVariants}
+                className="text-base md:text-xl lg:text-[28px] uppercase leading-none title-color font-semibold"
+              >
+                Состав
+              </motion.h2>
+            )}
+            <motion.div
               variants={textVariants}
               className="text-color text-base md:text-xl lg:text-[28px] lg:leading-normal"
             >
               {children}
-            </motion.p>
+            </motion.div>
             {reestr}
           </div>
         )}

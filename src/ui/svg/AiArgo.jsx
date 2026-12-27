@@ -23,7 +23,7 @@ export const AiArgo = ({ className }) => {
           cy="4.93922"
           r="4.93922"
           transform="matrix(1 0 0 -1 64.5605 121.63)"
-          fill="#00B6CC"
+          fill="#007AFF"
         />
       </g>
       <motion.line
@@ -32,7 +32,7 @@ export const AiArgo = ({ className }) => {
         y1="116.916"
         x2="69.5"
         y2="36.0005"
-        stroke="#00B6CC"
+        stroke="#007AFF"
         strokeWidth="2"
       />
       <rect
@@ -65,14 +65,14 @@ export const AiArgo = ({ className }) => {
           cy="4.93922"
           r="4.93922"
           transform="matrix(1 0 0 -1 160.561 121.63)"
-          fill="#FF00E6"
+          fill="#FF1500"
         />
         <circle
           cx="4.93922"
           cy="4.93922"
           r="4.43922"
           transform="matrix(1 0 0 -1 160.561 121.63)"
-          stroke="#FF00E6"
+          stroke="#FF1500"
         />
       </g>
       <motion.line
@@ -81,7 +81,7 @@ export const AiArgo = ({ className }) => {
         y1="116.916"
         x2="165.5"
         y2="36.0005"
-        stroke="#FF00E6"
+        stroke="#FF1500"
         strokeWidth="2"
       />
       <rect
@@ -187,7 +187,7 @@ export const AiArgo = ({ className }) => {
           <feComposite in2="hardAlpha" operator="out" />
           <feColorMatrix
             type="matrix"
-            values="0 0 0 0 0 0 0 0 0 0.713726 0 0 0 0 0.8 0 0 0 0.25 0"
+            values="0 0 0 0 0 0 0 0 0 0.478431 0 0 0 0 1 0 0 0 0.25 0"
           />
           <feBlend
             mode="normal"
@@ -227,7 +227,7 @@ export const AiArgo = ({ className }) => {
           <feComposite in2="hardAlpha" operator="out" />
           <feColorMatrix
             type="matrix"
-            values="0 0 0 0 1 0 0 0 0 0 0 0 0 0 0.898039 0 0 0 0.25 0"
+            values="0 0 0 0 1 0 0 0 0 0.082353 0 0 0 0 0 0 0 0 0.25 0"
           />
           <feBlend
             mode="normal"

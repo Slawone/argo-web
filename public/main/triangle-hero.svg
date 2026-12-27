@@ -1,0 +1,22 @@
+<svg width="510" height="484" viewBox="-70 -60 510 484" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="triangle" d="M185.365 140L230 224H140L185.365 140Z"/>
+    <filter id="halo" x="-70" y="-60" width="510" height="484" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" result="edgeGlow"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="15"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" result="nearGlow"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="44"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .95 0" result="farGlow"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="84"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .8 0" result="ambientGlow"/>
+      <feMerge>
+        <feMergeNode in="ambientGlow"/>
+        <feMergeNode in="farGlow"/>
+        <feMergeNode in="nearGlow"/>
+        <feMergeNode in="edgeGlow"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <use href="#triangle" filter="url(#halo)"/>
+</svg>

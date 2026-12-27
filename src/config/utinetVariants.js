@@ -10,19 +10,22 @@ const minprom = "/utinet/badge.svg";
 const products = [
   {
     series: "4000",
+    href: "/partners/utinet/prostor-4000/",
     title: "Двухконтроллерная Система Хранения\nUTINET Prostor 4000: (4132T; 4084T; 4048T;\n4132T; 4084A; 4048A; 4024A; 4024T)",
   },
   {
     series: "6000",
+    href: "/partners/utinet/prostor-6000/",
     title: "Двухконтроллерная Система Хранения\nUTINET Prostor 6000: (6024B; 6048B;\n6132B; 6084B)",
   },
   {
     series: "8000",
     title: "Двухконтроллерная Система Хранения\nPROSTOR 8000: (8024B)",
   },
-].map(({ title, series }) => ({
+].map(({ title, series, href }) => ({
   title,
   minprom: true,
+  href,
   image: `/utinet/${series}.png`,
   imageClassName: series === "6000"
     ? "w-full h-auto aspect-324/163 object-fill"
