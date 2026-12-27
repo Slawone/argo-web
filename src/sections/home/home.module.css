@@ -56,27 +56,51 @@
   isolation: isolate;
 }
 
-.triangle img {
+/* Native-resolution WebGL glow; no SVG filters or CSS compositing. */
+.triangleArtwork {
   position: absolute;
-  top: -62px;
-  left: -54px;
-  max-width: none;
-  opacity: 0;
+  left: 50%;
+  top: 50%;
+  width: min(640px, calc(100vw - 24px));
+  height: 520px;
+  translate: -50% -50%;
   pointer-events: none;
-  transition: opacity 560ms cubic-bezier(.22, 1, .36, 1);
+}
+.triangleCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.triangleFallback {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 90px;
+  height: 84px;
+  translate: -50% -50%;
+  background: #000;
+  clip-path: polygon(50.4% 0, 100% 100%, 0 100%);
+  border-bottom: 1px solid #849bd4;
+}
+.triangleArtwork:has(.triangleCanvas[data-ready="true"]) .triangleFallback {
+  display: none;
+}
+.heroIntro { position: relative; z-index: 1; }
+
+.triangleTrigger {
+  position: absolute;
+  inset: 18px 15px auto;
+  height: 84px;
+  clip-path: polygon(50.4% 0, 100% 100%, 0 100%);
+  cursor: pointer;
 }
 
-.triangle img:is([data-state="red"], [data-state="blue"]) {
-  filter: blur(1.5px) saturate(.84) brightness(.94);
-}
-
-.triangle img[data-state="blue"] {
-  top: -33px;
-  left: -25px;
-}
-
-.triangle img[data-visible="true"] {
-  opacity: 1;
+.triangle:has(.triangleTrigger:focus-visible) {
+  outline: 1px solid #a1a1a1;
+  outline-offset: 2px;
+  border-radius: 8px;
 }
 
 .messages {
@@ -91,7 +115,8 @@
   text-align: center;
 }
 
-.message {
+.message,
+.messageBody {
   display: contents;
 }
 
@@ -102,7 +127,10 @@
   padding: 5px 12px;
   cursor: pointer;
   font-weight: 700;
+  transition: color 320ms ease;
 }
+
+.messages[data-active="true"] button[aria-expanded="false"] { color: #a1a1a1; }
 
 .message:first-child button { grid-row: 1; }
 .message:last-child button { grid-row: 2; }
@@ -118,9 +146,9 @@
   opacity: 0;
   transform: translateY(6px);
   transition:
-    opacity 360ms ease,
-    transform 460ms cubic-bezier(.22, 1, .36, 1),
-    visibility 0s linear 360ms;
+    opacity 420ms ease,
+    transform 520ms cubic-bezier(.22, 1, .36, 1),
+    visibility 0s linear 420ms;
 }
 
 .message[data-expanded="true"] .messageDetail {
@@ -128,11 +156,6 @@
   opacity: 1;
   transform: translateY(0);
   transition-delay: 0s;
-}
-
-@keyframes reveal-message {
-  from { opacity: 0; }
-  to { opacity: 1; }
 }
 
 @media (width < 768px) {
@@ -151,7 +174,7 @@
   }
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .hero {
     min-height: 552px;
     grid-template-columns: minmax(0, 1fr) 120px minmax(0, 1fr);
@@ -194,6 +217,18 @@
 
   .message {
     display: block;
+    block-size: 24px;
+    overflow: clip;
+    overflow-clip-margin: 3px;
+    transition: block-size 480ms cubic-bezier(.22, 1, .36, 1);
+  }
+
+  .message[data-expanded="true"] {
+    block-size: var(--message-height, 72px);
+  }
+
+  .messageBody {
+    display: block;
   }
 
   .message button {
@@ -202,14 +237,8 @@
   }
 
   .messageDetail {
-    display: none;
     padding: 0;
     transform: none;
-  }
-
-  .message[data-expanded="true"] .messageDetail {
-    display: inline;
-    animation: reveal-message 540ms cubic-bezier(.22, 1, .36, 1) both;
   }
 }
 
@@ -221,13 +250,13 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .triangle img,
+  .message,
+  .message button,
   .messageDetail {
     transition: none;
-    transform: none;
   }
 
-  .message[data-expanded="true"] .messageDetail { animation: none; }
+  .messageDetail { transform: none; }
 }
 
 .partners {

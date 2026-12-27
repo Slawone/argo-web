@@ -89,27 +89,27 @@ const reestr = [
   },
   {
     title: "Руководство по установке",
-    href: "/reestr/Argo_1_6_Installation_Guide.pdf",
+    href: "/reestr/Argo_1_6_Installation_Guide_public.pdf",
   },
   {
     title: "Руководство по эксплуатации",
-    href: "/reestr/Argo_1_6_Operation_Manual.pdf",
+    href: "/reestr/Argo_1_6_Operation_Manual_public.pdf",
   },
   {
     title: "Описание процессов поддержания жизненного цикла ПО",
-    href: "/reestr/Argo_1_6_Argo_Software_Lifecycle.pdf",
+    href: "/reestr/Argo_Software_Lifecycle.pdf",
   },
   {
     title: "Условия гарантийного обслуживания и технической поддержки",
-    href: "/reestr/Argo_1_6_Argo_Warranty_and_Technical_Support.pdf",
+    href: "/reestr/Argo_Warranty_and_Technical_Support.pdf",
   },
   {
     title: "Лицензионная политика",
-    href: "/reestr/Argo_1_6_Argo_Licensing_Policy.pdf",
+    href: "/reestr/Argo_Licensing_Policy_public.pdf",
   },
   {
     title: "Сведения о версии 1.6",
-    href: "/reestr/Argo_1_6_Release_Notes.pdf",
+    href: "/reestr/Argo_1_6_Release_Notes_public.pdf",
   },
 ];
 
