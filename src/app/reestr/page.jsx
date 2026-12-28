@@ -5,7 +5,7 @@ import { documentsVariants, ogImage } from "@/config";
 export const metadata = {
   title: "Документация ISCRA STORAGE | ARGO.TECH",
   description:
-    "",
+    "Техническая документация ISCRA STORAGE OS: руководства по установке, настройке, эксплуатации и управлению российскими системами хранения данных.",
   alternates: {
     canonical: "/reestr/",
   },
@@ -16,7 +16,7 @@ export const metadata = {
     url: "https://argo.tech/reestr/",
     title: "Документация ISCRA STORAGE | ARGO.TECH",
     description:
-      "",
+      "Техническая документация ISCRA STORAGE OS: руководства по установке, настройке, эксплуатации и управлению российскими системами хранения данных.",
     images: [ogImage("reestr")],
   },
 };

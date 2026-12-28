@@ -79,7 +79,7 @@ export const tabs = [
     id: "availability",
     label: "Отказоустойчивость",
     lines: [
-      { label: "Уровни RAID 0, 1, 10, 5, 50, 6, 60, 7.3, 70, N+M" },
+      { label: "Уровни RAID Z" },
       { label: "Дисковые накопители: SAS 10K / SAS 7.2K / SSD/SAS", highlight: true },
       { label: "Поддерживаемые протоколы: iSCSI (iSER) / FC / NFS / SMB" },
       { label: "Дисковая подсистема / до 132 HDD/SSD" },
