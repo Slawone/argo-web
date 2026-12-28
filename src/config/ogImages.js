@@ -119,6 +119,14 @@ export const ogImages = {
     partnerLogo: { src: "public/graviton/logo.svg", width: 216, height: 40 },
     image: { src: "public/graviton/graviton-intel.svg", width: 520, height: 239 },
   },
+  amur: {
+    alt: "ARGO.TECH × AMUR",
+    title: "AMUR и ARGO.TECH",
+    subtitle: "Аппаратные платформы и технологии хранения данных",
+    accent: "#3494e4",
+    partnerLogo: { src: "public/main/amur.png", width: 180, height: 30 },
+    image: { src: "public/amur/terra-3.png", width: 500, height: 173 },
+  },
   utinet: {
     alt: "ARGO.TECH × UTINET",
     title: "Российские системы хранения данных",
