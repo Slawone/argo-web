@@ -7,7 +7,7 @@ import { Button } from "@/ui";
 import { motionVariants } from "@/config";
 import { cn } from "@/utils";
 
-export const PartnerProducts = ({ products, minprom, buttonClassName, className }) => {
+export const PartnerProducts = ({ products, minprom, buttonClassName, className, modelClassName }) => {
   const { containerVariants, textVariants } = motionVariants;
 
   return (
@@ -44,8 +44,8 @@ export const PartnerProducts = ({ products, minprom, buttonClassName, className 
                 </div>
                 <Image
                   src={product.image}
-                  width={896}
-                  height={412}
+                  width={product.imageWidth ?? 896}
+                  height={product.imageHeight ?? 412}
                   alt={alt}
                   className={`block ${imageClassName}`}
                 />
@@ -60,7 +60,7 @@ export const PartnerProducts = ({ products, minprom, buttonClassName, className 
                       {product.model && (
                         <>
                           <br />
-                          {product.model}
+                          <span className={modelClassName}>{product.model}</span>
                         </>
                       )}
                     </h3>

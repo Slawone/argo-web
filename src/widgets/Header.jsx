@@ -58,6 +58,10 @@ const navItems = [
         label: "Ютинет",
         href: "/partners/utinet/",
       },
+      {
+        label: "Амур",
+        href: "/partners/amur/",
+      },
     ] 
   },
   { label: "О компании", href: "/about" },

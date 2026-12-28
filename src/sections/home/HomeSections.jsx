@@ -14,7 +14,7 @@ const partners = [
   { name: "Норси-Транс", file: "norsitrans", width: 2516, height: 512, displayWidth: 203, href: "/partners/norsitrans/" },
   { name: "UTINET", file: "utinet", width: 4096, height: 471, displayWidth: 214, href: "/partners/utinet/" },
   { name: "DEPO Computers", file: "depo", width: 842, height: 512, displayWidth: 94 },
-  { name: "AMUR", file: "amur", width: 3073, height: 512, displayWidth: 135 },
+  { name: "AMUR", file: "amur", width: 3073, height: 512, displayWidth: 135, href: "/partners/amur/" },
 ];
 
 export function HomePartners() {
