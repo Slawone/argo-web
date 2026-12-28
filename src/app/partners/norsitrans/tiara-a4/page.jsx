@@ -5,6 +5,7 @@ import {
   PartnerCompound,
   PartnerMechanisms,
   PartnerTextGrid,
+  PartnerProducts,
   Contact,
 } from "@/sections";
 import { Breadcrumbs } from "@/components";
@@ -36,6 +37,7 @@ export const metadata = {
 
 export default function NorsiTiaraA4() {
   const { compoundTabs, features, mechanisms } = norsiProductsVariants.tiaraA4;
+  const { jbods } = norsiProductsVariants.paladin212;
 
   return (
     <main className="font-sans bg-black">
@@ -72,6 +74,12 @@ export default function NorsiTiaraA4() {
         </span>
       </PartnerInfo>
       <PartnerTextGrid items={features} />
+      <div className="h-10 xl:h-25" />
+      <PartnerProducts
+        products={jbods}
+        minprom={norsiVariants.minprom}
+        buttonClassName="button-accent-norsi"
+      />
       <PartnerInfo>
         <span className="xl:text-[30px]">
           <span className="accent-norsi">Основные механизмы сохранности данных:</span>{" "}
