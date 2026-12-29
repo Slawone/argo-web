@@ -1,7 +1,7 @@
 export const products = [
   { model: "TERRA A02R 12S2S", width: 1064, height: 196 },
-  { model: "TERRA A02R 12S2S", width: 1168, height: 236 },
-  { model: "TERRA A02R 24S2S", width: 1064, height: 368 },
+  { model: "TERRA A02R 24S2S", width: 1168, height: 236 },
+  { model: "TERRA A02R 24S12S2S", width: 1064, height: 368 },
 ].map(({ model, width, height }, index) => ({
   title: "Система Хранения Данных",
   model,
